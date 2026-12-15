@@ -1,0 +1,95 @@
+GROUP A: 11 compounds no rule ever gated (pb22 never read)
+  blind_challenge_026    none     d_core 4.853    frac 0.778  n_clash 0   core 0.008
+  blind_challenge_089    C        d_core 4.285    frac 0.708  n_clash 11  core 0.037
+  blind_challenge_090    C        d_core 4.279    frac 0.68   n_clash 10  core 0.047
+  blind_challenge_100    C        d_core 4.212    frac 0.68   n_clash 17  core 0.036
+  blind_challenge_111    none     d_core 24.164   frac 0.609  n_clash 18  core 0.035
+  blind_challenge_112    none     d_core 3.855    frac 0.619  n_clash 7   core 0.055
+  blind_challenge_239    C        d_core 8.308    frac 0.905  n_clash 2   core 0.046
+  blind_challenge_247    C        d_core 8.385    frac 0.909  n_clash 2   core 0.044
+  blind_challenge_319    none     d_core 3.489    frac 0.6    n_clash 1   core 0.023
+  blind_challenge_333    none     d_core 4.957    frac 0.667  n_clash 0   core 0.03
+  blind_challenge_346    none     d_core 8.682    frac 0.6    n_clash 0   core 0.02
+  [*] n_clash == 0 has been 14/14 predictive of pb22: predicted
+      passers 026, 333, 346; relief candidates 239, 247, 319
+
+GROUP B: 13 candidates at 2.0-3.0 A; admitted by the FILED rule
+  d_core >= s_periph + 1.0 A  (PREREG_lower_trigger.md sec 2)
+  blind_challenge_354    [STOP] REJECTED by the filed resolution rule: margin +0.046 < 1.0
+  blind_challenge_362    BUILT stage 1 core 0.062 n_clash 0   margin +2.727
+  blind_challenge_027    BUILT stage 2 core 0.029 n_clash 1   margin +2.606
+  blind_challenge_030    s_periph unmeasured -> measuring with the sec 8ar cascade (8 builds)...
+      -> s_periph 0.000 over 0 periph atoms, margin +2.525
+  blind_challenge_030    BUILT stage 2 core 0.021 n_clash 0   margin +2.525
+  blind_challenge_357    BUILT stage 2 core 0.039 n_clash 0   margin +2.525
+  blind_challenge_331    BUILT stage 1 core 0.030 n_clash 1   margin +2.493
+  blind_challenge_335    BUILT stage 1 core 0.037 n_clash 1   margin +2.410
+  blind_challenge_045    s_periph unmeasured -> measuring with the sec 8ar cascade (8 builds)...
+      -> s_periph 0.000 over 0 periph atoms, margin +2.398
+  blind_challenge_045    [STOP] core_rmsd 0.845 > 0.50
+  blind_challenge_244    BUILT stage 1 core 0.026 n_clash 0   margin +1.202
+  blind_challenge_087    BUILT stage 1 core 0.033 n_clash 3   margin +2.159
+  blind_challenge_025    s_periph unmeasured -> measuring with the sec 8ar cascade (8 builds)...
+      -> s_periph 0.132 over 4 periph atoms, margin +1.964
+  blind_challenge_025    BUILT stage 3 core 0.355 n_clash 0   margin +1.964
+  blind_challenge_137    BUILT stage 1 core 0.021 n_clash 0   margin +1.330
+  blind_challenge_147    BUILT stage 1 core 0.022 n_clash 6   margin +1.805
+
+to write: 22 poses (A 11, B 11)
+written by the validated writer: 22 of 22 (exit 0)
+
+PASS 1 -- pb22 before relief
+  pb22 8 of 22
+
+RELIEF (sec 8as operator, ceilings imported UNCHANGED: displ <= 0.60, rmsd <= 0.25)
+  blind_challenge_027    pose unreadable for relief
+  blind_challenge_087    pose unreadable for relief
+  blind_challenge_089    pose unreadable for relief
+  blind_challenge_090    pose unreadable for relief
+  blind_challenge_100    pose unreadable for relief
+  blind_challenge_111    pose unreadable for relief
+  blind_challenge_112    pose unreadable for relief
+  blind_challenge_147    pose unreadable for relief
+  blind_challenge_239    pose unreadable for relief
+  blind_challenge_247    pose unreadable for relief
+  blind_challenge_319    pose unreadable for relief
+  blind_challenge_331    pose unreadable for relief
+  blind_challenge_335    pose unreadable for relief
+  blind_challenge_357    pose unreadable for relief
+  relieved in place: 0
+
+PASS 2 -- pb22 after relief (the AUTHORITATIVE read)
+
+-> data/cofold_prod/lower_trigger_gate.csv
+
+GROUP A: 11 candidates, 11 gated, pb22 3, relieved 0, ACCEPTED 3
+   blind_challenge_026    pb18 1 pb22 1 d_cat 7.431    acc 1  
+   blind_challenge_333    pb18 1 pb22 1 d_cat 9.857    acc 1  
+   blind_challenge_346    pb18 1 pb22 1 d_cat 6.256    acc 1  
+   blind_challenge_089    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein,volume_overlap_with_prot
+   blind_challenge_090    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein,volume_overlap_with_prot
+   blind_challenge_100    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein,volume_overlap_with_prot
+   blind_challenge_111    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein,volume_overlap_with_prot
+   blind_challenge_112    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein,volume_overlap_with_prot
+   blind_challenge_239    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein
+   blind_challenge_247    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein
+   blind_challenge_319    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein
+
+GROUP B: 13 candidates, 11 gated, pb22 5, relieved 0, ACCEPTED 5
+   blind_challenge_362    pb18 1 pb22 1 d_cat 5.326    acc 1  
+   blind_challenge_030    pb18 1 pb22 1 d_cat 5.931    acc 1  spread measured here (periph 0, builds 8)
+   blind_challenge_244    pb18 1 pb22 1 d_cat 5.907    acc 1  
+   blind_challenge_025    pb18 1 pb22 1 d_cat 5.471    acc 1  spread measured here (periph 4, builds 8)
+   blind_challenge_137    pb18 1 pb22 1 d_cat 5.703    acc 1  
+   blind_challenge_354    pb18 0 pb22 0 d_cat          acc 0  REJECTED by the filed resolution rule: margin +0.046 < 1.0
+   blind_challenge_027    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein
+   blind_challenge_357    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein
+   blind_challenge_331    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein
+   blind_challenge_335    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein
+   blind_challenge_045    pb18 0 pb22 0 d_cat          acc 0  core_rmsd 0.845 > 0.50
+   blind_challenge_087    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein,volume_overlap_with_prot
+   blind_challenge_147    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein
+
+[STOP] The two groups are NOT pooled into one headline number.
+   total accepted: 8  (A 3, B 5)
+   relief contributed: nothing

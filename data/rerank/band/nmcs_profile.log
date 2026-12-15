@@ -1,0 +1,13 @@
+template pool (site 0): 177
+
+== band_qualified: 66 queries, 65 with >=1 template
+   n_heavy        median 13  range 8-26
+   top-1 n_mcs    median 10  range 3-21
+   mcs_frac top-1 median 0.750
+   distinct templates: median 5, <5 for 1 queries
+   within-query n_mcs spread      median 2.0  (0 for 15/65)
+   within-query Tanimoto spread   median 0.110
+   top-1 n_mcs bins: {'3-8': 22, '9-11': 23, '12-15': 12, '16-20': 3, '21+': 5}
+   7f-rate forecast of the INCUMBENT base rate: 10.9/65 = 17 %
+
+wrote data/rerank/band/nmcs_profile.json

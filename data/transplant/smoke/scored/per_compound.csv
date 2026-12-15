@@ -1,0 +1,5 @@
+Molecule_Name,BiSyRMSD,LDDT-PLI,LDDT-LP,evaluable,rmsd_gate,pli_gate,pb18_gate,pb22_gate,pb_error,success_pb18,success_pb22
+5YOF,6.93181848526001,0.2458425760269165,0.9882866648184087,True,False,False,False,False,LIG connectivity does not match SMILES,False,False
+6KK4,10.77328109741211,0.037241380661726,0.982321851649353,True,False,False,False,False,LIG connectivity does not match SMILES,False,False
+7H1H,3.0144050121307373,0.6621794700622559,0.9726514215080346,True,False,False,False,False,PB18 failed: minimum_distance_to_protein,False,False
+7H1Q,3.221096992492676,0.530183732509613,0.9864376130198915,True,False,False,True,True,,False,False

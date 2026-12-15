@@ -1,0 +1,25 @@
+name,group,donor,d_core,frac,stratum,n_clash_build,core_rmsd,s_periph,margin,relieved,displ,rmsd,pb18,pb22,d_cat,cip,accepted,note
+blind_challenge_026,A,7HP1_A1BG8,4.853,0.778,none,0,0.008,,,0,,,1,1,7.431,,1,
+blind_challenge_089,A,7HP5_A1BHA,4.285,0.708,C,11,0.037,,,0,1.148,0.307,0,0,,,0,relief over the filed ceiling (displ 1.148)
+blind_challenge_090,A,7HP5_A1BHA,4.279,0.68,C,10,0.047,,,0,0.669,0.235,0,0,,,0,relief over the filed ceiling (displ 0.669)
+blind_challenge_100,A,7HP5_A1BHA,4.212,0.68,C,17,0.036,,,0,0.773,0.274,0,0,,,0,relief over the filed ceiling (displ 0.773)
+blind_challenge_111,A,7H1K_ELQ,24.164,0.609,none,18,0.035,,,0,0.85,0.472,0,0,,,0,relief over the filed ceiling (displ 0.850)
+blind_challenge_112,A,7I1Z_A1BXQ,3.855,0.619,none,7,0.055,,,0,0.979,0.311,0,0,,,0,relief over the filed ceiling (displ 0.979)
+blind_challenge_239,A,7HP2_A1BHC,8.308,0.905,C,2,0.046,,,0,0.797,0.21,0,0,,,0,relief over the filed ceiling (displ 0.797)
+blind_challenge_247,A,7HP2_A1BHC,8.385,0.909,C,2,0.044,,,0,0.935,0.236,0,0,,,0,relief over the filed ceiling (displ 0.935)
+blind_challenge_319,A,7H1X_T6R,3.489,0.6,none,1,0.023,,,1,0.083,0.044,1,1,5.27,,1,
+blind_challenge_333,A,7H2R_GWA,4.957,0.667,none,0,0.03,,,0,,,1,1,9.857,,1,
+blind_challenge_346,A,7HP6_A1BG5,8.682,0.6,none,0,0.02,,,0,,,1,1,6.256,,1,
+blind_challenge_354,B,7H2O_UWD,2.996,0.833,,,,2.95,0.046,0,,,0,0,,,0,REJECTED by the filed resolution rule: margin +0.046 < 1.0
+blind_challenge_362,B,7H23_WKY,2.727,0.909,,0,0.062,0.0,2.727,0,,,1,1,5.326,,1,
+blind_challenge_027,B,7IA5_A1B8M,2.606,0.833,,1,0.029,0.0,2.606,1,0.215,0.113,0,0,,,0,PB18: minimum_distance_to_protein
+blind_challenge_030,B,7IAM_A1B8Z,2.525,1.0,,0,0.021,0.0,2.525,0,,,1,1,5.931,,1,"spread measured here (periph 0, builds 8)"
+blind_challenge_357,B,7HOJ_A1BG6,2.525,0.727,,0,0.039,0.0,2.525,1,0.306,0.111,1,1,4.73,,1,
+blind_challenge_331,B,7H1X_T6R,2.493,0.733,,1,0.03,0.0,2.493,1,0.11,0.064,1,1,6.701,,1,
+blind_challenge_335,B,7H1X_T6R,2.41,0.846,,1,0.037,0.0,2.41,1,0.275,0.102,1,1,6.124,,1,
+blind_challenge_045,B,7I1V_A1BXN,2.398,1.0,,0,0.845,0.0,2.398,0,,,0,0,,,0,core_rmsd 0.845 > 0.50
+blind_challenge_244,B,7I9J_A1B89,2.244,0.844,,0,0.026,1.042,1.202,0,,,1,1,5.907,,1,
+blind_challenge_087,B,7HP5_A1BHA,2.159,0.682,,3,0.033,0.0,2.159,0,0.751,0.189,0,0,,,0,relief over the filed ceiling (displ 0.751)
+blind_challenge_025,B,7HOM_A1BGH,2.096,0.733,,0,0.355,0.132,1.964,0,,,1,1,5.471,,1,"spread measured here (periph 4, builds 8)"
+blind_challenge_137,B,7I9J_A1B89,2.062,0.733,,0,0.021,0.732,1.33,0,,,1,1,5.703,,1,
+blind_challenge_147,B,7I9J_A1B89,2.052,0.6,,6,0.022,0.247,1.805,0,1.548,0.453,0,0,,,0,relief over the filed ceiling (displ 1.548)

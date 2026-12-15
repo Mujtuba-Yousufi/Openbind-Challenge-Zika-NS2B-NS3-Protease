@@ -1,0 +1,32 @@
+[
+  {
+    "id": "7I9J",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.6869886369240703e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAW",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "9RM4",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.540208697610069e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.0167991604248527e-06,
+    "LDDT-LP": 1.0
+  }
+]

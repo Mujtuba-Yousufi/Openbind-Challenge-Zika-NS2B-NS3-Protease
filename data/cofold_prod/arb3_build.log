@@ -1,0 +1,38 @@
+RULE: shipped d_core > 3.0 A, donor d_core < 1.5 A, frac >= 0.6, measurable in both
+
+compound               donor             shipped    donor   frac template
+  blind_challenge_318  of3                 3.87 A   0.52 A  0.750 7VXX_PBZ
+  blind_challenge_350  of3                 6.02 A   0.53 A  0.867 7H1J_JOV
+  blind_challenge_373  px                  3.60 A   0.61 A  0.897 7I9U_A1B9E
+
+fired on 3 compound(s); 796 donor readings considered
+  == the rule's filed output: True
+
+per-candidate pb22 gate (the production gate, on the donor pose):
+  blind_challenge_318    pb18=1 pb22=1  ADMITTED
+  blind_challenge_350    pb18=1 pb22=1  ADMITTED
+  blind_challenge_373    pb18=1 pb22=0  REJECTED -- PB22: tetrahedral_chirality
+      rebuilt: pb18=1 pb22=1  d_cat  5.578 A  ADMITTED (rebuilt)
+
+admitted 3 of 3 candidate(s) (1 via rebuild)
+
+differing from submission_corr9: 3
+  == the intended swap set: True
+
+d_cat re-read off the ASSEMBLED archive (cut 11.83 A):
+  blind_challenge_318     5.152 A
+  blind_challenge_350     6.563 A
+  blind_challenge_373     5.578 A
+
+full-400 pb18/pb22 re-gate ...
+  pb18 400/400   pb22 400/400
+
+STOP RULES
+  derived set == the rule    : True
+  pb22-admitted == filed set : True
+  change set == admitted set : True
+  swapped poses inside d_cat : True
+  full-400 pb18 == 400/400   : True
+  full-400 pb22 == 400/400   : True
+  -> CLEARED for the FINAL archive (nothing packaged, nothing sent)
+archive: data/cofold_prod/submission_arb3

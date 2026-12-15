@@ -1,0 +1,13 @@
+selector,cleared,n,med_rmsd,mean_rmsd,med_pli
+incumbent,3,12,3.118,4.206,0.564
+occ,7,12,1.265,2.941,0.833
+con,7,12,1.265,3.073,0.833
+cfp,2,12,6.096,5.33,0.281
+cen,3,12,4.444,4.643,0.483
+oracle,6,12,1.265,2.535,0.841
+oracle_gate,7,12,1.265,2.535,0.833
+random_expectation,1.65,12,,4.761,
+H4_occ,7,12,,,wins=5 loss=1 tie=6 p=0.1094
+H4_con,7,12,,,wins=4 loss=2 tie=6 p=0.3438
+H4_cfp,2,12,,,wins=2 loss=5 tie=5 p=0.9375
+H4_cen,3,12,,,wins=4 loss=3 tie=5 p=0.5000

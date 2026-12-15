@@ -1,0 +1,10 @@
+selector,cleared,n,med_rmsd,mean_rmsd,med_pli
+incumbent,10,37,2.805,3.385,0.666
+occ,10,37,2.805,3.385,0.666
+con,10,37,2.805,3.385,0.666
+cfp,10,37,2.805,3.385,0.666
+oracle,10,37,2.805,3.385,0.666
+random_expectation,10.0,37,,3.385,
+H4_occ,10,37,,,wins=0 loss=0 tie=37 p=nan
+H4_con,10,37,,,wins=0 loss=0 tie=37 p=nan
+H4_cfp,10,37,,,wins=0 loss=0 tie=37 p=nan

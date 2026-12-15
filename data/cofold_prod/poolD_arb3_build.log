@@ -1,0 +1,66 @@
+RULE: base submission_arb3 d_core >= 2.0 at frac >= 0.6, A's five excluded -> 40 candidates
+readings made: 643 == gated samples found (reconciled); self-check: 77 production picks re-read identically
+
+compound               tier     base eng  smp     pool   frac  agree template
+  blind_challenge_027    T2    2.61 A of3    7   1.19 A  0.833   2/18  7IA5_A1B8M
+  blind_challenge_029    T1    3.76 A of3    8   0.91 A  1.000   1/20  7H1H_NZ1
+  blind_challenge_043    T1    3.83 A of3    5   0.70 A  0.909   1/15  7H1H_NZ1
+  blind_challenge_045    T2    2.40 A of3    7   1.15 A  1.000   6/18  7I1V_A1BXN
+  blind_challenge_087    T2    2.16 A px     6   1.46 A  0.682   1/15  7HP5_A1BHA
+  blind_challenge_091    T1    6.90 A px     4   1.36 A  0.652   2/19  7HP5_A1BHA
+  blind_challenge_095    T1    7.19 A of3    9   0.36 A  0.857   5/19  7IA2_A1B8J
+  blind_challenge_137    T2    2.06 A px     4   0.81 A  0.733  10/16  7I9J_A1B89
+  blind_challenge_147    T2    2.05 A of3   10   0.98 A  0.600   6/19  7I9J_A1B89
+  blind_challenge_362    T2    2.73 A of3    8   1.28 A  0.909   2/16  7H23_WKY
+
+fired on 10 compound(s)
+  == the rule's filed output: True
+
+per-candidate pb18/pb22 on the chosen pool pose:
+  blind_challenge_027    pb18=1 pb22=1  ADMITTED
+  blind_challenge_029    pb18=1 pb22=1  ADMITTED
+  blind_challenge_043    pb18=1 pb22=1  ADMITTED
+  blind_challenge_045    pb18=1 pb22=1  ADMITTED
+  blind_challenge_087    pb18=1 pb22=1  ADMITTED
+  blind_challenge_091    pb18=1 pb22=1  ADMITTED
+  blind_challenge_095    pb18=1 pb22=1  ADMITTED
+  blind_challenge_137    pb18=1 pb22=1  ADMITTED
+  blind_challenge_147    pb18=1 pb22=1  ADMITTED
+  blind_challenge_362    pb18=1 pb22=1  ADMITTED
+
+differing from submission_arb3: 10  == the swap set: True
+d_cat re-read off the ASSEMBLED archive (cut 11.83 A):
+  blind_challenge_027     5.677 A
+  blind_challenge_029     5.911 A
+  blind_challenge_043     5.989 A
+  blind_challenge_045     5.784 A
+  blind_challenge_087     5.484 A
+  blind_challenge_091     5.340 A
+  blind_challenge_095     4.688 A
+  blind_challenge_137     5.869 A
+  blind_challenge_147     5.836 A
+  blind_challenge_362     4.942 A
+
+full-400 pb18/pb22 re-gate ...
+  pb18 400/400   pb22 400/400
+
+STOP RULES
+  candidates == 40, gated pool reconciled, self-check passed : True
+  derived set == the filed rule   : True
+  per-candidate pb22              : True
+  change set == swap set (md5)    : True
+  swapped poses inside d_cat      : True
+  full-400 pb18 == 400/400        : True
+  full-400 pb22 == 400/400        : True
+packaging data/cofold_prod/submission_arb3_poolD -> openbind_bc1_arb3_poolD.zip
+wrote data/cofold_prod/openbind_bc1_arb3_poolD.zip
+  members: 400 .pdb, flat at the archive root
+  size   : 13.1 MB
+  archive checks: 400/400 parse, chains A/B/C, exactly one LIG, one model, byte-identical to source
+
+READY TO UPLOAD
+
+zip openbind_bc1_arb3_poolD.zip  md5 1e869d7b66357e14ea5835dda987e211  13097461 bytes
+content digest fed83eb6f236886cd42aadb108412ad0
+  -> CLEARED (packaged, NOT sent; a send needs the user's go-ahead)
+EXIT_ARB3=0

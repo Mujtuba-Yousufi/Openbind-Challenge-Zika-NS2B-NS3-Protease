@@ -1,0 +1,60 @@
+entry,lig_code,status,n_pairs,identity,method,fit_rmsd,fit_core,ns2b,ns3,note
+5GJC,ATP,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5K8I,ATP,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5LC0,6T8,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHG,NY7,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHH,UQJ,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHI,K2M,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHJ,T6J,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHK,UQM,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHL,H04,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHM,UQS,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHO,UQV,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHP,7ZC,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHQ,JFS,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHR,UQY,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHS,NZ4,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHT,LV4,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHU,UR7,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHV,UR4,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHW,GV1,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+5RHX,UR1,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+6ADX,ADP,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+6ADY,ADP,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+6L4Z,E5X,ready,154,1.000,number,0.622,0.426,40,155,kept 149/154 CA
+7A3R,NAG,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7CTH,NAG,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9K,S7A,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9L,ZTQ,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9M,AWD,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9N,ZU7,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9O,Z3H,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9P,ZUC,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9Q,ZUG,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9R,LL0,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9S,ZUW,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9T,ZUZ,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9U,ZV2,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9V,LHR,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9W,8C2,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9X,ZV5,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9Y,ZV8,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7G9Z,ZVB,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7GA0,ZVE,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7GA1,ZVH,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7GA2,YEK,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7GA3,HV2,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7GA4,ZVK,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7GA5,ZVN,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7GA6,YFR,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7GA7,ZW5,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7M1V,YO1,fit_rejected,143,0.937,alignment,5.819,0.567,0,166,kept 122/143 CA
+7V2Z,ATP,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+7WNJ,SAH,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80
+8RS6,A1H2Z,fit_rejected,141,0.972,alignment,4.251,0.585,0,167,kept 121/141 CA
+8RS7,A1H3F,fit_rejected,141,0.972,alignment,4.474,0.628,0,161,kept 119/141 CA
+9IBY,A1I16,fit_rejected,140,0.971,alignment,3.485,0.556,0,164,kept 122/140 CA
+9RM4,A1JHM,ready,153,1.000,number,0.893,0.444,38,153,kept 149/153 CA
+9RM6,A1JHN,ready,154,1.000,number,0.949,0.419,40,154,kept 148/154 CA
+9RM7,A1JHL,ready,154,1.000,number,0.874,0.374,39,154,kept 149/154 CA
+9TPG,A1H2Z,complex_failed,,,,,,,,no NS3-like chain at identity >= 0.80

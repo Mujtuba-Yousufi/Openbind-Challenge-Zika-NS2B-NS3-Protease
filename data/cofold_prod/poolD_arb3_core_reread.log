@@ -1,0 +1,16 @@
+coverage table : data/template_coverage_protease.csv
+  50/400
+  100/400
+  150/400
+  200/400
+  250/400
+  300/400
+  350/400
+  400/400
+
+archive submission_arb3_poolD: 400 compounds, 398 measured
+  no_mcs           2
+  receptor fit RMSD: median 0.31  max 0.44 A (gate 2.5)
+  at frac >= 0.5  (n=370): d_core median 0.60  <2 A 325 (87.8 %)  >=3 A 34
+  at frac >= 0.7  (n=316): d_core median 0.57  <2 A 289 (91.5 %)  >=3 A 18
+-> data/cofold_prod/crystal_core_submission_arb3_poolD_site0.csv

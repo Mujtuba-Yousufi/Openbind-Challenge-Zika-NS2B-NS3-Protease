@@ -1,0 +1,38 @@
+entry,n_mcs,proxy,proxy_pass,template,core_rmsd,n_clash,rmsd,pli,evaluable,g_rmsd,g_pli,g_pb18,g_pb22,real18,real22,pb_error
+8A15,51,0.666,True,7ZTM,0.032,0.0,0.3912544846534729,0.9871323704719543,True,True,True,True,True,True,True,
+7ZYS,44,0.752,True,6Y3B,0.03,0.0,0.528809130191803,0.9554843306541443,True,True,True,True,True,True,True,
+7I9Q,22,1.746,False,7I9R,0.033,0.0,2.1778340339660645,0.7511811256408691,True,False,False,True,True,False,False,
+7IAC,22,0.38,True,7IAD,0.035,0.0,0.3950017988681793,0.9666370153427124,True,True,True,True,True,True,True,
+7HOQ,21,0.977,True,7HOR,0.026,0.0,1.398316502571106,0.8839869499206543,True,True,True,True,True,True,True,
+7I21,21,0.31,True,7I20,0.022,1.0,0.6794675588607788,0.9509385824203491,True,True,True,False,False,False,False,PB18 failed: minimum_distance_to_protein
+7IA4,21,0.169,True,7IAE,0.029,0.0,0.18122194707393646,0.996666669845581,True,True,True,True,True,True,True,
+5YOF,19,5.336,False,7ZLC,0.027,1.0,6.93181848526001,0.2458425760269165,True,False,False,False,False,False,False,PB18 failed: minimum_distance_to_protein
+7I9O,19,0.825,True,7IAD,0.027,0.0,1.193312406539917,0.8772563338279724,True,True,True,False,False,False,False,PB18 failed: minimum_distance_to_protein
+7HOZ,18,2.705,False,7HP3,0.033,0.0,2.8052103519439697,0.5977112650871277,True,False,False,True,True,False,False,
+7IAJ,18,0.184,True,7IAP,0.04,2.0,2.5577151775360107,0.7220892906188965,True,False,False,False,False,False,False,PB18 failed: minimum_distance_to_protein
+7HP5,17,6.692,False,7HP7,0.038,0.0,6.766284465789795,0.2755177617073059,True,False,False,True,True,False,False,
+7HPD,17,0.442,True,7HPE,0.024,0.0,1.1118128299713135,0.8977272510528564,True,True,True,True,True,True,True,
+7I1Y,17,0.357,True,7I1T,0.035,0.0,0.8194050192832947,0.9135375618934631,True,True,True,True,False,True,False,PB22 failed: tetrahedral_chirality
+7I1L,16,0.579,True,7I9P,0.029,0.0,0.4792274832725525,0.9390243887901306,True,True,True,True,True,True,True,
+7H2S,15,1.214,False,7HOZ,0.035,0.0,1.124495506286621,0.8960129022598267,True,True,True,True,True,True,True,
+7HPC,15,0.69,True,7HPF,0.033,11.0,2.6923348903656006,0.6659388542175293,True,False,False,False,False,False,False,"PB18 failed: minimum_distance_to_protein,volume_overlap_with_protein"
+7HPF,15,0.69,True,7HPC,0.042,1.0,0.8809861540794373,0.8572620749473572,True,True,True,False,False,False,False,PB18 failed: minimum_distance_to_protein
+7HPH,15,3.738,False,7HP7,0.036,4.0,3.609619617462158,0.5236077308654785,True,False,False,False,False,False,False,PB18 failed: minimum_distance_to_protein
+7I1Z,14,0.858,True,7I21,0.018,0.0,3.435978412628174,0.604411780834198,True,False,False,True,True,False,False,
+7IA6,13,0.167,True,7IA8,0.035,7.0,3.1564013957977295,0.6978417038917542,True,False,False,False,False,False,False,"PB18 failed: minimum_distance_to_protein,volume_overlap_with_protein"
+7IAI,13,0.375,True,7IA0,0.031,0.0,0.3959232568740845,0.96100914478302,True,True,True,True,True,True,True,
+7HPA,12,5.403,False,7H1J,0.046,4.0,8.715014457702637,0.30706873536109924,True,False,False,False,False,False,False,PB18 failed: minimum_distance_to_protein
+7I9N,12,0.235,True,7I9O,0.035,21.0,5.994272708892822,0.5002654194831848,True,False,False,False,False,False,False,"PB18 failed: minimum_distance_to_protein,volume_overlap_with_protein"
+7HOP,11,6.343,False,7HP6,0.038,0.0,7.166965961456299,0.20551948249340057,True,False,False,True,True,False,False,
+7HOS,11,6.525,False,7HP6,0.038,0.0,7.157733917236328,0.19473683834075928,True,False,False,True,True,False,False,
+7HOT,11,0.484,True,7HP8,0.034,1.0,1.1223716735839844,0.8323009014129639,True,True,True,False,False,False,False,PB18 failed: minimum_distance_to_protein
+7HP6,11,6.343,False,7HOP,0.031,0.0,7.4322404861450195,0.19713261723518372,True,False,False,False,False,False,False,PB18 failed: minimum_distance_to_protein
+7H1H,9,2.471,False,7H29,0.024,1.0,3.0144050121307373,0.6621794700622559,True,False,False,False,False,False,False,PB18 failed: minimum_distance_to_protein
+7H2P,9,0.674,True,7HP3,0.03,0.0,0.7274025082588196,0.9433760643005371,True,True,True,True,True,True,True,
+7HP9,8,3.05,False,7I1Z,0.061,15.0,5.916657447814941,0.31033453345298767,True,False,False,False,False,False,False,"PB18 failed: minimum_distance_to_protein,volume_overlap_with_protein"
+9QSP,8,3.016,False,7H28,0.041,0.0,2.835413694381714,0.5231629610061646,True,False,False,True,True,False,False,
+9QS2,7,6.256,False,7HOQ,0.014,0.0,7.1656999588012695,0.15061162412166595,True,False,False,True,True,False,False,
+6KK4,6,0.277,True,7ZW5,0.013,0.0,10.77328109741211,0.037241380661726,True,False,False,True,True,False,False,
+7H1Q,6,2.831,False,7H1T,0.02,0.0,3.221096992492676,0.530183732509613,True,False,False,True,True,False,False,
+7H2F,6,4.033,False,7IAQ,0.041,0.0,5.033850193023682,0.3516414165496826,True,False,False,True,True,False,False,
+7VLH,6,0.713,True,7VLI,0.061,5.0,5.270059108734131,0.2970065474510193,True,False,False,False,False,False,False,PB18 failed: minimum_distance_to_protein

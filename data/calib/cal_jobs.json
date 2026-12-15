@@ -1,0 +1,457 @@
+[
+  {
+    "id": "7IB3|0.0",
+    "model": "data/calib/ref_7IB3.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|0.40",
+    "model": "data/calib/7IB3_t0.40.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|0.60",
+    "model": "data/calib/7IB3_t0.60.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|0.80",
+    "model": "data/calib/7IB3_t0.80.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|0.90",
+    "model": "data/calib/7IB3_t0.90.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|1.00",
+    "model": "data/calib/7IB3_t1.00.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|1.10",
+    "model": "data/calib/7IB3_t1.10.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|1.20",
+    "model": "data/calib/7IB3_t1.20.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|1.30",
+    "model": "data/calib/7IB3_t1.30.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|1.40",
+    "model": "data/calib/7IB3_t1.40.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|1.50",
+    "model": "data/calib/7IB3_t1.50.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|1.70",
+    "model": "data/calib/7IB3_t1.70.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IB3|2.00",
+    "model": "data/calib/7IB3_t2.00.pdb",
+    "ref": "data/calib/ref_7IB3.pdb"
+  },
+  {
+    "id": "7IAW|0.0",
+    "model": "data/calib/ref_7IAW.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|0.40",
+    "model": "data/calib/7IAW_t0.40.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|0.60",
+    "model": "data/calib/7IAW_t0.60.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|0.80",
+    "model": "data/calib/7IAW_t0.80.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|0.90",
+    "model": "data/calib/7IAW_t0.90.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|1.00",
+    "model": "data/calib/7IAW_t1.00.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|1.10",
+    "model": "data/calib/7IAW_t1.10.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|1.20",
+    "model": "data/calib/7IAW_t1.20.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|1.30",
+    "model": "data/calib/7IAW_t1.30.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|1.40",
+    "model": "data/calib/7IAW_t1.40.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|1.50",
+    "model": "data/calib/7IAW_t1.50.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|1.70",
+    "model": "data/calib/7IAW_t1.70.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "7IAW|2.00",
+    "model": "data/calib/7IAW_t2.00.pdb",
+    "ref": "data/calib/ref_7IAW.pdb"
+  },
+  {
+    "id": "9RM6|0.0",
+    "model": "data/calib/ref_9RM6.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|0.40",
+    "model": "data/calib/9RM6_t0.40.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|0.60",
+    "model": "data/calib/9RM6_t0.60.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|0.80",
+    "model": "data/calib/9RM6_t0.80.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|0.90",
+    "model": "data/calib/9RM6_t0.90.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|1.00",
+    "model": "data/calib/9RM6_t1.00.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|1.10",
+    "model": "data/calib/9RM6_t1.10.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|1.20",
+    "model": "data/calib/9RM6_t1.20.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|1.30",
+    "model": "data/calib/9RM6_t1.30.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|1.40",
+    "model": "data/calib/9RM6_t1.40.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|1.50",
+    "model": "data/calib/9RM6_t1.50.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|1.70",
+    "model": "data/calib/9RM6_t1.70.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM6|2.00",
+    "model": "data/calib/9RM6_t2.00.pdb",
+    "ref": "data/calib/ref_9RM6.pdb"
+  },
+  {
+    "id": "9RM4|0.0",
+    "model": "data/calib/ref_9RM4.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|0.40",
+    "model": "data/calib/9RM4_t0.40.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|0.60",
+    "model": "data/calib/9RM4_t0.60.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|0.80",
+    "model": "data/calib/9RM4_t0.80.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|0.90",
+    "model": "data/calib/9RM4_t0.90.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|1.00",
+    "model": "data/calib/9RM4_t1.00.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|1.10",
+    "model": "data/calib/9RM4_t1.10.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|1.20",
+    "model": "data/calib/9RM4_t1.20.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|1.30",
+    "model": "data/calib/9RM4_t1.30.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|1.40",
+    "model": "data/calib/9RM4_t1.40.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|1.50",
+    "model": "data/calib/9RM4_t1.50.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|1.70",
+    "model": "data/calib/9RM4_t1.70.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "9RM4|2.00",
+    "model": "data/calib/9RM4_t2.00.pdb",
+    "ref": "data/calib/ref_9RM4.pdb"
+  },
+  {
+    "id": "8RS6|0.0",
+    "model": "data/calib/ref_8RS6.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|0.40",
+    "model": "data/calib/8RS6_t0.40.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|0.60",
+    "model": "data/calib/8RS6_t0.60.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|0.80",
+    "model": "data/calib/8RS6_t0.80.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|0.90",
+    "model": "data/calib/8RS6_t0.90.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|1.00",
+    "model": "data/calib/8RS6_t1.00.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|1.10",
+    "model": "data/calib/8RS6_t1.10.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|1.20",
+    "model": "data/calib/8RS6_t1.20.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|1.30",
+    "model": "data/calib/8RS6_t1.30.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|1.40",
+    "model": "data/calib/8RS6_t1.40.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|1.50",
+    "model": "data/calib/8RS6_t1.50.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|1.70",
+    "model": "data/calib/8RS6_t1.70.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "8RS6|2.00",
+    "model": "data/calib/8RS6_t2.00.pdb",
+    "ref": "data/calib/ref_8RS6.pdb"
+  },
+  {
+    "id": "7I9J|0.0",
+    "model": "data/calib/ref_7I9J.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|0.40",
+    "model": "data/calib/7I9J_t0.40.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|0.60",
+    "model": "data/calib/7I9J_t0.60.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|0.80",
+    "model": "data/calib/7I9J_t0.80.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|0.90",
+    "model": "data/calib/7I9J_t0.90.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|1.00",
+    "model": "data/calib/7I9J_t1.00.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|1.10",
+    "model": "data/calib/7I9J_t1.10.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|1.20",
+    "model": "data/calib/7I9J_t1.20.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|1.30",
+    "model": "data/calib/7I9J_t1.30.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|1.40",
+    "model": "data/calib/7I9J_t1.40.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|1.50",
+    "model": "data/calib/7I9J_t1.50.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|1.70",
+    "model": "data/calib/7I9J_t1.70.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "7I9J|2.00",
+    "model": "data/calib/7I9J_t2.00.pdb",
+    "ref": "data/calib/ref_7I9J.pdb"
+  },
+  {
+    "id": "9IBY|0.0",
+    "model": "data/calib/ref_9IBY.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|0.40",
+    "model": "data/calib/9IBY_t0.40.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|0.60",
+    "model": "data/calib/9IBY_t0.60.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|0.80",
+    "model": "data/calib/9IBY_t0.80.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|0.90",
+    "model": "data/calib/9IBY_t0.90.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|1.00",
+    "model": "data/calib/9IBY_t1.00.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|1.10",
+    "model": "data/calib/9IBY_t1.10.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|1.20",
+    "model": "data/calib/9IBY_t1.20.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|1.30",
+    "model": "data/calib/9IBY_t1.30.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|1.40",
+    "model": "data/calib/9IBY_t1.40.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|1.50",
+    "model": "data/calib/9IBY_t1.50.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|1.70",
+    "model": "data/calib/9IBY_t1.70.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  },
+  {
+    "id": "9IBY|2.00",
+    "model": "data/calib/9IBY_t2.00.pdb",
+    "ref": "data/calib/ref_9IBY.pdb"
+  }
+]

@@ -1,0 +1,176 @@
+name,sample,n_centres,chiral_ok,detail
+7HP9_A1BGP,0,2,0,"agrees 1/2; inverted 1, undefined-in-pose 0"
+7HP9_A1BGP,1,2,0,"agrees 1/2; inverted 1, undefined-in-pose 0"
+7HP9_A1BGP,2,2,0,"agrees 1/2; inverted 1, undefined-in-pose 0"
+7HP9_A1BGP,3,2,0,"agrees 1/2; inverted 1, undefined-in-pose 0"
+7HP9_A1BGP,4,2,0,"agrees 1/2; inverted 1, undefined-in-pose 0"
+7HPC_A1BGW,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HPC_A1BGW,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HPC_A1BGW,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HPC_A1BGW,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HPC_A1BGW,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HPG_A1BGT,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HPG_A1BGT,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HPG_A1BGT,2,1,1,all centres agree
+7HPG_A1BGT,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HPG_A1BGT,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9U_A1B9E,0,1,1,all centres agree
+7I9U_A1B9E,1,1,1,all centres agree
+7I9U_A1B9E,2,1,1,all centres agree
+7I9U_A1B9E,3,1,1,all centres agree
+7I9U_A1B9E,4,1,1,all centres agree
+7I9Y_A1B8P,0,1,1,all centres agree
+7I9Y_A1B8P,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9Y_A1B8P,2,1,1,all centres agree
+7I9Y_A1B8P,3,1,1,all centres agree
+7I9Y_A1B8P,4,1,1,all centres agree
+7H1L_A1AJM,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H1L_A1AJM,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H1L_A1AJM,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H1L_A1AJM,3,1,1,all centres agree
+7H1L_A1AJM,4,1,1,all centres agree
+7H1N_U4C,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H1N_U4C,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H1N_U4C,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H1N_U4C,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H1N_U4C,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H1W_A1AJT,0,1,1,all centres agree
+7H1W_A1AJT,1,1,1,all centres agree
+7H1W_A1AJT,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H1W_A1AJT,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H1W_A1AJT,4,1,1,all centres agree
+7H22_YX6,0,1,1,all centres agree
+7H22_YX6,1,1,1,all centres agree
+7H22_YX6,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H22_YX6,3,1,1,all centres agree
+7H22_YX6,4,1,1,all centres agree
+7H2G_ZA9,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H2G_ZA9,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H2G_ZA9,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H2G_ZA9,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H2G_ZA9,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H2H_A1AJ4,0,2,0,"agrees 1/2; inverted 1, undefined-in-pose 0"
+7H2H_A1AJ4,1,2,0,"agrees 0/2; inverted 2, undefined-in-pose 0"
+7H2H_A1AJ4,2,2,0,"agrees 0/2; inverted 2, undefined-in-pose 0"
+7H2H_A1AJ4,3,2,0,"agrees 0/2; inverted 2, undefined-in-pose 0"
+7H2H_A1AJ4,4,2,0,"agrees 0/2; inverted 2, undefined-in-pose 0"
+7H2J_K07,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H2J_K07,1,1,1,all centres agree
+7H2J_K07,2,1,1,all centres agree
+7H2J_K07,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H2J_K07,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7H2K_A1AJ7,0,1,1,all centres agree
+7H2K_A1AJ7,1,1,1,all centres agree
+7H2K_A1AJ7,2,1,1,all centres agree
+7H2K_A1AJ7,3,1,1,all centres agree
+7H2K_A1AJ7,4,1,1,all centres agree
+7HOK_O2J,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HOK_O2J,1,1,1,all centres agree
+7HOK_O2J,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HOK_O2J,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HOK_O2J,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HOM_A1BGH,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HOM_A1BGH,1,1,1,all centres agree
+7HOM_A1BGH,2,1,1,all centres agree
+7HOM_A1BGH,3,1,1,all centres agree
+7HOM_A1BGH,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7HPA_A1BGQ,0,1,1,all centres agree
+7HPA_A1BGQ,1,1,1,all centres agree
+7HPA_A1BGQ,2,1,1,all centres agree
+7HPA_A1BGQ,3,1,1,all centres agree
+7HPA_A1BGQ,4,1,1,all centres agree
+7HPF_A1BG9,0,1,1,all centres agree
+7HPF_A1BG9,1,1,1,all centres agree
+7HPF_A1BG9,2,1,1,all centres agree
+7HPF_A1BG9,3,1,1,all centres agree
+7HPF_A1BG9,4,1,1,all centres agree
+7I1Z_A1BXQ,0,1,1,all centres agree
+7I1Z_A1BXQ,1,1,1,all centres agree
+7I1Z_A1BXQ,2,1,1,all centres agree
+7I1Z_A1BXQ,3,1,1,all centres agree
+7I1Z_A1BXQ,4,1,1,all centres agree
+7I20_A1BXR,0,1,1,all centres agree
+7I20_A1BXR,1,1,1,all centres agree
+7I20_A1BXR,2,1,1,all centres agree
+7I20_A1BXR,3,1,1,all centres agree
+7I20_A1BXR,4,1,1,all centres agree
+7I21_A1BXS,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I21_A1BXS,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I21_A1BXS,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I21_A1BXS,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I21_A1BXS,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9M_A1B86,0,1,1,all centres agree
+7I9M_A1B86,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9M_A1B86,2,1,1,all centres agree
+7I9M_A1B86,3,1,1,all centres agree
+7I9M_A1B86,4,1,1,all centres agree
+7I9Q_A1B9L,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9Q_A1B9L,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9Q_A1B9L,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9Q_A1B9L,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9Q_A1B9L,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9R_A1B9M,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9R_A1B9M,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9R_A1B9M,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9R_A1B9M,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9R_A1B9M,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9Z_A1B8O,0,1,1,all centres agree
+7I9Z_A1B8O,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9Z_A1B8O,2,1,1,all centres agree
+7I9Z_A1B8O,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7I9Z_A1B8O,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAA_A1B8T,0,1,1,all centres agree
+7IAA_A1B8T,1,1,1,all centres agree
+7IAA_A1B8T,2,1,1,all centres agree
+7IAA_A1B8T,3,1,1,all centres agree
+7IAA_A1B8T,4,1,1,all centres agree
+7IAF_A1B9K,0,1,1,all centres agree
+7IAF_A1B9K,1,1,1,all centres agree
+7IAF_A1B9K,2,1,1,all centres agree
+7IAF_A1B9K,3,1,1,all centres agree
+7IAF_A1B9K,4,1,1,all centres agree
+7IAG_A1B9B,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAG_A1B9B,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAG_A1B9B,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAG_A1B9B,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAG_A1B9B,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAH_A1B84,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAH_A1B84,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAH_A1B84,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAH_A1B84,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAH_A1B84,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAL_A1B80,0,1,1,all centres agree
+7IAL_A1B80,1,1,1,all centres agree
+7IAL_A1B80,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAL_A1B80,3,1,1,all centres agree
+7IAL_A1B80,4,1,1,all centres agree
+7IAN_A1B8Y,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAN_A1B8Y,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAN_A1B8Y,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAN_A1B8Y,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAN_A1B8Y,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAO_A1B8X,0,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAO_A1B8X,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAO_A1B8X,2,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAO_A1B8X,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAO_A1B8X,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAQ_A1CD2,0,2,0,"agrees 0/2; inverted 2, undefined-in-pose 0"
+7IAQ_A1CD2,1,2,0,"agrees 0/2; inverted 2, undefined-in-pose 0"
+7IAQ_A1CD2,2,2,1,all centres agree
+7IAQ_A1CD2,3,2,1,all centres agree
+7IAQ_A1CD2,4,2,0,"agrees 1/2; inverted 1, undefined-in-pose 0"
+7IAX_A1CDX,0,1,1,all centres agree
+7IAX_A1CDX,1,1,1,all centres agree
+7IAX_A1CDX,2,1,1,all centres agree
+7IAX_A1CDX,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+7IAX_A1CDX,4,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+9RGF_A1JF3,0,1,1,all centres agree
+9RGF_A1JF3,1,1,1,all centres agree
+9RGF_A1JF3,2,1,1,all centres agree
+9RGF_A1JF3,3,1,1,all centres agree
+9RGF_A1JF3,4,1,1,all centres agree
+9RGG_A1JF2,0,1,1,all centres agree
+9RGG_A1JF2,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+9RGG_A1JF2,2,1,1,all centres agree
+9RGG_A1JF2,3,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+9RGG_A1JF2,4,1,1,all centres agree

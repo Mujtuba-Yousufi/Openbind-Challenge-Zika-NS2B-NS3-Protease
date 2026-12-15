@@ -1,0 +1,31 @@
+pool: 33 compounds, 165 samples
+
+measurable        : 165/165
+d_cat <= 11.83   : 165/165 samples = 100.0%
+compounds with 0  : 0  []
+-> pxb2_dcat.csv
+PoseBusters on 165 samples (0 already done)
+  25/165  7s  0.28s/pose  eta 1m
+  50/165  13s  0.27s/pose  eta 1m
+  75/165  23s  0.30s/pose  eta 0m
+  100/165  31s  0.31s/pose  eta 0m
+  125/165  37s  0.30s/pose  eta 0m
+  150/165  43s  0.29s/pose  eta 0m
+-> pxb2_pb.csv
+compounds              : 33
+samples measurable     : 165
+
+G1 sample d_cat pass   : 165/165 = 100.0%   (predicted >= 90%)
+G1 offsite casualties  : 0 (predicted <= 15)
+G2 pb22 casualties     : 3 (predicted <= 28, i.e. >= 93% clean)
+G2 fully gated         : 30/33 = 90.9%
+G3 gated only in 6-10  : 0 (predicted 10-60)
+
+   busted samples      : 165
+   pb18 pass           : 123/165 = 74.5%
+   pb22 pass           : 118/165 = 71.5%
+   top failed checks   : [('minimum_distance_to_protein', 33), ('tetrahedral_chirality', 10), ('non-aromatic_ring_non-flatness', 8), ('aromatic_ring_flatness', 1)]
+
+-> pxb2_selected.csv and 33 poses in submission_pxb2/
+
+selected 33 compounds; tiers {'pb22_casualty': 3, 'gated': 30}

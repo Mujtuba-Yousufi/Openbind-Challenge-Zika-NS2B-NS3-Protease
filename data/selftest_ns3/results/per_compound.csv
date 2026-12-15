@@ -1,0 +1,6 @@
+Molecule_Name,BiSyRMSD,LDDT-PLI,LDDT-LP,evaluable,rmsd_gate,pli_gate,pb18_gate,pb22_gate,pb_error,success_pb18,success_pb22
+7I9J,1.7288783737967606e-06,1.0,1.0,True,True,True,True,True,,True,True
+7IAW,2.38251595874317e-06,1.0,1.0,True,True,True,True,True,,True,True
+7IB3,3.0500341381412e-06,1.0,1.0,True,True,True,True,True,,True,True
+9RM4,8.723617952455243e-07,1.0,1.0,True,True,True,True,True,,True,True
+9RM6,4.832810418520239e-07,1.0,1.0,True,True,True,True,True,,True,True

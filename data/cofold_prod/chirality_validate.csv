@@ -1,0 +1,85 @@
+name,n_centres,cip_ok,pb_chirality_fail,pb18,pb22,detail
+blind_challenge_014,1,1,0,1,1,all centres agree
+blind_challenge_015,1,1,0,1,1,all centres agree
+blind_challenge_017,1,1,0,1,1,all centres agree
+blind_challenge_019,2,1,0,1,1,all centres agree
+blind_challenge_020,1,1,0,1,1,all centres agree
+blind_challenge_025,1,1,0,1,1,all centres agree
+blind_challenge_084,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_098,1,1,0,1,1,all centres agree
+blind_challenge_105,1,1,0,1,1,all centres agree
+blind_challenge_106,2,1,0,1,1,all centres agree
+blind_challenge_108,1,1,0,1,1,all centres agree
+blind_challenge_110,3,0,1,1,0,"agrees 1/3; inverted 2, undefined-in-pose 0"
+blind_challenge_112,1,1,0,1,1,all centres agree
+blind_challenge_129,1,1,0,1,1,all centres agree
+blind_challenge_132,1,1,0,1,1,all centres agree
+blind_challenge_134,1,1,0,1,1,all centres agree
+blind_challenge_138,1,1,0,1,1,all centres agree
+blind_challenge_156,1,1,0,1,1,all centres agree
+blind_challenge_158,2,0,1,1,0,"agrees 0/2; inverted 2, undefined-in-pose 0"
+blind_challenge_178,1,1,0,1,1,all centres agree
+blind_challenge_181,1,1,0,1,1,all centres agree
+blind_challenge_183,1,1,0,1,1,all centres agree
+blind_challenge_186,1,1,0,1,1,all centres agree
+blind_challenge_189,1,1,0,1,1,all centres agree
+blind_challenge_190,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_192,1,1,0,1,1,all centres agree
+blind_challenge_194,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_197,1,1,0,1,1,all centres agree
+blind_challenge_199,1,1,0,1,1,all centres agree
+blind_challenge_201,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_202,2,0,1,1,0,"agrees 0/2; inverted 2, undefined-in-pose 0"
+blind_challenge_206,1,1,0,1,1,all centres agree
+blind_challenge_210,1,1,0,1,1,all centres agree
+blind_challenge_211,1,1,0,1,1,all centres agree
+blind_challenge_215,1,1,0,1,1,all centres agree
+blind_challenge_219,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_224,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_225,1,1,0,1,1,all centres agree
+blind_challenge_226,1,1,0,1,1,all centres agree
+blind_challenge_231,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_241,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_251,1,1,0,1,1,all centres agree
+blind_challenge_259,1,1,0,1,1,all centres agree
+blind_challenge_263,2,0,1,1,0,"agrees 0/2; inverted 2, undefined-in-pose 0"
+blind_challenge_267,1,1,0,1,1,all centres agree
+blind_challenge_269,1,1,0,1,1,all centres agree
+blind_challenge_272,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_274,1,1,0,1,1,all centres agree
+blind_challenge_282,1,1,0,1,1,all centres agree
+blind_challenge_283,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_285,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_286,1,1,0,1,1,all centres agree
+blind_challenge_287,2,1,0,1,1,all centres agree
+blind_challenge_289,1,1,0,1,1,all centres agree
+blind_challenge_290,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_297,1,1,0,1,1,all centres agree
+blind_challenge_301,1,1,0,1,1,all centres agree
+blind_challenge_302,1,1,0,1,1,all centres agree
+blind_challenge_304,1,1,0,1,1,all centres agree
+blind_challenge_306,1,1,0,1,1,all centres agree
+blind_challenge_307,1,1,0,1,1,all centres agree
+blind_challenge_310,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_320,1,1,0,1,1,all centres agree
+blind_challenge_337,1,1,0,1,1,all centres agree
+blind_challenge_338,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_340,1,0,0,1,1,"agrees 0/1; inverted 0, undefined-in-pose 1"
+blind_challenge_341,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_365,1,1,0,1,1,all centres agree
+blind_challenge_367,1,1,0,1,1,all centres agree
+blind_challenge_368,2,1,0,1,1,all centres agree
+blind_challenge_369,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_371,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_372,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_373,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_375,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_383,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_385,2,0,1,1,0,"agrees 0/2; inverted 2, undefined-in-pose 0"
+blind_challenge_386,1,1,0,1,1,all centres agree
+blind_challenge_388,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_389,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_390,1,0,1,1,0,"agrees 0/1; inverted 1, undefined-in-pose 0"
+blind_challenge_392,1,1,0,1,1,all centres agree
+blind_challenge_394,1,1,0,1,1,all centres agree
+blind_challenge_395,2,1,0,1,1,all centres agree

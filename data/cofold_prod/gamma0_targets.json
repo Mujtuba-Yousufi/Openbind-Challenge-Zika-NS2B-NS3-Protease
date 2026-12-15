@@ -1,0 +1,436 @@
+[
+ {
+  "name": "blind_challenge_020",
+  "stratum": "A_miss_both",
+  "d42": 22.948,
+  "d101": 24.79,
+  "frac": 0.6
+ },
+ {
+  "name": "blind_challenge_026",
+  "stratum": "A_miss_both",
+  "d42": 2.707,
+  "d101": 4.783,
+  "frac": 0.778
+ },
+ {
+  "name": "blind_challenge_027",
+  "stratum": "A_miss_both",
+  "d42": 2.606,
+  "d101": 2.59,
+  "frac": 0.833
+ },
+ {
+  "name": "blind_challenge_028",
+  "stratum": "A_miss_both",
+  "d42": 3.717,
+  "d101": 3.997,
+  "frac": 0.909
+ },
+ {
+  "name": "blind_challenge_029",
+  "stratum": "A_miss_both",
+  "d42": 3.761,
+  "d101": 3.723,
+  "frac": 1.0
+ },
+ {
+  "name": "blind_challenge_030",
+  "stratum": "A_miss_both",
+  "d42": 2.525,
+  "d101": 2.497,
+  "frac": 1.0
+ },
+ {
+  "name": "blind_challenge_031",
+  "stratum": "A_miss_both",
+  "d42": 3.8,
+  "d101": 3.349,
+  "frac": 0.786
+ },
+ {
+  "name": "blind_challenge_039",
+  "stratum": "A_miss_both",
+  "d42": 4.049,
+  "d101": 4.001,
+  "frac": 0.909
+ },
+ {
+  "name": "blind_challenge_040",
+  "stratum": "A_miss_both",
+  "d42": 2.628,
+  "d101": 2.957,
+  "frac": 0.917
+ },
+ {
+  "name": "blind_challenge_043",
+  "stratum": "A_miss_both",
+  "d42": 3.744,
+  "d101": 3.781,
+  "frac": 0.909
+ },
+ {
+  "name": "blind_challenge_045",
+  "stratum": "A_miss_both",
+  "d42": 2.443,
+  "d101": 2.372,
+  "frac": 1.0
+ },
+ {
+  "name": "blind_challenge_087",
+  "stratum": "A_miss_both",
+  "d42": 2.159,
+  "d101": 3.54,
+  "frac": 0.682
+ },
+ {
+  "name": "blind_challenge_089",
+  "stratum": "A_miss_both",
+  "d42": 4.285,
+  "d101": 2.646,
+  "frac": 0.708
+ },
+ {
+  "name": "blind_challenge_090",
+  "stratum": "A_miss_both",
+  "d42": 4.263,
+  "d101": 4.305,
+  "frac": 0.68
+ },
+ {
+  "name": "blind_challenge_091",
+  "stratum": "A_miss_both",
+  "d42": 6.898,
+  "d101": 2.103,
+  "frac": 0.652
+ },
+ {
+  "name": "blind_challenge_095",
+  "stratum": "A_miss_both",
+  "d42": 7.193,
+  "d101": 7.347,
+  "frac": 0.857
+ },
+ {
+  "name": "blind_challenge_096",
+  "stratum": "A_miss_both",
+  "d42": 7.877,
+  "d101": 7.776,
+  "frac": 0.824
+ },
+ {
+  "name": "blind_challenge_100",
+  "stratum": "A_miss_both",
+  "d42": 4.212,
+  "d101": 4.263,
+  "frac": 0.68
+ },
+ {
+  "name": "blind_challenge_111",
+  "stratum": "A_miss_both",
+  "d42": 23.716,
+  "d101": 23.823,
+  "frac": 0.609
+ },
+ {
+  "name": "blind_challenge_112",
+  "stratum": "A_miss_both",
+  "d42": 3.812,
+  "d101": 3.823,
+  "frac": 0.619
+ },
+ {
+  "name": "blind_challenge_146",
+  "stratum": "A_miss_both",
+  "d42": 6.93,
+  "d101": 6.962,
+  "frac": 0.81
+ },
+ {
+  "name": "blind_challenge_239",
+  "stratum": "A_miss_both",
+  "d42": 8.308,
+  "d101": 8.244,
+  "frac": 0.905
+ },
+ {
+  "name": "blind_challenge_247",
+  "stratum": "A_miss_both",
+  "d42": 8.385,
+  "d101": 8.343,
+  "frac": 0.909
+ },
+ {
+  "name": "blind_challenge_248",
+  "stratum": "A_miss_both",
+  "d42": 6.974,
+  "d101": 6.937,
+  "frac": 0.895
+ },
+ {
+  "name": "blind_challenge_319",
+  "stratum": "A_miss_both",
+  "d42": 3.489,
+  "d101": 3.62,
+  "frac": 0.6
+ },
+ {
+  "name": "blind_challenge_321",
+  "stratum": "A_miss_both",
+  "d42": 8.021,
+  "d101": 7.393,
+  "frac": 0.909
+ },
+ {
+  "name": "blind_challenge_322",
+  "stratum": "A_miss_both",
+  "d42": 5.16,
+  "d101": 5.151,
+  "frac": 0.857
+ },
+ {
+  "name": "blind_challenge_328",
+  "stratum": "A_miss_both",
+  "d42": 3.76,
+  "d101": 3.722,
+  "frac": 0.909
+ },
+ {
+  "name": "blind_challenge_329",
+  "stratum": "A_miss_both",
+  "d42": 2.437,
+  "d101": 2.475,
+  "frac": 0.846
+ },
+ {
+  "name": "blind_challenge_330",
+  "stratum": "A_miss_both",
+  "d42": 9.742,
+  "d101": 9.525,
+  "frac": 0.938
+ },
+ {
+  "name": "blind_challenge_331",
+  "stratum": "A_miss_both",
+  "d42": 2.455,
+  "d101": 2.541,
+  "frac": 0.733
+ },
+ {
+  "name": "blind_challenge_333",
+  "stratum": "A_miss_both",
+  "d42": 4.957,
+  "d101": 4.883,
+  "frac": 0.667
+ },
+ {
+  "name": "blind_challenge_335",
+  "stratum": "A_miss_both",
+  "d42": 2.41,
+  "d101": 2.425,
+  "frac": 0.846
+ },
+ {
+  "name": "blind_challenge_345",
+  "stratum": "A_miss_both",
+  "d42": 3.988,
+  "d101": 4.014,
+  "frac": 0.917
+ },
+ {
+  "name": "blind_challenge_346",
+  "stratum": "A_miss_both",
+  "d42": 8.682,
+  "d101": 8.449,
+  "frac": 0.6
+ },
+ {
+  "name": "blind_challenge_347",
+  "stratum": "A_miss_both",
+  "d42": 7.16,
+  "d101": 6.879,
+  "frac": 0.909
+ },
+ {
+  "name": "blind_challenge_349",
+  "stratum": "A_miss_both",
+  "d42": 3.911,
+  "d101": 2.361,
+  "frac": 0.769
+ },
+ {
+  "name": "blind_challenge_350",
+  "stratum": "A_miss_both",
+  "d42": 6.02,
+  "d101": 5.897,
+  "frac": 0.867
+ },
+ {
+  "name": "blind_challenge_352",
+  "stratum": "A_miss_both",
+  "d42": 7.523,
+  "d101": 7.638,
+  "frac": 0.846
+ },
+ {
+  "name": "blind_challenge_353",
+  "stratum": "A_miss_both",
+  "d42": 6.933,
+  "d101": 7.173,
+  "frac": 0.909
+ },
+ {
+  "name": "blind_challenge_354",
+  "stratum": "A_miss_both",
+  "d42": 2.996,
+  "d101": 2.816,
+  "frac": 0.833
+ },
+ {
+  "name": "blind_challenge_357",
+  "stratum": "A_miss_both",
+  "d42": 2.525,
+  "d101": 2.691,
+  "frac": 0.727
+ },
+ {
+  "name": "blind_challenge_358",
+  "stratum": "A_miss_both",
+  "d42": 3.686,
+  "d101": 3.682,
+  "frac": 0.909
+ },
+ {
+  "name": "blind_challenge_359",
+  "stratum": "A_miss_both",
+  "d42": 4.531,
+  "d101": 4.543,
+  "frac": 0.923
+ },
+ {
+  "name": "blind_challenge_360",
+  "stratum": "A_miss_both",
+  "d42": 4.0,
+  "d101": 4.023,
+  "frac": 0.846
+ },
+ {
+  "name": "blind_challenge_362",
+  "stratum": "A_miss_both",
+  "d42": 2.727,
+  "d101": 2.707,
+  "frac": 0.909
+ },
+ {
+  "name": "blind_challenge_369",
+  "stratum": "A_miss_both",
+  "d42": 5.617,
+  "d101": 5.618,
+  "frac": 0.72
+ },
+ {
+  "name": "blind_challenge_014",
+  "stratum": "B_fragile_hit",
+  "d42": 1.974,
+  "d101": 1.926,
+  "frac": 0.636
+ },
+ {
+  "name": "blind_challenge_059",
+  "stratum": "B_fragile_hit",
+  "d42": 1.781,
+  "d101": 1.784,
+  "frac": 1.0
+ },
+ {
+  "name": "blind_challenge_139",
+  "stratum": "B_fragile_hit",
+  "d42": 1.835,
+  "d101": 1.375,
+  "frac": 0.71
+ },
+ {
+  "name": "blind_challenge_169",
+  "stratum": "B_fragile_hit",
+  "d42": 1.986,
+  "d101": 1.94,
+  "frac": 0.677
+ },
+ {
+  "name": "blind_challenge_170",
+  "stratum": "B_fragile_hit",
+  "d42": 1.767,
+  "d101": 1.946,
+  "frac": 0.906
+ },
+ {
+  "name": "blind_challenge_223",
+  "stratum": "B_fragile_hit",
+  "d42": 1.764,
+  "d101": 1.845,
+  "frac": 0.871
+ },
+ {
+  "name": "blind_challenge_236",
+  "stratum": "B_fragile_hit",
+  "d42": 0.758,
+  "d101": 1.793,
+  "frac": 0.806
+ },
+ {
+  "name": "blind_challenge_025",
+  "stratum": "C_draw_flip",
+  "d42": 2.644,
+  "d101": 1.906,
+  "frac": 0.733
+ },
+ {
+  "name": "blind_challenge_066",
+  "stratum": "C_draw_flip",
+  "d42": 2.834,
+  "d101": 1.249,
+  "frac": 0.944
+ },
+ {
+  "name": "blind_challenge_132",
+  "stratum": "C_draw_flip",
+  "d42": 2.076,
+  "d101": 1.445,
+  "frac": 0.688
+ },
+ {
+  "name": "blind_challenge_137",
+  "stratum": "C_draw_flip",
+  "d42": 2.062,
+  "d101": 1.13,
+  "frac": 0.733
+ },
+ {
+  "name": "blind_challenge_147",
+  "stratum": "C_draw_flip",
+  "d42": 2.052,
+  "d101": 1.294,
+  "frac": 0.6
+ },
+ {
+  "name": "blind_challenge_174",
+  "stratum": "C_draw_flip",
+  "d42": 1.467,
+  "d101": 2.003,
+  "frac": 0.844
+ },
+ {
+  "name": "blind_challenge_244",
+  "stratum": "C_draw_flip",
+  "d42": 2.244,
+  "d101": 1.692,
+  "frac": 0.844
+ },
+ {
+  "name": "blind_challenge_336",
+  "stratum": "C_draw_flip",
+  "d42": 3.721,
+  "d101": 1.049,
+  "frac": 0.846
+ }
+]

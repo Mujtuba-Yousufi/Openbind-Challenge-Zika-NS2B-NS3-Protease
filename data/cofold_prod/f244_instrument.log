@@ -1,0 +1,55 @@
+=== submission_corr9 ===
+coverage table : data/template_coverage_protease.csv
+  50/400
+  100/400
+  150/400
+  200/400
+  250/400
+  300/400
+  350/400
+  400/400
+
+archive submission_corr9: 400 compounds, 398 measured
+  no_mcs           2
+  receptor fit RMSD: median 0.31  max 0.44 A (gate 2.5)
+  at frac >= 0.5  (n=370): d_core median 0.61  <2 A 312 (84.3 %)  >=3 A 41
+  at frac >= 0.7  (n=316): d_core median 0.58  <2 A 279 (88.3 %)  >=3 A 24
+-> data/cofold_prod/crystal_core_submission_corr9_site0.csv
+exit=0
+=== submission_of3 ===
+coverage table : data/template_coverage_protease.csv
+  50/400
+  100/400
+  150/400
+  200/400
+  250/400
+  300/400
+  350/400
+  400/400
+
+archive submission_of3: 400 compounds, 398 measured
+  no_mcs           2
+  receptor fit RMSD: median 0.38  max 0.49 A (gate 2.5)
+  at frac >= 0.5  (n=370): d_core median 0.79  <2 A 280 (75.7 %)  >=3 A 60
+  at frac >= 0.7  (n=316): d_core median 0.72  <2 A 251 (79.4 %)  >=3 A 42
+-> data/cofold_prod/crystal_core_submission_of3_site0.csv
+exit=0
+=== submission_px ===
+coverage table : data/template_coverage_protease.csv
+  50/400
+  100/400
+  150/400
+  200/400
+  250/400
+  300/400
+  350/400
+  400/400
+
+archive submission_px: 400 compounds, 398 measured
+  no_mcs           2
+  receptor fit RMSD: median 0.31  max 0.39 A (gate 2.5)
+  at frac >= 0.5  (n=370): d_core median 0.60  <2 A 305 (82.4 %)  >=3 A 45
+  at frac >= 0.7  (n=316): d_core median 0.58  <2 A 271 (85.8 %)  >=3 A 30
+-> data/cofold_prod/crystal_core_submission_px_site0.csv
+exit=0
+ALL DONE

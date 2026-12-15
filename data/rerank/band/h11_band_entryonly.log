@@ -1,0 +1,25 @@
+H1/H2 holdout: entry only;  decoys: translate 2.0 A, rotate 90 and 180 deg about the centroid
+field: 177 ligands; profiles: (177, 8)
+QUERY SET restricted to 66 entries (data/rerank/band/queries_band_qualified.txt); the field is unchanged
+  40/177
+
+field entries excluded per query: median 1 of 177 (max 1)
+
+     score  true median  vs translate   vs rot90  vs rot180  H1
+       cov        1.000         62.1%      86.4%      77.3%  FAIL  (n=66)
+       occ        3.707        100.0%     100.0%     100.0%  PASS  (n=66)
+       con        0.903        100.0%     100.0%      98.5%  PASS  (n=66)
+ cov_typed        1.000         75.8%      84.8%      84.8%  FAIL  (n=66)
+       cfp       -0.447        100.0%      98.5%      98.5%  PASS  (n=66)
+       cfd       -0.308        100.0%      97.0%      98.5%  PASS  (n=66)
+       cfs       -0.243        100.0%      98.5%      98.5%  PASS  (n=66)
+
+         cov true - translated: median +0.085, 10th +0.000
+         occ true - translated: median +1.392, 10th +0.623
+         con true - translated: median +1.290, 10th +0.558
+   cov_typed true - translated: median +0.128, 10th +0.000
+         cfp true - translated: median +1.358, 10th +0.734
+         cfd true - translated: median +2.697, 10th +1.448
+         cfs true - translated: median +2.803, 10th +1.652
+
+H1 survivors (entry only): ['occ', 'con', 'cfp', 'cfd', 'cfs']

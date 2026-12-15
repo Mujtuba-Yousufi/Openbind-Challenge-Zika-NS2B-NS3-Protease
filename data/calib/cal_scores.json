@@ -1,0 +1,548 @@
+[
+  {
+    "id": "7IB3|0.0",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|0.40",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|0.60",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|0.80",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|0.90",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|1.00",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|1.10",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|1.20",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|1.30",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|1.40",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|1.50",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|1.70",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB3|2.00",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|0.0",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|0.40",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|0.60",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|0.80",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|0.90",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|1.00",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|1.10",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|1.20",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|1.30",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|1.40",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|1.50",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|1.70",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW|2.00",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "9RM6|0.0",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.0167991604248527e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|0.40",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 0.4001027047634125,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|0.60",
+    "LDDT-PLI": 0.9632216095924377,
+    "BiSyRMSD": 0.5992885828018188,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|0.80",
+    "LDDT-PLI": 0.9151206016540527,
+    "BiSyRMSD": 0.80020672082901,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|0.90",
+    "LDDT-PLI": 0.8941774368286133,
+    "BiSyRMSD": 0.9006655216217041,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|1.00",
+    "LDDT-PLI": 0.8809962868690491,
+    "BiSyRMSD": 0.9993923306465149,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|1.10",
+    "LDDT-PLI": 0.8470425009727478,
+    "BiSyRMSD": 1.0998512506484985,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|1.20",
+    "LDDT-PLI": 0.8170055747032166,
+    "BiSyRMSD": 1.2003103494644165,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|1.30",
+    "LDDT-PLI": 0.790203332901001,
+    "BiSyRMSD": 1.3007689714431763,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|1.40",
+    "LDDT-PLI": 0.7652214169502258,
+    "BiSyRMSD": 1.3994958400726318,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|1.50",
+    "LDDT-PLI": 0.740774929523468,
+    "BiSyRMSD": 1.499955177307129,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|1.70",
+    "LDDT-PLI": 0.7060439586639404,
+    "BiSyRMSD": 1.6991406679153442,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM6|2.00",
+    "LDDT-PLI": 0.6724452376365662,
+    "BiSyRMSD": 2.0005173683166504,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|0.0",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.540208697610069e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|0.40",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 0.4001041650772095,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|0.60",
+    "LDDT-PLI": 0.9562693238258362,
+    "BiSyRMSD": 0.5992900133132935,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|0.80",
+    "LDDT-PLI": 0.9036377668380737,
+    "BiSyRMSD": 0.8002081513404846,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|0.90",
+    "LDDT-PLI": 0.8827160596847534,
+    "BiSyRMSD": 0.9006671905517578,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|1.00",
+    "LDDT-PLI": 0.8676697611808777,
+    "BiSyRMSD": 0.9993942975997925,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|1.10",
+    "LDDT-PLI": 0.8261538743972778,
+    "BiSyRMSD": 1.0998531579971313,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|1.20",
+    "LDDT-PLI": 0.7945468425750732,
+    "BiSyRMSD": 1.2003118991851807,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|1.30",
+    "LDDT-PLI": 0.7718893885612488,
+    "BiSyRMSD": 1.3007709980010986,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|1.40",
+    "LDDT-PLI": 0.7480828166007996,
+    "BiSyRMSD": 1.3994978666305542,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|1.50",
+    "LDDT-PLI": 0.7270641922950745,
+    "BiSyRMSD": 1.499956727027893,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|1.70",
+    "LDDT-PLI": 0.6889312863349915,
+    "BiSyRMSD": 1.6991429328918457,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RM4|2.00",
+    "LDDT-PLI": 0.6518265008926392,
+    "BiSyRMSD": 2.0005197525024414,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|0.0",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.6712263004592387e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|0.40",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 0.4001030921936035,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|0.60",
+    "LDDT-PLI": 0.960249662399292,
+    "BiSyRMSD": 0.5992891192436218,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|0.80",
+    "LDDT-PLI": 0.8986658453941345,
+    "BiSyRMSD": 0.8002068996429443,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|0.90",
+    "LDDT-PLI": 0.8790829181671143,
+    "BiSyRMSD": 0.900665819644928,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|1.00",
+    "LDDT-PLI": 0.8651477694511414,
+    "BiSyRMSD": 0.9993927478790283,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|1.10",
+    "LDDT-PLI": 0.828597366809845,
+    "BiSyRMSD": 1.0998517274856567,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|1.20",
+    "LDDT-PLI": 0.800595223903656,
+    "BiSyRMSD": 1.2003107070922852,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|1.30",
+    "LDDT-PLI": 0.7693434953689575,
+    "BiSyRMSD": 1.300769567489624,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|1.40",
+    "LDDT-PLI": 0.7479768991470337,
+    "BiSyRMSD": 1.3994964361190796,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|1.50",
+    "LDDT-PLI": 0.7315550446510315,
+    "BiSyRMSD": 1.4999555349349976,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|1.70",
+    "LDDT-PLI": 0.6978236436843872,
+    "BiSyRMSD": 1.6991411447525024,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8RS6|2.00",
+    "LDDT-PLI": 0.6631016135215759,
+    "BiSyRMSD": 2.0005180835723877,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|0.0",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.6869886369240703e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|0.40",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 0.40010571479797363,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|0.60",
+    "LDDT-PLI": 0.9618725776672363,
+    "BiSyRMSD": 0.5992916822433472,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|0.80",
+    "LDDT-PLI": 0.9031791687011719,
+    "BiSyRMSD": 0.800209641456604,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|0.90",
+    "LDDT-PLI": 0.889210045337677,
+    "BiSyRMSD": 0.9006685614585876,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|1.00",
+    "LDDT-PLI": 0.8713873028755188,
+    "BiSyRMSD": 0.999395489692688,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|1.10",
+    "LDDT-PLI": 0.8339731097221375,
+    "BiSyRMSD": 1.0998544692993164,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|1.20",
+    "LDDT-PLI": 0.8042226433753967,
+    "BiSyRMSD": 1.2003134489059448,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|1.30",
+    "LDDT-PLI": 0.782567024230957,
+    "BiSyRMSD": 1.3007724285125732,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|1.40",
+    "LDDT-PLI": 0.7586042284965515,
+    "BiSyRMSD": 1.399499535560608,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|1.50",
+    "LDDT-PLI": 0.732824444770813,
+    "BiSyRMSD": 1.4999585151672363,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|1.70",
+    "LDDT-PLI": 0.6981939077377319,
+    "BiSyRMSD": 1.6991443634033203,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J|2.00",
+    "LDDT-PLI": 0.6577946543693542,
+    "BiSyRMSD": 2.000521183013916,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|0.0",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 3.423260068302625e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|0.40",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 0.4001017212867737,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|0.60",
+    "LDDT-PLI": 0.9632353186607361,
+    "BiSyRMSD": 0.5992873311042786,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|0.80",
+    "LDDT-PLI": 0.9137070178985596,
+    "BiSyRMSD": 0.8002050518989563,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|0.90",
+    "LDDT-PLI": 0.8964088559150696,
+    "BiSyRMSD": 0.9006641507148743,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|1.00",
+    "LDDT-PLI": 0.8825632333755493,
+    "BiSyRMSD": 0.9993911385536194,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|1.10",
+    "LDDT-PLI": 0.8505464196205139,
+    "BiSyRMSD": 1.0998502969741821,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|1.20",
+    "LDDT-PLI": 0.82201087474823,
+    "BiSyRMSD": 1.200309157371521,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|1.30",
+    "LDDT-PLI": 0.797027051448822,
+    "BiSyRMSD": 1.3007680177688599,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|1.40",
+    "LDDT-PLI": 0.7772090435028076,
+    "BiSyRMSD": 1.3994948863983154,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|1.50",
+    "LDDT-PLI": 0.7618279457092285,
+    "BiSyRMSD": 1.4999535083770752,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|1.70",
+    "LDDT-PLI": 0.7308714389801025,
+    "BiSyRMSD": 1.699138879776001,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9IBY|2.00",
+    "LDDT-PLI": 0.6918058395385742,
+    "BiSyRMSD": 2.000516653060913,
+    "LDDT-LP": 1.0
+  }
+]

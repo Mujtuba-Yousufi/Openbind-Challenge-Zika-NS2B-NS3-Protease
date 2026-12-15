@@ -1,0 +1,27 @@
+[
+  {
+    "id": "7I9J",
+    "model": "data/selftest/complexes/7I9J.pdb",
+    "ref": "data/selftest/complexes/7I9J.pdb"
+  },
+  {
+    "id": "7IAW",
+    "model": "data/selftest/complexes/7IAW.pdb",
+    "ref": "data/selftest/complexes/7IAW.pdb"
+  },
+  {
+    "id": "7IB3",
+    "model": "data/selftest/complexes/7IB3.pdb",
+    "ref": "data/selftest/complexes/7IB3.pdb"
+  },
+  {
+    "id": "9RM4",
+    "model": "data/selftest/complexes/9RM4.pdb",
+    "ref": "data/selftest/complexes/9RM4.pdb"
+  },
+  {
+    "id": "9RM6",
+    "model": "data/selftest/complexes/9RM6.pdb",
+    "ref": "data/selftest/complexes/9RM6.pdb"
+  }
+]

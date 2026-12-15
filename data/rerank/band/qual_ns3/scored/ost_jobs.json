@@ -1,0 +1,357 @@
+[
+  {
+    "id": "5H4I",
+    "model": "data/rerank/band/qual_ns3/complexes/5H4I.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/5H4I.pdb"
+  },
+  {
+    "id": "5YOD",
+    "model": "data/rerank/band/qual_ns3/complexes/5YOD.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/5YOD.pdb"
+  },
+  {
+    "id": "6L50",
+    "model": "data/rerank/band/qual_ns3/complexes/6L50.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/6L50.pdb"
+  },
+  {
+    "id": "7H1I",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1I.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1I.pdb"
+  },
+  {
+    "id": "7H1J",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1J.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1J.pdb"
+  },
+  {
+    "id": "7H1L",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1L.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1L.pdb"
+  },
+  {
+    "id": "7H1M",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1M.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1M.pdb"
+  },
+  {
+    "id": "7H1N",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1N.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1N.pdb"
+  },
+  {
+    "id": "7H1R",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1R.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1R.pdb"
+  },
+  {
+    "id": "7H1S",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1S.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1S.pdb"
+  },
+  {
+    "id": "7H1T",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1T.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1T.pdb"
+  },
+  {
+    "id": "7H1U",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1U.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1U.pdb"
+  },
+  {
+    "id": "7H1V",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1V.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1V.pdb"
+  },
+  {
+    "id": "7H1W",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1W.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1W.pdb"
+  },
+  {
+    "id": "7H1X",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1X.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1X.pdb"
+  },
+  {
+    "id": "7H1Y",
+    "model": "data/rerank/band/qual_ns3/complexes/7H1Y.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H1Y.pdb"
+  },
+  {
+    "id": "7H20",
+    "model": "data/rerank/band/qual_ns3/complexes/7H20.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H20.pdb"
+  },
+  {
+    "id": "7H21",
+    "model": "data/rerank/band/qual_ns3/complexes/7H21.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H21.pdb"
+  },
+  {
+    "id": "7H22",
+    "model": "data/rerank/band/qual_ns3/complexes/7H22.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H22.pdb"
+  },
+  {
+    "id": "7H23",
+    "model": "data/rerank/band/qual_ns3/complexes/7H23.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H23.pdb"
+  },
+  {
+    "id": "7H24",
+    "model": "data/rerank/band/qual_ns3/complexes/7H24.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H24.pdb"
+  },
+  {
+    "id": "7H25",
+    "model": "data/rerank/band/qual_ns3/complexes/7H25.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H25.pdb"
+  },
+  {
+    "id": "7H26",
+    "model": "data/rerank/band/qual_ns3/complexes/7H26.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H26.pdb"
+  },
+  {
+    "id": "7H27",
+    "model": "data/rerank/band/qual_ns3/complexes/7H27.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H27.pdb"
+  },
+  {
+    "id": "7H28",
+    "model": "data/rerank/band/qual_ns3/complexes/7H28.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H28.pdb"
+  },
+  {
+    "id": "7H29",
+    "model": "data/rerank/band/qual_ns3/complexes/7H29.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H29.pdb"
+  },
+  {
+    "id": "7H2A",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2A.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2A.pdb"
+  },
+  {
+    "id": "7H2C",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2C.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2C.pdb"
+  },
+  {
+    "id": "7H2D",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2D.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2D.pdb"
+  },
+  {
+    "id": "7H2G",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2G.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2G.pdb"
+  },
+  {
+    "id": "7H2H",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2H.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2H.pdb"
+  },
+  {
+    "id": "7H2J",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2J.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2J.pdb"
+  },
+  {
+    "id": "7H2K",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2K.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2K.pdb"
+  },
+  {
+    "id": "7H2L",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2L.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2L.pdb"
+  },
+  {
+    "id": "7H2N",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2N.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2N.pdb"
+  },
+  {
+    "id": "7H2O",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2O.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2O.pdb"
+  },
+  {
+    "id": "7H2Q",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2Q.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2Q.pdb"
+  },
+  {
+    "id": "7H2R",
+    "model": "data/rerank/band/qual_ns3/complexes/7H2R.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7H2R.pdb"
+  },
+  {
+    "id": "7HOJ",
+    "model": "data/rerank/band/qual_ns3/complexes/7HOJ.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HOJ.pdb"
+  },
+  {
+    "id": "7HOK",
+    "model": "data/rerank/band/qual_ns3/complexes/7HOK.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HOK.pdb"
+  },
+  {
+    "id": "7HOL",
+    "model": "data/rerank/band/qual_ns3/complexes/7HOL.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HOL.pdb"
+  },
+  {
+    "id": "7HOM",
+    "model": "data/rerank/band/qual_ns3/complexes/7HOM.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HOM.pdb"
+  },
+  {
+    "id": "7HOO",
+    "model": "data/rerank/band/qual_ns3/complexes/7HOO.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HOO.pdb"
+  },
+  {
+    "id": "7HOR",
+    "model": "data/rerank/band/qual_ns3/complexes/7HOR.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HOR.pdb"
+  },
+  {
+    "id": "7HOU",
+    "model": "data/rerank/band/qual_ns3/complexes/7HOU.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HOU.pdb"
+  },
+  {
+    "id": "7HOX",
+    "model": "data/rerank/band/qual_ns3/complexes/7HOX.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HOX.pdb"
+  },
+  {
+    "id": "7HP1",
+    "model": "data/rerank/band/qual_ns3/complexes/7HP1.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HP1.pdb"
+  },
+  {
+    "id": "7HP4",
+    "model": "data/rerank/band/qual_ns3/complexes/7HP4.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HP4.pdb"
+  },
+  {
+    "id": "7HP7",
+    "model": "data/rerank/band/qual_ns3/complexes/7HP7.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7HP7.pdb"
+  },
+  {
+    "id": "7I1K",
+    "model": "data/rerank/band/qual_ns3/complexes/7I1K.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7I1K.pdb"
+  },
+  {
+    "id": "7I1M",
+    "model": "data/rerank/band/qual_ns3/complexes/7I1M.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7I1M.pdb"
+  },
+  {
+    "id": "7I1N",
+    "model": "data/rerank/band/qual_ns3/complexes/7I1N.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7I1N.pdb"
+  },
+  {
+    "id": "7I1O",
+    "model": "data/rerank/band/qual_ns3/complexes/7I1O.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7I1O.pdb"
+  },
+  {
+    "id": "7I1P",
+    "model": "data/rerank/band/qual_ns3/complexes/7I1P.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7I1P.pdb"
+  },
+  {
+    "id": "7I1Q",
+    "model": "data/rerank/band/qual_ns3/complexes/7I1Q.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7I1Q.pdb"
+  },
+  {
+    "id": "7I1V",
+    "model": "data/rerank/band/qual_ns3/complexes/7I1V.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7I1V.pdb"
+  },
+  {
+    "id": "7I9P",
+    "model": "data/rerank/band/qual_ns3/complexes/7I9P.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7I9P.pdb"
+  },
+  {
+    "id": "7IAQ",
+    "model": "data/rerank/band/qual_ns3/complexes/7IAQ.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7IAQ.pdb"
+  },
+  {
+    "id": "7IAR",
+    "model": "data/rerank/band/qual_ns3/complexes/7IAR.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7IAR.pdb"
+  },
+  {
+    "id": "7IAS",
+    "model": "data/rerank/band/qual_ns3/complexes/7IAS.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7IAS.pdb"
+  },
+  {
+    "id": "7IAT",
+    "model": "data/rerank/band/qual_ns3/complexes/7IAT.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7IAT.pdb"
+  },
+  {
+    "id": "7IAU",
+    "model": "data/rerank/band/qual_ns3/complexes/7IAU.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7IAU.pdb"
+  },
+  {
+    "id": "7IAV",
+    "model": "data/rerank/band/qual_ns3/complexes/7IAV.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7IAV.pdb"
+  },
+  {
+    "id": "7IAW",
+    "model": "data/rerank/band/qual_ns3/complexes/7IAW.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7IAW.pdb"
+  },
+  {
+    "id": "7IAX",
+    "model": "data/rerank/band/qual_ns3/complexes/7IAX.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7IAX.pdb"
+  },
+  {
+    "id": "7IAZ",
+    "model": "data/rerank/band/qual_ns3/complexes/7IAZ.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7IAZ.pdb"
+  },
+  {
+    "id": "7IB1",
+    "model": "data/rerank/band/qual_ns3/complexes/7IB1.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7IB1.pdb"
+  },
+  {
+    "id": "7VXX",
+    "model": "data/rerank/band/qual_ns3/complexes/7VXX.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7VXX.pdb"
+  },
+  {
+    "id": "7ZVV",
+    "model": "data/rerank/band/qual_ns3/complexes/7ZVV.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/7ZVV.pdb"
+  },
+  {
+    "id": "9RGF",
+    "model": "data/rerank/band/qual_ns3/complexes/9RGF.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/9RGF.pdb"
+  },
+  {
+    "id": "9RGG",
+    "model": "data/rerank/band/qual_ns3/complexes/9RGG.pdb",
+    "ref": "data/rerank/band/qual_ns3/refs/9RGG.pdb"
+  }
+]

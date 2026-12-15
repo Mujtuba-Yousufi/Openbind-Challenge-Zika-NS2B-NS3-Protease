@@ -1,0 +1,155 @@
+[
+  {
+    "case": "identity",
+    "imposed_rmsd": 0.0,
+    "BiSyRMSD": 1.0167991604248527e-06,
+    "LDDT-PLI": 1.0,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": true,
+    "pli_gate": true
+  },
+  {
+    "case": "trans_0.25A",
+    "imposed_rmsd": 0.25,
+    "BiSyRMSD": 0.24941445887088776,
+    "LDDT-PLI": 1.0,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": true,
+    "pli_gate": true
+  },
+  {
+    "case": "trans_0.50A",
+    "imposed_rmsd": 0.5,
+    "BiSyRMSD": 0.5005617141723633,
+    "LDDT-PLI": 1.0,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": true,
+    "pli_gate": true
+  },
+  {
+    "case": "trans_0.75A",
+    "imposed_rmsd": 0.75,
+    "BiSyRMSD": 0.7499772310256958,
+    "LDDT-PLI": 0.9248608350753784,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": true,
+    "pli_gate": true
+  },
+  {
+    "case": "trans_1.00A",
+    "imposed_rmsd": 1.0,
+    "BiSyRMSD": 0.9993923306465149,
+    "LDDT-PLI": 0.8809962868690491,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": true,
+    "pli_gate": true
+  },
+  {
+    "case": "trans_1.25A",
+    "imposed_rmsd": 1.25,
+    "BiSyRMSD": 1.2505395412445068,
+    "LDDT-PLI": 0.8049907684326172,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": true,
+    "pli_gate": true
+  },
+  {
+    "case": "trans_1.40A",
+    "imposed_rmsd": 1.4,
+    "BiSyRMSD": 1.3994958400726318,
+    "LDDT-PLI": 0.7652214169502258,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": true,
+    "pli_gate": false
+  },
+  {
+    "case": "trans_1.50A",
+    "imposed_rmsd": 1.5,
+    "BiSyRMSD": 1.499955177307129,
+    "LDDT-PLI": 0.740774929523468,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": true,
+    "pli_gate": false
+  },
+  {
+    "case": "trans_1.60A",
+    "imposed_rmsd": 1.6,
+    "BiSyRMSD": 1.6004139184951782,
+    "LDDT-PLI": 0.7215073704719543,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": false,
+    "pli_gate": false
+  },
+  {
+    "case": "trans_2.00A",
+    "imposed_rmsd": 2.0,
+    "BiSyRMSD": 2.0005173683166504,
+    "LDDT-PLI": 0.6724452376365662,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": false,
+    "pli_gate": false
+  },
+  {
+    "case": "trans_3.00A",
+    "imposed_rmsd": 3.0,
+    "BiSyRMSD": 2.999910593032837,
+    "LDDT-PLI": 0.49408015608787537,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": false,
+    "pli_gate": false
+  },
+  {
+    "case": "trans_5.00A",
+    "imposed_rmsd": 5.0,
+    "BiSyRMSD": 5.000429153442383,
+    "LDDT-PLI": 0.26614391803741455,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": false,
+    "pli_gate": false
+  },
+  {
+    "case": "rot_10deg",
+    "imposed_rmsd": 0.6321,
+    "BiSyRMSD": 0.6321156024932861,
+    "LDDT-PLI": 0.9309605360031128,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": true,
+    "pli_gate": true
+  },
+  {
+    "case": "rot_20deg",
+    "imposed_rmsd": 1.2595,
+    "BiSyRMSD": 1.2596009969711304,
+    "LDDT-PLI": 0.7833333611488342,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": true,
+    "pli_gate": false
+  },
+  {
+    "case": "rot_30deg",
+    "imposed_rmsd": 1.8772,
+    "BiSyRMSD": 1.877213716506958,
+    "LDDT-PLI": 0.6777372360229492,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": false,
+    "pli_gate": false
+  },
+  {
+    "case": "rot_45deg",
+    "imposed_rmsd": 2.7756,
+    "BiSyRMSD": 2.7756247520446777,
+    "LDDT-PLI": 0.5720053911209106,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": false,
+    "pli_gate": false
+  },
+  {
+    "case": "rot_90deg",
+    "imposed_rmsd": 5.1287,
+    "BiSyRMSD": 5.128817081451416,
+    "LDDT-PLI": 0.3377293646335602,
+    "LDDT-LP": 1.0,
+    "rmsd_gate": false,
+    "pli_gate": false
+  }
+]

@@ -1,0 +1,5 @@
+compound                method     rmsd   stereo note
+blind_challenge_373      confs    0.434       OK pre-min 0.963
+
+rebuilt with correct stereochemistry: 1/1
+-> data/cofold_prod/arb373_work/rebuild_pass1.json

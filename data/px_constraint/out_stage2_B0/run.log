@@ -1,0 +1,522 @@
+2026-12-11 11:42:03,641 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/batch_inference.py:835] INFO runner.batch_inference: Run infer with input=<WSLHOME>/px_work/constraint/px_stage2_B0.json, out_dir=<WSLHOME>/px_work/constraint/out_stage2_B0, sample=5
+2026-12-11 11:42:03,642 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/batch_inference.py:863] INFO runner.batch_inference: Using default params for model protenix_base_constraint_v0.5.0: cycle=10, step=200, use_msa=True
+2026-12-11 11:42:03,642 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/batch_inference.py:511] INFO runner.batch_inference: Will infer with 1 jsons
+2026-12-11 11:42:03,927 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/batch_inference.py:413] INFO runner.batch_inference: Inference by Protenix: model_size: base, with_feature: constraint, model_version: v0.5.0, dtype: bf16
+2026-12-11 11:42:03,927 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/batch_inference.py:418] INFO runner.batch_inference: Triangle_multiplicative kernel: cuequivariance, Triangle_attention kernel: cuequivariance
+2026-12-11 11:42:03,927 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/batch_inference.py:422] INFO runner.batch_inference: enable_diffusion_shared_vars_cache: True, enable_efficient_fusion: True, enable_tf32: True
+2026-12-11 11:42:03,927 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:246] INFO runner.inference: Distributed environment: world size: 1, global rank: 0, local rank: 0
+2026-12-11 11:42:03,927 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:98] INFO root: LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+2026-12-11 11:42:03,927 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:123] INFO root: Kernels will be compiled when fast_layernorm is first called.
+2026-12-11 11:42:03,927 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:127] INFO root: Finished environment initialization.
+2026-12-11 11:42:49,831 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:246] INFO runner.inference: Loading from <WSLHOME>/checkpoint/protenix_base_constraint_v0.5.0.pt, strict: False
+2026-12-11 11:42:51,252 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:246] INFO runner.inference: Sampled key: module.input_embedder.atom_attention_encoder.linear_no_bias_ref_pos.weight
+2026-12-11 11:42:51,373 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:246] INFO runner.inference: Finish loading checkpoint.
+2026-12-11 11:42:51,378 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:246] INFO runner.inference: Model parameters: 369.45M
+train scheduler 16.0
+inference scheduler 16.0
+Diffusion Module has 16.0
+  0%|          | 0/1 [00:00<?, ?it/s]2026-12-11 11:42:51,384 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/msa_search.py:252] INFO runner.msa_search: do not need to update msa result, so return itself <WSLHOME>/px_work/constraint/px_stage2_B0.json
+2026-12-11 11:42:51,384 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:428] INFO runner.inference: Loading data from <WSLHOME>/px_work/constraint/px_stage2_B0.json
+Precompute ESM embeddings
+Save sequence file to ./esm_embeddings/px_stage2_B0_prot_sequences.csv
+Part blind_challenge_025_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 13.64it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_025_1] Processed 0 sequences in total. Done!
+Part blind_challenge_025_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 145.47it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_025_2] Processed 0 sequences in total. Done!
+Part blind_challenge_027_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 138.69it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_027_1] Processed 0 sequences in total. Done!
+Part blind_challenge_027_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 133.33it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_027_2] Processed 0 sequences in total. Done!
+Part blind_challenge_028_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 153.42it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_028_1] Processed 0 sequences in total. Done!
+Part blind_challenge_028_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 159.25it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_028_2] Processed 0 sequences in total. Done!
+Part blind_challenge_029_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 156.98it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_029_1] Processed 0 sequences in total. Done!
+Part blind_challenge_029_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 137.60it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_029_2] Processed 0 sequences in total. Done!
+Part blind_challenge_030_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 169.12it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_030_1] Processed 0 sequences in total. Done!
+Part blind_challenge_030_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 161.61it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_030_2] Processed 0 sequences in total. Done!
+Part blind_challenge_034_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 175.68it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_034_1] Processed 0 sequences in total. Done!
+Part blind_challenge_034_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 157.40it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_034_2] Processed 0 sequences in total. Done!
+Part blind_challenge_040_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 186.60it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_040_1] Processed 0 sequences in total. Done!
+Part blind_challenge_040_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 188.75it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_040_2] Processed 0 sequences in total. Done!
+Part blind_challenge_043_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 291.51it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_043_1] Processed 0 sequences in total. Done!
+Part blind_challenge_043_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 212.09it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_043_2] Processed 0 sequences in total. Done!
+Part blind_challenge_045_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 247.82it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_045_1] Processed 0 sequences in total. Done!
+Part blind_challenge_045_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 228.86it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_045_2] Processed 0 sequences in total. Done!
+Part blind_challenge_047_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 407.97it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_047_1] Processed 0 sequences in total. Done!
+Part blind_challenge_047_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 299.79it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_047_2] Processed 0 sequences in total. Done!
+Part blind_challenge_087_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 392.36it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_087_1] Processed 0 sequences in total. Done!
+Part blind_challenge_087_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 335.46it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_087_2] Processed 0 sequences in total. Done!
+Part blind_challenge_089_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 409.80it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_089_1] Processed 0 sequences in total. Done!
+Part blind_challenge_089_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 338.61it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_089_2] Processed 0 sequences in total. Done!
+Part blind_challenge_090_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 202.01it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_090_1] Processed 0 sequences in total. Done!
+Part blind_challenge_090_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 281.78it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_090_2] Processed 0 sequences in total. Done!
+Part blind_challenge_091_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 343.91it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_091_1] Processed 0 sequences in total. Done!
+Part blind_challenge_091_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 308.77it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_091_2] Processed 0 sequences in total. Done!
+Part blind_challenge_100_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 391.22it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_100_1] Processed 0 sequences in total. Done!
+Part blind_challenge_100_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 305.28it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_100_2] Processed 0 sequences in total. Done!
+Part blind_challenge_112_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 388.15it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_112_1] Processed 0 sequences in total. Done!
+Part blind_challenge_112_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 328.66it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_112_2] Processed 0 sequences in total. Done!
+Part blind_challenge_239_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 311.36it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_239_1] Processed 0 sequences in total. Done!
+Part blind_challenge_239_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 308.59it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_239_2] Processed 0 sequences in total. Done!
+Part blind_challenge_247_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 349.67it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_247_1] Processed 0 sequences in total. Done!
+Part blind_challenge_247_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 227.11it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_247_2] Processed 0 sequences in total. Done!
+Part blind_challenge_321_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 245.34it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_321_1] Processed 0 sequences in total. Done!
+Part blind_challenge_321_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 249.93it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_321_2] Processed 0 sequences in total. Done!
+Part blind_challenge_322_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 240.98it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_322_1] Processed 0 sequences in total. Done!
+Part blind_challenge_322_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 247.12it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_322_2] Processed 0 sequences in total. Done!
+Part blind_challenge_328_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 255.49it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_328_1] Processed 0 sequences in total. Done!
+Part blind_challenge_328_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 319.40it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_328_2] Processed 0 sequences in total. Done!
+Part blind_challenge_331_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 326.81it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_331_1] Processed 0 sequences in total. Done!
+Part blind_challenge_331_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 255.98it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_331_2] Processed 0 sequences in total. Done!
+Part blind_challenge_333_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 319.13it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_333_1] Processed 0 sequences in total. Done!
+Part blind_challenge_333_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 188.49it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_333_2] Processed 0 sequences in total. Done!
+Part blind_challenge_334_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 276.40it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_334_1] Processed 0 sequences in total. Done!
+Part blind_challenge_334_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 208.71it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_334_2] Processed 0 sequences in total. Done!
+Part blind_challenge_335_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 256.60it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_335_1] Processed 0 sequences in total. Done!
+Part blind_challenge_335_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 276.98it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_335_2] Processed 0 sequences in total. Done!
+Part blind_challenge_347_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 308.84it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_347_1] Processed 0 sequences in total. Done!
+Part blind_challenge_347_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 254.02it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_347_2] Processed 0 sequences in total. Done!
+Part blind_challenge_352_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 106.18it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_352_1] Processed 0 sequences in total. Done!
+Part blind_challenge_352_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 174.40it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_352_2] Processed 0 sequences in total. Done!
+Part blind_challenge_354_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 158.75it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_354_1] Processed 0 sequences in total. Done!
+Part blind_challenge_354_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 161.01it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_354_2] Processed 0 sequences in total. Done!
+Part blind_challenge_357_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 191.12it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_357_1] Processed 0 sequences in total. Done!
+Part blind_challenge_357_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 172.57it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_357_2] Processed 0 sequences in total. Done!
+Part blind_challenge_358_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 162.47it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_358_1] Processed 0 sequences in total. Done!
+Part blind_challenge_358_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 149.81it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_358_2] Processed 0 sequences in total. Done!
+Part blind_challenge_359_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 209.70it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_359_1] Processed 0 sequences in total. Done!
+Part blind_challenge_359_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 198.93it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_359_2] Processed 0 sequences in total. Done!
+Part blind_challenge_361_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 187.63it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_361_1] Processed 0 sequences in total. Done!
+Part blind_challenge_361_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 167.81it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_361_2] Processed 0 sequences in total. Done!
+Part blind_challenge_362_1: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 196.94it/s]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_362_1] Processed 0 sequences in total. Done!
+Part blind_challenge_362_2: 1 sequences.
+
+  0%|          | 0/1 [00:00<?, ?it/s][A100%|██████████| 1/1 [00:00<00:00, 166.41it/s]
+2026-12-11 11:43:39,721 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_025...
+2026-12-11 11:43:56,747 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:43:56,898 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:43:57,057 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (1/33)] blind_challenge_025 [seed:42]: N_asym 3, N_token 229, N_atom 1641, N_msa 927
+2026-12-11 11:44:02,343 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/cuequivariance_ops/triton/cache_manager.py:121] WARNING cuequivariance_ops.triton.cache_manager: Failed to get GPU information from pynvml: Not Supported. Using default values.
+2026-12-11 11:49:58,437 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_025 [seed:42] succeeded. Model forward time: 361.38s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:49:58,463 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_027...
+2026-12-11 11:49:58,555 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:49:58,628 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:49:58,709 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (2/33)] blind_challenge_027 [seed:42]: N_asym 3, N_token 226, N_atom 1638, N_msa 927
+2026-12-11 11:50:22,117 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_027 [seed:42] succeeded. Model forward time: 23.41s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:50:22,128 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_028...
+2026-12-11 11:50:22,252 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:50:22,316 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:50:22,407 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (3/33)] blind_challenge_028 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 11:50:45,080 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_028 [seed:42] succeeded. Model forward time: 22.67s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:50:45,091 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_029...
+2026-12-11 11:50:45,184 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:50:45,256 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:50:45,340 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (4/33)] blind_challenge_029 [seed:42]: N_asym 3, N_token 224, N_atom 1636, N_msa 927
+2026-12-11 11:51:08,225 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_029 [seed:42] succeeded. Model forward time: 22.89s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:51:08,239 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_030...
+2026-12-11 11:51:08,332 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:51:08,398 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:51:08,469 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (5/33)] blind_challenge_030 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 11:51:33,404 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_030 [seed:42] succeeded. Model forward time: 24.94s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:51:33,421 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_034...
+2026-12-11 11:51:33,502 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:51:33,568 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:51:33,649 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (6/33)] blind_challenge_034 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 11:51:57,798 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_034 [seed:42] succeeded. Model forward time: 24.15s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:51:57,813 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_040...
+2026-12-11 11:51:57,917 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:51:57,978 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:51:58,060 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (7/33)] blind_challenge_040 [seed:42]: N_asym 3, N_token 226, N_atom 1638, N_msa 927
+2026-12-11 11:52:23,167 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_040 [seed:42] succeeded. Model forward time: 25.11s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:52:23,181 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_043...
+2026-12-11 11:52:23,279 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:52:23,360 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:52:23,452 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (8/33)] blind_challenge_043 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 11:52:48,670 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_043 [seed:42] succeeded. Model forward time: 25.22s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:52:48,676 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_045...
+2026-12-11 11:52:48,790 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:52:48,858 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:52:49,127 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (9/33)] blind_challenge_045 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 11:53:14,211 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_045 [seed:42] succeeded. Model forward time: 25.08s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:53:14,222 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_047...
+2026-12-11 11:53:14,320 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:53:14,382 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:53:14,473 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (10/33)] blind_challenge_047 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 11:53:40,170 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_047 [seed:42] succeeded. Model forward time: 25.70s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:53:40,183 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_087...
+2026-12-11 11:53:40,353 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:53:40,422 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:53:40,528 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (11/33)] blind_challenge_087 [seed:42]: N_asym 3, N_token 236, N_atom 1648, N_msa 927
+2026-12-11 11:54:06,581 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_087 [seed:42] succeeded. Model forward time: 26.05s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:54:06,593 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_089...
+2026-12-11 11:54:06,721 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:54:06,792 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:54:06,877 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (12/33)] blind_challenge_089 [seed:42]: N_asym 3, N_token 238, N_atom 1650, N_msa 927
+2026-12-11 11:54:33,423 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_089 [seed:42] succeeded. Model forward time: 26.55s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:54:33,434 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_090...
+2026-12-11 11:54:33,549 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:54:33,617 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:54:33,719 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (13/33)] blind_challenge_090 [seed:42]: N_asym 3, N_token 239, N_atom 1651, N_msa 927
+2026-12-11 11:55:00,431 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_090 [seed:42] succeeded. Model forward time: 26.71s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:55:00,442 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_091...
+2026-12-11 11:55:00,553 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:55:00,620 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:55:00,707 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (14/33)] blind_challenge_091 [seed:42]: N_asym 3, N_token 237, N_atom 1649, N_msa 927
+2026-12-11 11:55:27,987 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_091 [seed:42] succeeded. Model forward time: 27.28s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:55:28,000 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_100...
+2026-12-11 11:55:28,114 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:55:28,181 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:55:28,293 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (15/33)] blind_challenge_100 [seed:42]: N_asym 3, N_token 239, N_atom 1651, N_msa 927
+2026-12-11 11:55:55,321 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_100 [seed:42] succeeded. Model forward time: 27.03s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:55:55,335 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_112...
+2026-12-11 11:55:55,478 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:55:55,544 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:55:55,620 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (16/33)] blind_challenge_112 [seed:42]: N_asym 3, N_token 235, N_atom 1647, N_msa 927
+2026-12-11 11:56:22,493 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_112 [seed:42] succeeded. Model forward time: 26.87s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:56:22,507 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_239...
+2026-12-11 11:56:22,617 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:56:22,681 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:56:22,770 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (17/33)] blind_challenge_239 [seed:42]: N_asym 3, N_token 235, N_atom 1647, N_msa 927
+2026-12-11 11:56:49,498 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_239 [seed:42] succeeded. Model forward time: 26.73s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:56:49,509 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_247...
+2026-12-11 11:56:49,618 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:56:49,686 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:56:49,778 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (18/33)] blind_challenge_247 [seed:42]: N_asym 3, N_token 236, N_atom 1648, N_msa 927
+2026-12-11 11:57:17,177 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_247 [seed:42] succeeded. Model forward time: 27.40s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:57:17,188 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_321...
+2026-12-11 11:57:17,297 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:57:17,367 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:57:17,457 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (19/33)] blind_challenge_321 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 11:57:44,013 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_321 [seed:42] succeeded. Model forward time: 26.56s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:57:44,025 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_322...
+2026-12-11 11:57:44,170 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:57:44,240 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:57:44,375 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (20/33)] blind_challenge_322 [seed:42]: N_asym 3, N_token 228, N_atom 1640, N_msa 927
+2026-12-11 11:58:10,077 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_322 [seed:42] succeeded. Model forward time: 25.70s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:58:10,091 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_328...
+2026-12-11 11:58:10,214 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:58:10,283 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:58:10,388 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (21/33)] blind_challenge_328 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 11:58:36,878 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_328 [seed:42] succeeded. Model forward time: 26.49s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:58:36,890 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_331...
+2026-12-11 11:58:36,986 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:58:37,058 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:58:37,213 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (22/33)] blind_challenge_331 [seed:42]: N_asym 3, N_token 229, N_atom 1641, N_msa 927
+2026-12-11 11:59:03,166 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_331 [seed:42] succeeded. Model forward time: 25.95s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:59:03,178 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_333...
+2026-12-11 11:59:03,276 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:59:03,348 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:59:03,444 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (23/33)] blind_challenge_333 [seed:42]: N_asym 3, N_token 229, N_atom 1641, N_msa 927
+2026-12-11 11:59:30,220 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_333 [seed:42] succeeded. Model forward time: 26.78s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:59:30,229 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_334...
+2026-12-11 11:59:30,334 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:59:30,397 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:59:30,473 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (24/33)] blind_challenge_334 [seed:42]: N_asym 3, N_token 226, N_atom 1638, N_msa 927
+2026-12-11 11:59:56,426 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_334 [seed:42] succeeded. Model forward time: 25.95s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 11:59:56,438 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_335...
+2026-12-11 11:59:56,558 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 11:59:56,626 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 11:59:56,716 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (25/33)] blind_challenge_335 [seed:42]: N_asym 3, N_token 227, N_atom 1639, N_msa 927
+2026-12-11 12:00:23,127 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_335 [seed:42] succeeded. Model forward time: 26.41s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 12:00:23,139 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_347...
+2026-12-11 12:00:23,241 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 12:00:23,322 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 12:00:23,429 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (26/33)] blind_challenge_347 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 12:00:49,521 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_347 [seed:42] succeeded. Model forward time: 26.09s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 12:00:49,533 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_352...
+2026-12-11 12:00:49,630 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 12:00:49,700 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 12:00:49,803 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (27/33)] blind_challenge_352 [seed:42]: N_asym 3, N_token 227, N_atom 1639, N_msa 927
+2026-12-11 12:01:16,223 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_352 [seed:42] succeeded. Model forward time: 26.42s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 12:01:16,235 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_354...
+2026-12-11 12:01:16,338 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 12:01:16,403 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 12:01:16,502 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (28/33)] blind_challenge_354 [seed:42]: N_asym 3, N_token 226, N_atom 1638, N_msa 927
+2026-12-11 12:01:42,906 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_354 [seed:42] succeeded. Model forward time: 26.40s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 12:01:42,917 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_357...
+2026-12-11 12:01:43,026 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 12:01:43,095 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 12:01:43,238 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (29/33)] blind_challenge_357 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 12:02:09,221 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_357 [seed:42] succeeded. Model forward time: 25.98s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 12:02:09,234 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_358...
+2026-12-11 12:02:09,344 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 12:02:09,416 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 12:02:09,761 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (30/33)] blind_challenge_358 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 12:02:36,109 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_358 [seed:42] succeeded. Model forward time: 26.35s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 12:02:36,122 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_359...
+2026-12-11 12:02:36,232 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 12:02:36,297 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 12:02:36,380 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (31/33)] blind_challenge_359 [seed:42]: N_asym 3, N_token 227, N_atom 1639, N_msa 927
+2026-12-11 12:03:02,749 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_359 [seed:42] succeeded. Model forward time: 26.37s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 12:03:02,762 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_361...
+2026-12-11 12:03:02,853 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 12:03:02,947 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 12:03:03,051 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (32/33)] blind_challenge_361 [seed:42]: N_asym 3, N_token 227, N_atom 1639, N_msa 927
+2026-12-11 12:03:30,399 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_361 [seed:42] succeeded. Model forward time: 27.35s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 12:03:30,412 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/inference/infer_dataloader.py:283] INFO protenix.data.inference.infer_dataloader: Featurizing blind_challenge_362...
+2026-12-11 12:03:30,523 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/constraint/constraint_featurizer.py:392] INFO protenix.data.constraint.constraint_featurizer: Loaded constraint feature: #atom contact:0 #contact:0 #pocket:0
+2026-12-11 12:03:30,586 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/protenix/data/template/template_featurizer.py:684] INFO protenix.data.template.template_featurizer: Calling InferenceTemplateFeaturizer.make_template_feature
+2026-12-11 12:03:30,679 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:478] INFO runner.inference: [Rank 0 (33/33)] blind_challenge_362 [seed:42]: N_asym 3, N_token 225, N_atom 1637, N_msa 927
+2026-12-11 12:03:57,038 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:500] INFO runner.inference: [Rank 0] blind_challenge_362 [seed:42] succeeded. Model forward time: 26.36s. Results saved to <WSLHOME>/px_work/constraint/out_stage2_B0
+2026-12-11 12:03:57,055 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:520] INFO runner.inference: [Rank 0] Seed 42 completed in 1217.34s.
+2026-12-11 12:03:57,063 [<WSLHOME>/.local/share/mamba/envs/px/lib/python3.11/site-packages/runner/inference.py:532] INFO runner.inference: [Rank 0] Job completed in 1217.37s.
+100%|██████████| 1/1 [21:05<00:00, 1265.68s/it]100%|██████████| 1/1 [21:05<00:00, 1265.68s/it]
+Processing 1 of 1 batches (1 sequences)
+[blind_challenge_362_2] Processed 0 sequences in total. Done!
+Error parts:  []
+GPU information: NVIDIA RTX A6000, 8, 6, 45, 84, 300, 2100

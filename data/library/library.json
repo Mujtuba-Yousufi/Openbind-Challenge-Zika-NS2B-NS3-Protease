@@ -1,0 +1,16156 @@
+{
+ "reference": "6KK4",
+ "pair_methods": {
+  "number": 192,
+  "alignment": 1
+ },
+ "rejected": [],
+ "canonical_pocket": [
+  [
+   "B",
+   51
+  ],
+  [
+   "B",
+   130
+  ],
+  [
+   "B",
+   131
+  ],
+  [
+   "B",
+   132
+  ],
+  [
+   "B",
+   135
+  ],
+  [
+   "B",
+   150
+  ],
+  [
+   "B",
+   151
+  ],
+  [
+   "B",
+   161
+  ]
+ ],
+ "pocket_radius": 5.0,
+ "site_link_threshold": 6.0,
+ "entries": {
+  "5H4I": {
+   "entry": "5H4I",
+   "lig_code": "7HQ",
+   "deposit_date": "2016-12-14",
+   "n_heavy": 11,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.833,
+   "fit_rmsd_core": 0.387,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.2,
+    -14.33,
+    6.33
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "5H6V": {
+   "entry": "5H6V",
+   "lig_code": "7HS",
+   "deposit_date": "2017-06-14",
+   "n_heavy": 23,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 0.8,
+   "fit_rmsd_core": 0.387,
+   "fit_n_kept": 151,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    2.76,
+    -13.71,
+    3.84
+   ],
+   "n_pocket_res": 19,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "5YOD": {
+   "entry": "5YOD",
+   "lig_code": "BEZ",
+   "deposit_date": "2018-03-21",
+   "n_heavy": 8,
+   "ns3_modelled": 150,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 150,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 0.757,
+   "fit_rmsd_core": 0.444,
+   "fit_n_kept": 147,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    3.46,
+    -15.2,
+    5.55
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "5YOF": {
+   "entry": "5YOF",
+   "lig_code": "7HS",
+   "deposit_date": "2018-03-21",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 0.766,
+   "fit_rmsd_core": 0.334,
+   "fit_n_kept": 150,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    2.58,
+    -13.58,
+    3.82
+   ],
+   "n_pocket_res": 20,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "6KK2": {
+   "entry": "6KK2",
+   "lig_code": "D9U",
+   "deposit_date": "2020-06-17",
+   "n_heavy": 47,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.82,
+   "fit_rmsd_core": 0.383,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.06,
+    -12.44,
+    3.27
+   ],
+   "n_pocket_res": 20,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "11",
+   "site": 0
+  },
+  "6KK3": {
+   "entry": "6KK3",
+   "lig_code": "DUU",
+   "deposit_date": "2020-06-17",
+   "n_heavy": 47,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.785,
+   "fit_rmsd_core": 0.315,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.14,
+    -12.63,
+    3.08
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "12",
+   "site": 0
+  },
+  "6KK4": {
+   "entry": "6KK4",
+   "lig_code": "DE0",
+   "deposit_date": "2020-06-17",
+   "n_heavy": 46,
+   "ns3_modelled": 161,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 161,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.0,
+   "fit_rmsd_core": 0.0,
+   "fit_n_kept": 161,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.94,
+    -12.64,
+    3.33
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "11",
+   "site": 0
+  },
+  "6KK5": {
+   "entry": "6KK5",
+   "lig_code": "DE6",
+   "deposit_date": "2020-06-17",
+   "n_heavy": 46,
+   "ns3_modelled": 153,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 153,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.793,
+   "fit_rmsd_core": 0.358,
+   "fit_n_kept": 148,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.88,
+    -12.23,
+    2.94
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "11",
+   "site": 0
+  },
+  "6KK6": {
+   "entry": "6KK6",
+   "lig_code": "DV0",
+   "deposit_date": "2020-06-17",
+   "n_heavy": 46,
+   "ns3_modelled": 152,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 152,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.586,
+   "fit_rmsd_core": 0.143,
+   "fit_n_kept": 147,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.8,
+    -12.61,
+    3.23
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "11",
+   "site": 0
+  },
+  "6KPQ": {
+   "entry": "6KPQ",
+   "lig_code": "DT0",
+   "deposit_date": "2020-06-17",
+   "n_heavy": 47,
+   "ns3_modelled": 153,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 153,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.816,
+   "fit_rmsd_core": 0.391,
+   "fit_n_kept": 148,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.14,
+    -12.41,
+    3.07
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "10",
+   "site": 0
+  },
+  "6L50": {
+   "entry": "6L50",
+   "lig_code": "E60",
+   "deposit_date": "2020-07-15",
+   "n_heavy": 7,
+   "ns3_modelled": 150,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 150,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.575,
+   "fit_rmsd_core": 0.381,
+   "fit_n_kept": 145,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.71,
+    -14.41,
+    5.91
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "6Y3B": {
+   "entry": "6Y3B",
+   "lig_code": "O7N",
+   "deposit_date": "2020-07-08",
+   "n_heavy": 45,
+   "ns3_modelled": 159,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 159,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.144,
+   "fit_rmsd_core": 0.144,
+   "fit_n_kept": 159,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.79,
+    -12.55,
+    3.25
+   ],
+   "n_pocket_res": 20,
+   "pocket_ns2b_res": 4,
+   "nan": "False",
+   "ns2b_contacts": "11",
+   "site": 0
+  },
+  "7H1H": {
+   "entry": "7H1H",
+   "lig_code": "NZ1",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 12,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.853,
+   "fit_rmsd_core": 0.387,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.24,
+    -13.83,
+    5.68
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "False",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1I": {
+   "entry": "7H1I",
+   "lig_code": "VWJ",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 13,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.81,
+   "fit_rmsd_core": 0.33,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.32,
+    -13.67,
+    5.88
+   ],
+   "n_pocket_res": 12,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1J": {
+   "entry": "7H1J",
+   "lig_code": "JOV",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 15,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.895,
+   "fit_rmsd_core": 0.43,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.59,
+    -14.18,
+    6.43
+   ],
+   "n_pocket_res": 12,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1K": {
+   "entry": "7H1K",
+   "lig_code": "ELQ",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 17,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 153,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.829,
+   "fit_rmsd_core": 0.345,
+   "fit_n_kept": 147,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    -20.31,
+    -15.12,
+    6.91
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "False",
+   "ns2b_contacts": "0",
+   "site": 1
+  },
+  "7H1L": {
+   "entry": "7H1L",
+   "lig_code": "A1AJM",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 16,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.796,
+   "fit_rmsd_core": 0.348,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.93,
+    -14.14,
+    4.68
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1M": {
+   "entry": "7H1M",
+   "lig_code": "A1AJN",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 13,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.826,
+   "fit_rmsd_core": 0.343,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.75,
+    -14.23,
+    5.31
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1N": {
+   "entry": "7H1N",
+   "lig_code": "U4C",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 15,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.852,
+   "fit_rmsd_core": 0.338,
+   "fit_n_kept": 146,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.39,
+    -14.13,
+    5.61
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1P": {
+   "entry": "7H1P",
+   "lig_code": "US7",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 16,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.799,
+   "fit_rmsd_core": 0.374,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    0.23,
+    -14.3,
+    0.69
+   ],
+   "n_pocket_res": 13,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7H1Q": {
+   "entry": "7H1Q",
+   "lig_code": "A1AJO",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 11,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.818,
+   "fit_rmsd_core": 0.346,
+   "fit_n_kept": 147,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.21,
+    -13.59,
+    5.95
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "False",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1R": {
+   "entry": "7H1R",
+   "lig_code": "A1AJP",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 11,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.778,
+   "fit_rmsd_core": 0.328,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.94,
+    -13.74,
+    5.44
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1S": {
+   "entry": "7H1S",
+   "lig_code": "A1AJQ",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 16,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.791,
+   "fit_rmsd_core": 0.326,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.75,
+    -13.62,
+    4.55
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1T": {
+   "entry": "7H1T",
+   "lig_code": "W3S",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 10,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.789,
+   "fit_rmsd_core": 0.333,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.27,
+    -14.09,
+    5.88
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1U": {
+   "entry": "7H1U",
+   "lig_code": "A1AJR",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 10,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.786,
+   "fit_rmsd_core": 0.337,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.4,
+    -14.31,
+    5.39
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1V": {
+   "entry": "7H1V",
+   "lig_code": "A1AJS",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 13,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.831,
+   "fit_rmsd_core": 0.35,
+   "fit_n_kept": 147,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.73,
+    -13.86,
+    5.82
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1W": {
+   "entry": "7H1W",
+   "lig_code": "A1AJT",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 13,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.822,
+   "fit_rmsd_core": 0.358,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.81,
+    -13.52,
+    4.78
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1X": {
+   "entry": "7H1X",
+   "lig_code": "T6R",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 11,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.851,
+   "fit_rmsd_core": 0.372,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.46,
+    -14.1,
+    5.94
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H1Y": {
+   "entry": "7H1Y",
+   "lig_code": "NNK",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 9,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.835,
+   "fit_rmsd_core": 0.367,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.26,
+    -14.77,
+    6.08
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H20": {
+   "entry": "7H20",
+   "lig_code": "A1AJV",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 9,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.821,
+   "fit_rmsd_core": 0.373,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.86,
+    -14.4,
+    5.84
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H21": {
+   "entry": "7H21",
+   "lig_code": "A1AJY",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 9,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.806,
+   "fit_rmsd_core": 0.359,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.6,
+    -14.39,
+    5.82
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H22": {
+   "entry": "7H22",
+   "lig_code": "YX6",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 15,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.799,
+   "fit_rmsd_core": 0.336,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.74,
+    -13.68,
+    5.06
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H23": {
+   "entry": "7H23",
+   "lig_code": "WKY",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 11,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.782,
+   "fit_rmsd_core": 0.331,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.09,
+    -14.12,
+    5.19
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H24": {
+   "entry": "7H24",
+   "lig_code": "A1AJZ",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 10,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.79,
+   "fit_rmsd_core": 0.355,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.83,
+    -14.61,
+    5.5
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H25": {
+   "entry": "7H25",
+   "lig_code": "K4R",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 11,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.804,
+   "fit_rmsd_core": 0.339,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.34,
+    -14.06,
+    5.73
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H26": {
+   "entry": "7H26",
+   "lig_code": "A1AJ0",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 14,
+   "ns3_modelled": 153,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 152,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.803,
+   "fit_rmsd_core": 0.313,
+   "fit_n_kept": 147,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.83,
+    -14.13,
+    4.46
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H27": {
+   "entry": "7H27",
+   "lig_code": "A1AJ1",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 10,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.801,
+   "fit_rmsd_core": 0.36,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.55,
+    -13.25,
+    4.97
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H28": {
+   "entry": "7H28",
+   "lig_code": "A1AJ2",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 12,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.823,
+   "fit_rmsd_core": 0.328,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.5,
+    -13.8,
+    5.25
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H29": {
+   "entry": "7H29",
+   "lig_code": "Z2F",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 13,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.775,
+   "fit_rmsd_core": 0.325,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.59,
+    -14.25,
+    4.45
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2A": {
+   "entry": "7H2A",
+   "lig_code": "Z2Z",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 14,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.834,
+   "fit_rmsd_core": 0.371,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.75,
+    -14.05,
+    5.04
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2B": {
+   "entry": "7H2B",
+   "lig_code": "A1AJ3",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 15,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.808,
+   "fit_rmsd_core": 0.34,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    -11.04,
+    -3.82,
+    5.84
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "3",
+   "site": 2
+  },
+  "7H2C": {
+   "entry": "7H2C",
+   "lig_code": "J4Q",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 15,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.81,
+   "fit_rmsd_core": 0.342,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.55,
+    -14.04,
+    5.2
+   ],
+   "n_pocket_res": 12,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2D": {
+   "entry": "7H2D",
+   "lig_code": "GWP",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 11,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.772,
+   "fit_rmsd_core": 0.36,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.89,
+    -13.8,
+    5.75
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2E": {
+   "entry": "7H2E",
+   "lig_code": "A1AJ5",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 14,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.825,
+   "fit_rmsd_core": 0.347,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    -10.35,
+    -7.07,
+    9.59
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "4",
+   "site": 2
+  },
+  "7H2F": {
+   "entry": "7H2F",
+   "lig_code": "A1AJ6",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 11,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.816,
+   "fit_rmsd_core": 0.34,
+   "fit_n_kept": 147,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.1,
+    -15.03,
+    6.13
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "False",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2G": {
+   "entry": "7H2G",
+   "lig_code": "ZA9",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 15,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.815,
+   "fit_rmsd_core": 0.364,
+   "fit_n_kept": 148,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.07,
+    -14.35,
+    3.97
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2H": {
+   "entry": "7H2H",
+   "lig_code": "A1AJ4",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 12,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.793,
+   "fit_rmsd_core": 0.35,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.79,
+    -14.05,
+    5.55
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2I": {
+   "entry": "7H2I",
+   "lig_code": "T1J",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 18,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.828,
+   "fit_rmsd_core": 0.371,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    0.55,
+    -21.98,
+    -0.96
+   ],
+   "n_pocket_res": 12,
+   "pocket_ns2b_res": 1,
+   "nan": "False",
+   "ns2b_contacts": "3",
+   "site": 3
+  },
+  "7H2J": {
+   "entry": "7H2J",
+   "lig_code": "K07",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 15,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.788,
+   "fit_rmsd_core": 0.326,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.21,
+    -14.13,
+    4.39
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2K": {
+   "entry": "7H2K",
+   "lig_code": "A1AJ7",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 14,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.777,
+   "fit_rmsd_core": 0.341,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.81,
+    -13.87,
+    5.22
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2L": {
+   "entry": "7H2L",
+   "lig_code": "TT3",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 14,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.867,
+   "fit_rmsd_core": 0.362,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.8,
+    -13.76,
+    6.43
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2M": {
+   "entry": "7H2M",
+   "lig_code": "A1AJ8",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 15,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 153,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.836,
+   "fit_rmsd_core": 0.37,
+   "fit_n_kept": 148,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    -20.23,
+    -15.23,
+    6.94
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "False",
+   "ns2b_contacts": "0",
+   "site": 1
+  },
+  "7H2N": {
+   "entry": "7H2N",
+   "lig_code": "A1AJ9",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 14,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.822,
+   "fit_rmsd_core": 0.384,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.73,
+    -14.45,
+    5.47
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2O": {
+   "entry": "7H2O",
+   "lig_code": "UWD",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 12,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.795,
+   "fit_rmsd_core": 0.325,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.79,
+    -14.66,
+    4.46
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2P": {
+   "entry": "7H2P",
+   "lig_code": "A1AKA",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 10,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.84,
+   "fit_rmsd_core": 0.337,
+   "fit_n_kept": 147,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    -1.21,
+    -13.19,
+    0.06
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7H2Q": {
+   "entry": "7H2Q",
+   "lig_code": "A1AKB",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 11,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.846,
+   "fit_rmsd_core": 0.386,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.39,
+    -14.54,
+    5.56
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2R": {
+   "entry": "7H2R",
+   "lig_code": "GWA",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 16,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.943,
+   "fit_rmsd_core": 0.419,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    7.58,
+    -14.59,
+    5.52
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7H2S": {
+   "entry": "7H2S",
+   "lig_code": "A1AKC",
+   "deposit_date": "2024-05-08",
+   "n_heavy": 19,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.933,
+   "fit_rmsd_core": 0.373,
+   "fit_n_kept": 147,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.23,
+    -14.24,
+    3.71
+   ],
+   "n_pocket_res": 12,
+   "pocket_ns2b_res": 1,
+   "nan": "False",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HOJ": {
+   "entry": "7HOJ",
+   "lig_code": "A1BG6",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 8,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.819,
+   "fit_rmsd_core": 0.372,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.3,
+    -14.64,
+    5.77
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7HOK": {
+   "entry": "7HOK",
+   "lig_code": "O2J",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 15,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.785,
+   "fit_rmsd_core": 0.345,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.58,
+    -13.21,
+    5.09
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7HOL": {
+   "entry": "7HOL",
+   "lig_code": "ZUC",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 18,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.813,
+   "fit_rmsd_core": 0.338,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.77,
+    -13.81,
+    6.53
+   ],
+   "n_pocket_res": 13,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7HOM": {
+   "entry": "7HOM",
+   "lig_code": "A1BGH",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 16,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.833,
+   "fit_rmsd_core": 0.345,
+   "fit_n_kept": 147,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.39,
+    -14.47,
+    4.8
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7HOO": {
+   "entry": "7HOO",
+   "lig_code": "A1BGX",
+   "deposit_date": "2025-05-28",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.819,
+   "fit_rmsd_core": 0.351,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.22,
+    -14.15,
+    3.25
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 1,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7HOP": {
+   "entry": "7HOP",
+   "lig_code": "A1BGY",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 20,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.833,
+   "fit_rmsd_core": 0.401,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.78,
+    -13.84,
+    3.68
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HOQ": {
+   "entry": "7HOQ",
+   "lig_code": "A1BGZ",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 24,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.817,
+   "fit_rmsd_core": 0.353,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.34,
+    -14.35,
+    3.21
+   ],
+   "n_pocket_res": 12,
+   "pocket_ns2b_res": 1,
+   "nan": "False",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HOR": {
+   "entry": "7HOR",
+   "lig_code": "A1BG0",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.826,
+   "fit_rmsd_core": 0.401,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.06,
+    -14.01,
+    3.13
+   ],
+   "n_pocket_res": 12,
+   "pocket_ns2b_res": 1,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7HOS": {
+   "entry": "7HOS",
+   "lig_code": "A1BGY",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 20,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.821,
+   "fit_rmsd_core": 0.389,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.78,
+    -13.93,
+    3.37
+   ],
+   "n_pocket_res": 13,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HOT": {
+   "entry": "7HOT",
+   "lig_code": "A1BG2",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 21,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.826,
+   "fit_rmsd_core": 0.405,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.65,
+    -13.75,
+    3.69
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HOU": {
+   "entry": "7HOU",
+   "lig_code": "A1BG3",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.821,
+   "fit_rmsd_core": 0.37,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.18,
+    -14.04,
+    3.16
+   ],
+   "n_pocket_res": 13,
+   "pocket_ns2b_res": 1,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7HOV": {
+   "entry": "7HOV",
+   "lig_code": "A1BGM",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 26,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.852,
+   "fit_rmsd_core": 0.412,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.84,
+    -13.95,
+    4.11
+   ],
+   "n_pocket_res": 19,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7HOW": {
+   "entry": "7HOW",
+   "lig_code": "A1BGL",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 29,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.792,
+   "fit_rmsd_core": 0.387,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.23,
+    -14.22,
+    2.15
+   ],
+   "n_pocket_res": 17,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7HOX": {
+   "entry": "7HOX",
+   "lig_code": "A1BGK",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.828,
+   "fit_rmsd_core": 0.401,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.05,
+    -13.93,
+    2.9
+   ],
+   "n_pocket_res": 13,
+   "pocket_ns2b_res": 1,
+   "nan": "True",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HOY": {
+   "entry": "7HOY",
+   "lig_code": "A1BGJ",
+   "deposit_date": "2025-05-28",
+   "n_heavy": 28,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.902,
+   "fit_rmsd_core": 0.475,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.47,
+    -13.89,
+    3.47
+   ],
+   "n_pocket_res": 18,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "12",
+   "site": 0
+  },
+  "7HOZ": {
+   "entry": "7HOZ",
+   "lig_code": "A1BGI",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 19,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.822,
+   "fit_rmsd_core": 0.416,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.06,
+    -13.95,
+    3.75
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 1,
+   "nan": "False",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HP0": {
+   "entry": "7HP0",
+   "lig_code": "A1BGL",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 29,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.913,
+   "fit_rmsd_core": 0.391,
+   "fit_n_kept": 148,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.27,
+    -14.25,
+    2.11
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "10",
+   "site": 0
+  },
+  "7HP1": {
+   "entry": "7HP1",
+   "lig_code": "A1BG8",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.846,
+   "fit_rmsd_core": 0.385,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.81,
+    -13.93,
+    3.41
+   ],
+   "n_pocket_res": 13,
+   "pocket_ns2b_res": 1,
+   "nan": "True",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HP2": {
+   "entry": "7HP2",
+   "lig_code": "A1BHC",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 28,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.929,
+   "fit_rmsd_core": 0.446,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.5,
+    -13.86,
+    3.42
+   ],
+   "n_pocket_res": 19,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "11",
+   "site": 0
+  },
+  "7HP3": {
+   "entry": "7HP3",
+   "lig_code": "A1BHB",
+   "deposit_date": "2025-05-28",
+   "n_heavy": 22,
+   "ns3_modelled": 157,
+   "ns2b_modelled": 39,
+   "pair_method": "alignment",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.824,
+   "fit_rmsd_core": 0.408,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.84,
+    -13.83,
+    2.62
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7HP4": {
+   "entry": "7HP4",
+   "lig_code": "A1BG4",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.851,
+   "fit_rmsd_core": 0.4,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.17,
+    -13.93,
+    3.17
+   ],
+   "n_pocket_res": 13,
+   "pocket_ns2b_res": 1,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7HP5": {
+   "entry": "7HP5",
+   "lig_code": "A1BHA",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.856,
+   "fit_rmsd_core": 0.411,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.58,
+    -14.02,
+    3.51
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 1,
+   "nan": "False",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HP6": {
+   "entry": "7HP6",
+   "lig_code": "A1BG5",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 20,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.815,
+   "fit_rmsd_core": 0.378,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.31,
+    -13.94,
+    3.01
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7HP7": {
+   "entry": "7HP7",
+   "lig_code": "A1BGN",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 26,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.912,
+   "fit_rmsd_core": 0.438,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.66,
+    -12.84,
+    3.57
+   ],
+   "n_pocket_res": 13,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7HP8": {
+   "entry": "7HP8",
+   "lig_code": "A1BGO",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 21,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.887,
+   "fit_rmsd_core": 0.422,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.71,
+    -14.08,
+    3.92
+   ],
+   "n_pocket_res": 13,
+   "pocket_ns2b_res": 1,
+   "nan": "False",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HP9": {
+   "entry": "7HP9",
+   "lig_code": "A1BGP",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 24,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.798,
+   "fit_rmsd_core": 0.43,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.88,
+    -13.25,
+    2.75
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7HPA": {
+   "entry": "7HPA",
+   "lig_code": "A1BGQ",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 27,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.854,
+   "fit_rmsd_core": 0.375,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.28,
+    -12.64,
+    2.27
+   ],
+   "n_pocket_res": 17,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "4",
+   "site": 0
+  },
+  "7HPB": {
+   "entry": "7HPB",
+   "lig_code": "A1BGR",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 25,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.883,
+   "fit_rmsd_core": 0.448,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.52,
+    -14.19,
+    4.32
+   ],
+   "n_pocket_res": 17,
+   "pocket_ns2b_res": 1,
+   "nan": "False",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HPC": {
+   "entry": "7HPC",
+   "lig_code": "A1BGW",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 22,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.793,
+   "fit_rmsd_core": 0.372,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.02,
+    -13.9,
+    2.93
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7HPD": {
+   "entry": "7HPD",
+   "lig_code": "A1BGV",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 24,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.81,
+   "fit_rmsd_core": 0.37,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.71,
+    -13.49,
+    3.56
+   ],
+   "n_pocket_res": 18,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "5",
+   "site": 0
+  },
+  "7HPE": {
+   "entry": "7HPE",
+   "lig_code": "A1BGU",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.806,
+   "fit_rmsd_core": 0.388,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.21,
+    -13.56,
+    3.79
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7HPF": {
+   "entry": "7HPF",
+   "lig_code": "A1BG9",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 21,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.812,
+   "fit_rmsd_core": 0.393,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.38,
+    -14.05,
+    2.82
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 4,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7HPG": {
+   "entry": "7HPG",
+   "lig_code": "A1BGT",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 23,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.789,
+   "fit_rmsd_core": 0.36,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.79,
+    -13.45,
+    2.56
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7HPH": {
+   "entry": "7HPH",
+   "lig_code": "A1BGS",
+   "deposit_date": "2025-02-26",
+   "n_heavy": 27,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.767,
+   "fit_rmsd_core": 0.406,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.43,
+    -13.35,
+    2.04
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "12",
+   "site": 0
+  },
+  "7I1K": {
+   "entry": "7I1K",
+   "lig_code": "A1BXC",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 12,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.821,
+   "fit_rmsd_core": 0.407,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.55,
+    -13.96,
+    5.32
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7I1L": {
+   "entry": "7I1L",
+   "lig_code": "A1BXE",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 18,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.918,
+   "fit_rmsd_core": 0.452,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.34,
+    -14.1,
+    2.89
+   ],
+   "n_pocket_res": 12,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "5",
+   "site": 0
+  },
+  "7I1M": {
+   "entry": "7I1M",
+   "lig_code": "A1BXF",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 14,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.844,
+   "fit_rmsd_core": 0.391,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.73,
+    -13.85,
+    5.08
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7I1N": {
+   "entry": "7I1N",
+   "lig_code": "A1BXG",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 17,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.859,
+   "fit_rmsd_core": 0.41,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.05,
+    -14.47,
+    3.59
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7I1O": {
+   "entry": "7I1O",
+   "lig_code": "A1BXH",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 12,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.875,
+   "fit_rmsd_core": 0.421,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.46,
+    -14.0,
+    4.91
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7I1P": {
+   "entry": "7I1P",
+   "lig_code": "A1BXI",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 17,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.91,
+   "fit_rmsd_core": 0.457,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.65,
+    -13.61,
+    4.74
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7I1Q": {
+   "entry": "7I1Q",
+   "lig_code": "A1BXJ",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 18,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.79,
+   "fit_rmsd_core": 0.357,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.97,
+    -13.74,
+    3.53
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7I1S": {
+   "entry": "7I1S",
+   "lig_code": "A1BXL",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 19,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.829,
+   "fit_rmsd_core": 0.421,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.02,
+    -13.15,
+    4.01
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "4",
+   "site": 0
+  },
+  "7I1T": {
+   "entry": "7I1T",
+   "lig_code": "A1BXM",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.779,
+   "fit_rmsd_core": 0.361,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.58,
+    -13.04,
+    3.74
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7I1V": {
+   "entry": "7I1V",
+   "lig_code": "A1BXN",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 11,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.824,
+   "fit_rmsd_core": 0.394,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.55,
+    -13.88,
+    5.45
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7I1W": {
+   "entry": "7I1W",
+   "lig_code": "A1BXO",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.798,
+   "fit_rmsd_core": 0.38,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.24,
+    -13.07,
+    3.48
+   ],
+   "n_pocket_res": 17,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7I1Y": {
+   "entry": "7I1Y",
+   "lig_code": "A1BXP",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 21,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.78,
+   "fit_rmsd_core": 0.375,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.64,
+    -13.25,
+    3.95
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 2,
+   "nan": "False",
+   "ns2b_contacts": "2",
+   "site": 0
+  },
+  "7I1Z": {
+   "entry": "7I1Z",
+   "lig_code": "A1BXQ",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 28,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.819,
+   "fit_rmsd_core": 0.38,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.31,
+    -13.95,
+    2.69
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "4",
+   "site": 0
+  },
+  "7I20": {
+   "entry": "7I20",
+   "lig_code": "A1BXR",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.8,
+   "fit_rmsd_core": 0.408,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.47,
+    -13.27,
+    4.09
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7I21": {
+   "entry": "7I21",
+   "lig_code": "A1BXS",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.81,
+   "fit_rmsd_core": 0.412,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.31,
+    -13.32,
+    3.82
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "5",
+   "site": 0
+  },
+  "7I22": {
+   "entry": "7I22",
+   "lig_code": "A1BXV",
+   "deposit_date": "2025-03-05",
+   "n_heavy": 24,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.826,
+   "fit_rmsd_core": 0.359,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.95,
+    -13.18,
+    3.16
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7I9J": {
+   "entry": "7I9J",
+   "lig_code": "A1B89",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 29,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.799,
+   "fit_rmsd_core": 0.372,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.18,
+    -13.81,
+    3.92
+   ],
+   "n_pocket_res": 17,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7I9K": {
+   "entry": "7I9K",
+   "lig_code": "A1B88",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 30,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.79,
+   "fit_rmsd_core": 0.34,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.94,
+    -14.02,
+    3.88
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7I9L": {
+   "entry": "7I9L",
+   "lig_code": "A1B87",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 30,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.863,
+   "fit_rmsd_core": 0.344,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.64,
+    -13.55,
+    3.41
+   ],
+   "n_pocket_res": 17,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7I9M": {
+   "entry": "7I9M",
+   "lig_code": "A1B86",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 30,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.836,
+   "fit_rmsd_core": 0.374,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.76,
+    -13.16,
+    3.73
+   ],
+   "n_pocket_res": 19,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "5",
+   "site": 0
+  },
+  "7I9N": {
+   "entry": "7I9N",
+   "lig_code": "A1B85",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 26,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.937,
+   "fit_rmsd_core": 0.388,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.88,
+    -13.96,
+    3.23
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7I9O": {
+   "entry": "7I9O",
+   "lig_code": "A1B9O",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.856,
+   "fit_rmsd_core": 0.383,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.23,
+    -13.7,
+    3.54
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7I9P": {
+   "entry": "7I9P",
+   "lig_code": "A1B9N",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.784,
+   "fit_rmsd_core": 0.317,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.42,
+    -14.79,
+    2.72
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 1,
+   "nan": "True",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7I9Q": {
+   "entry": "7I9Q",
+   "lig_code": "A1B9L",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 23,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.806,
+   "fit_rmsd_core": 0.387,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.77,
+    -13.96,
+    2.78
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7I9R": {
+   "entry": "7I9R",
+   "lig_code": "A1B9M",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 27,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.811,
+   "fit_rmsd_core": 0.405,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.23,
+    -13.13,
+    2.75
+   ],
+   "n_pocket_res": 18,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "5",
+   "site": 0
+  },
+  "7I9S": {
+   "entry": "7I9S",
+   "lig_code": "A1B9C",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.873,
+   "fit_rmsd_core": 0.412,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.88,
+    -13.48,
+    2.87
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7I9T": {
+   "entry": "7I9T",
+   "lig_code": "A1B9D",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.849,
+   "fit_rmsd_core": 0.458,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.38,
+    -13.64,
+    2.82
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7I9U": {
+   "entry": "7I9U",
+   "lig_code": "A1B9E",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 28,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.832,
+   "fit_rmsd_core": 0.409,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.37,
+    -13.06,
+    2.7
+   ],
+   "n_pocket_res": 17,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "5",
+   "site": 0
+  },
+  "7I9V": {
+   "entry": "7I9V",
+   "lig_code": "A1B9G",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 24,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.802,
+   "fit_rmsd_core": 0.379,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.84,
+    -13.77,
+    2.9
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7I9W": {
+   "entry": "7I9W",
+   "lig_code": "A1B9F",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.849,
+   "fit_rmsd_core": 0.424,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.94,
+    -13.77,
+    3.06
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7I9X": {
+   "entry": "7I9X",
+   "lig_code": "A1B8Q",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.834,
+   "fit_rmsd_core": 0.413,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.9,
+    -13.73,
+    3.07
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7I9Y": {
+   "entry": "7I9Y",
+   "lig_code": "A1B8P",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 35,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.782,
+   "fit_rmsd_core": 0.335,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.03,
+    -12.62,
+    1.85
+   ],
+   "n_pocket_res": 18,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7I9Z": {
+   "entry": "7I9Z",
+   "lig_code": "A1B8O",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 26,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.789,
+   "fit_rmsd_core": 0.351,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.22,
+    -13.46,
+    3.06
+   ],
+   "n_pocket_res": 17,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "3",
+   "site": 0
+  },
+  "7IA0": {
+   "entry": "7IA0",
+   "lig_code": "A1B8N",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 21,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.863,
+   "fit_rmsd_core": 0.453,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.6,
+    -13.72,
+    2.92
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7IA1": {
+   "entry": "7IA1",
+   "lig_code": "A1B8K",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 21,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.788,
+   "fit_rmsd_core": 0.397,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.82,
+    -13.59,
+    2.86
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7IA2": {
+   "entry": "7IA2",
+   "lig_code": "A1B8J",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.847,
+   "fit_rmsd_core": 0.427,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.82,
+    -13.57,
+    3.06
+   ],
+   "n_pocket_res": 13,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7IA3": {
+   "entry": "7IA3",
+   "lig_code": "A1B8I",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 21,
+   "ns3_modelled": 157,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 156,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 0.81,
+   "fit_rmsd_core": 0.367,
+   "fit_n_kept": 151,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    1.81,
+    -13.56,
+    3.27
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IA4": {
+   "entry": "7IA4",
+   "lig_code": "A1B8H",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 21,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.808,
+   "fit_rmsd_core": 0.361,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.72,
+    -13.57,
+    2.84
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IA5": {
+   "entry": "7IA5",
+   "lig_code": "A1B8M",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 24,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.796,
+   "fit_rmsd_core": 0.347,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.58,
+    -13.81,
+    3.57
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IA6": {
+   "entry": "7IA6",
+   "lig_code": "A1B8L",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.79,
+   "fit_rmsd_core": 0.358,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.22,
+    -13.6,
+    3.0
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IA7": {
+   "entry": "7IA7",
+   "lig_code": "A1B8W",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.841,
+   "fit_rmsd_core": 0.414,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.17,
+    -13.52,
+    3.0
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7IA8": {
+   "entry": "7IA8",
+   "lig_code": "A1B8V",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.828,
+   "fit_rmsd_core": 0.369,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.08,
+    -13.45,
+    2.84
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7IA9": {
+   "entry": "7IA9",
+   "lig_code": "A1B8U",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.872,
+   "fit_rmsd_core": 0.405,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.98,
+    -13.5,
+    2.78
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7IAA": {
+   "entry": "7IAA",
+   "lig_code": "A1B8T",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 30,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.83,
+   "fit_rmsd_core": 0.381,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.17,
+    -12.5,
+    2.51
+   ],
+   "n_pocket_res": 18,
+   "pocket_ns2b_res": 4,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7IAB": {
+   "entry": "7IAB",
+   "lig_code": "A1B8S",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 24,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.838,
+   "fit_rmsd_core": 0.401,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.2,
+    -13.43,
+    2.61
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IAC": {
+   "entry": "7IAC",
+   "lig_code": "A1B8R",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 25,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.847,
+   "fit_rmsd_core": 0.398,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.8,
+    -13.39,
+    2.92
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7IAD": {
+   "entry": "7IAD",
+   "lig_code": "A1B9I",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.819,
+   "fit_rmsd_core": 0.399,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.33,
+    -13.68,
+    2.95
+   ],
+   "n_pocket_res": 16,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IAE": {
+   "entry": "7IAE",
+   "lig_code": "A1B9J",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 22,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.822,
+   "fit_rmsd_core": 0.429,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.01,
+    -13.54,
+    2.95
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7IAF": {
+   "entry": "7IAF",
+   "lig_code": "A1B9K",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 28,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.826,
+   "fit_rmsd_core": 0.413,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.28,
+    -13.17,
+    2.39
+   ],
+   "n_pocket_res": 17,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "5",
+   "site": 0
+  },
+  "7IAG": {
+   "entry": "7IAG",
+   "lig_code": "A1B9B",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 27,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.824,
+   "fit_rmsd_core": 0.425,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.31,
+    -13.26,
+    2.55
+   ],
+   "n_pocket_res": 18,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IAH": {
+   "entry": "7IAH",
+   "lig_code": "A1B84",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.817,
+   "fit_rmsd_core": 0.387,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.85,
+    -13.9,
+    2.79
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7IAI": {
+   "entry": "7IAI",
+   "lig_code": "A1B83",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 21,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.832,
+   "fit_rmsd_core": 0.37,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.64,
+    -13.43,
+    2.82
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7IAJ": {
+   "entry": "7IAJ",
+   "lig_code": "A1B82",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 22,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.852,
+   "fit_rmsd_core": 0.424,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.99,
+    -13.46,
+    2.73
+   ],
+   "n_pocket_res": 14,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7IAK": {
+   "entry": "7IAK",
+   "lig_code": "A1B81",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 21,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.848,
+   "fit_rmsd_core": 0.415,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.37,
+    -13.66,
+    2.87
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7IAL": {
+   "entry": "7IAL",
+   "lig_code": "A1B80",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 35,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.773,
+   "fit_rmsd_core": 0.36,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    3.18,
+    -12.59,
+    2.06
+   ],
+   "n_pocket_res": 18,
+   "pocket_ns2b_res": 4,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IAM": {
+   "entry": "7IAM",
+   "lig_code": "A1B8Z",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 24,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.836,
+   "fit_rmsd_core": 0.375,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.25,
+    -13.52,
+    2.62
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IAN": {
+   "entry": "7IAN",
+   "lig_code": "A1B8Y",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 23,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.824,
+   "fit_rmsd_core": 0.373,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    1.82,
+    -14.02,
+    3.41
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IAO": {
+   "entry": "7IAO",
+   "lig_code": "A1B8X",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 31,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.915,
+   "fit_rmsd_core": 0.443,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.01,
+    -12.71,
+    2.27
+   ],
+   "n_pocket_res": 17,
+   "pocket_ns2b_res": 4,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7IAP": {
+   "entry": "7IAP",
+   "lig_code": "A1B9A",
+   "deposit_date": "2025-04-23",
+   "n_heavy": 25,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.805,
+   "fit_rmsd_core": 0.434,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.36,
+    -13.71,
+    3.24
+   ],
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7IAQ": {
+   "entry": "7IAQ",
+   "lig_code": "A1CD2",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 13,
+   "ns3_modelled": 156,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 153,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 1.269,
+   "fit_rmsd_core": 0.306,
+   "fit_n_kept": 146,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    5.85,
+    -14.15,
+    4.91
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7IAR": {
+   "entry": "7IAR",
+   "lig_code": "A1CD1",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 9,
+   "ns3_modelled": 158,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.206,
+   "fit_rmsd_core": 0.336,
+   "fit_n_kept": 148,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    5.34,
+    -14.46,
+    5.77
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7IAS": {
+   "entry": "7IAS",
+   "lig_code": "A1CD0",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 9,
+   "ns3_modelled": 159,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.214,
+   "fit_rmsd_core": 0.373,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    5.32,
+    -14.16,
+    5.93
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7IAT": {
+   "entry": "7IAT",
+   "lig_code": "A1CDM",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 11,
+   "ns3_modelled": 158,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.199,
+   "fit_rmsd_core": 0.345,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    5.15,
+    -14.17,
+    5.35
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7IAU": {
+   "entry": "7IAU",
+   "lig_code": "A1CDZ",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 12,
+   "ns3_modelled": 158,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.214,
+   "fit_rmsd_core": 0.34,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    4.63,
+    -13.89,
+    4.96
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7IAV": {
+   "entry": "7IAV",
+   "lig_code": "A1CDY",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 8,
+   "ns3_modelled": 159,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.214,
+   "fit_rmsd_core": 0.361,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    5.12,
+    -14.24,
+    5.73
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7IAW": {
+   "entry": "7IAW",
+   "lig_code": "WQY",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 12,
+   "ns3_modelled": 159,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.219,
+   "fit_rmsd_core": 0.366,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    5.89,
+    -13.72,
+    5.82
+   ],
+   "n_pocket_res": 12,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7IAX": {
+   "entry": "7IAX",
+   "lig_code": "A1CDX",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 10,
+   "ns3_modelled": 158,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.196,
+   "fit_rmsd_core": 0.306,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    5.21,
+    -14.5,
+    5.88
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7IAY": {
+   "entry": "7IAY",
+   "lig_code": "A1EHQ",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 10,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 152,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 1.183,
+   "fit_rmsd_core": 0.341,
+   "fit_n_kept": 148,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    -14.18,
+    -20.85,
+    -3.85
+   ],
+   "n_pocket_res": 8,
+   "pocket_ns2b_res": 0,
+   "nan": "False",
+   "ns2b_contacts": "0",
+   "site": 4
+  },
+  "7IAZ": {
+   "entry": "7IAZ",
+   "lig_code": "A1CDV",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 11,
+   "ns3_modelled": 157,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.239,
+   "fit_rmsd_core": 0.38,
+   "fit_n_kept": 148,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    5.43,
+    -13.98,
+    6.02
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7IB0": {
+   "entry": "7IB0",
+   "lig_code": "A1CDU",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 12,
+   "ns3_modelled": 148,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 148,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 0.432,
+   "fit_rmsd_core": 0.432,
+   "fit_n_kept": 148,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    -13.82,
+    -21.87,
+    -4.26
+   ],
+   "n_pocket_res": 8,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 4
+  },
+  "7IB1": {
+   "entry": "7IB1",
+   "lig_code": "A1CDT",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 11,
+   "ns3_modelled": 157,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.222,
+   "fit_rmsd_core": 0.343,
+   "fit_n_kept": 148,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    6.16,
+    -13.98,
+    5.93
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7IB2": {
+   "entry": "7IB2",
+   "lig_code": "A1CDS",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 15,
+   "ns3_modelled": 158,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.205,
+   "fit_rmsd_core": 0.339,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    -13.39,
+    -20.5,
+    -4.44
+   ],
+   "n_pocket_res": 8,
+   "pocket_ns2b_res": 0,
+   "nan": "False",
+   "ns2b_contacts": "0",
+   "site": 4
+  },
+  "7IB3": {
+   "entry": "7IB3",
+   "lig_code": "A1CDR",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 9,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 151,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 1.145,
+   "fit_rmsd_core": 0.315,
+   "fit_n_kept": 147,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    -14.02,
+    -19.95,
+    -3.43
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 4
+  },
+  "7IB4": {
+   "entry": "7IB4",
+   "lig_code": "A1CDQ",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 13,
+   "ns3_modelled": 157,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.204,
+   "fit_rmsd_core": 0.331,
+   "fit_n_kept": 148,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    -13.69,
+    -21.55,
+    -4.4
+   ],
+   "n_pocket_res": 8,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 4
+  },
+  "7IB5": {
+   "entry": "7IB5",
+   "lig_code": "A1CDP",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 14,
+   "ns3_modelled": 159,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.208,
+   "fit_rmsd_core": 0.332,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    -13.63,
+    -21.31,
+    -4.53
+   ],
+   "n_pocket_res": 8,
+   "pocket_ns2b_res": 0,
+   "nan": "False",
+   "ns2b_contacts": "0",
+   "site": 4
+  },
+  "7IB6": {
+   "entry": "7IB6",
+   "lig_code": "A1CDO",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 11,
+   "ns3_modelled": 153,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 153,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 0.766,
+   "fit_rmsd_core": 0.373,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    11.82,
+    -18.95,
+    11.02
+   ],
+   "n_pocket_res": 5,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 5
+  },
+  "7IB7": {
+   "entry": "7IB7",
+   "lig_code": "A1CDN",
+   "deposit_date": "2025-11-12",
+   "n_heavy": 11,
+   "ns3_modelled": 153,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 153,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 0.754,
+   "fit_rmsd_core": 0.338,
+   "fit_n_kept": 147,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    -1.17,
+    -13.4,
+    -0.17
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7O2M": {
+   "entry": "7O2M",
+   "lig_code": "UZZ",
+   "deposit_date": "2022-04-06",
+   "n_heavy": 50,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.982,
+   "fit_rmsd_core": 0.371,
+   "fit_n_kept": 145,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.82,
+    -12.38,
+    2.62
+   ],
+   "n_pocket_res": 19,
+   "pocket_ns2b_res": 4,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7VLG": {
+   "entry": "7VLG",
+   "lig_code": "7PZ",
+   "deposit_date": "2022-08-10",
+   "n_heavy": 48,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.306,
+   "fit_rmsd_core": 0.207,
+   "fit_n_kept": 152,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.17,
+    -12.72,
+    3.7
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "11",
+   "site": 0
+  },
+  "7VLH": {
+   "entry": "7VLH",
+   "lig_code": "7Q3",
+   "deposit_date": "2022-08-10",
+   "n_heavy": 42,
+   "ns3_modelled": 153,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 153,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.9,
+   "fit_rmsd_core": 0.436,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.58,
+    -12.74,
+    2.97
+   ],
+   "n_pocket_res": 20,
+   "pocket_ns2b_res": 4,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7VLI": {
+   "entry": "7VLI",
+   "lig_code": "7QG",
+   "deposit_date": "2022-08-10",
+   "n_heavy": 43,
+   "ns3_modelled": 152,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 152,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.815,
+   "fit_rmsd_core": 0.381,
+   "fit_n_kept": 148,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.43,
+    -12.58,
+    3.08
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "10",
+   "site": 0
+  },
+  "7VXX": {
+   "entry": "7VXX",
+   "lig_code": "PBZ",
+   "deposit_date": "2022-09-14",
+   "n_heavy": 10,
+   "ns3_modelled": 150,
+   "ns2b_modelled": 37,
+   "pair_method": "number",
+   "n_paired": 146,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 1.053,
+   "fit_rmsd_core": 0.388,
+   "fit_n_kept": 143,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    5.33,
+    -14.09,
+    5.58
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "7ZLC": {
+   "entry": "7ZLC",
+   "lig_code": "IXU",
+   "deposit_date": "2022-12-28",
+   "n_heavy": 32,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.807,
+   "fit_rmsd_core": 0.352,
+   "fit_n_kept": 148,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.0,
+    -11.78,
+    3.15
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "12",
+   "site": 0
+  },
+  "7ZLD": {
+   "entry": "7ZLD",
+   "lig_code": "IY3",
+   "deposit_date": "2022-12-28",
+   "n_heavy": 42,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.938,
+   "fit_rmsd_core": 0.378,
+   "fit_n_kept": 148,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.53,
+    -12.06,
+    3.05
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "12",
+   "site": 0
+  },
+  "7ZMI": {
+   "entry": "7ZMI",
+   "lig_code": "IXJ",
+   "deposit_date": "2022-12-28",
+   "n_heavy": 40,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.806,
+   "fit_rmsd_core": 0.364,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.11,
+    -11.93,
+    2.96
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "12",
+   "site": 0
+  },
+  "7ZNO": {
+   "entry": "7ZNO",
+   "lig_code": "JQI",
+   "deposit_date": "2022-06-22",
+   "n_heavy": 34,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.801,
+   "fit_rmsd_core": 0.356,
+   "fit_n_kept": 148,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    2.96,
+    -11.65,
+    2.92
+   ],
+   "n_pocket_res": 24,
+   "pocket_ns2b_res": 6,
+   "nan": "False",
+   "ns2b_contacts": "14",
+   "site": 0
+  },
+  "7ZPD": {
+   "entry": "7ZPD",
+   "lig_code": "JVC",
+   "deposit_date": "2023-03-22",
+   "n_heavy": 49,
+   "ns3_modelled": 155,
+   "ns2b_modelled": 41,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.237,
+   "fit_rmsd_core": 0.237,
+   "fit_n_kept": 155,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.22,
+    -12.72,
+    2.93
+   ],
+   "n_pocket_res": 20,
+   "pocket_ns2b_res": 4,
+   "nan": "False",
+   "ns2b_contacts": "12",
+   "site": 0
+  },
+  "7ZQ1": {
+   "entry": "7ZQ1",
+   "lig_code": "JVL",
+   "deposit_date": "2023-03-22",
+   "n_heavy": 50,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.319,
+   "fit_rmsd_core": 0.319,
+   "fit_n_kept": 154,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.69,
+    -12.27,
+    2.64
+   ],
+   "n_pocket_res": 20,
+   "pocket_ns2b_res": 4,
+   "nan": "False",
+   "ns2b_contacts": "6",
+   "site": 0
+  },
+  "7ZQF": {
+   "entry": "7ZQF",
+   "lig_code": "JW6",
+   "deposit_date": "2023-03-22",
+   "n_heavy": 49,
+   "ns3_modelled": 149,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 149,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.244,
+   "fit_rmsd_core": 0.244,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.75,
+    -12.09,
+    2.93
+   ],
+   "n_pocket_res": 22,
+   "pocket_ns2b_res": 6,
+   "nan": "False",
+   "ns2b_contacts": "8",
+   "site": 0
+  },
+  "7ZTM": {
+   "entry": "7ZTM",
+   "lig_code": "JVU",
+   "deposit_date": "2023-03-22",
+   "n_heavy": 58,
+   "ns3_modelled": 151,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 151,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.339,
+   "fit_rmsd_core": 0.339,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.66,
+    -12.19,
+    3.79
+   ],
+   "n_pocket_res": 22,
+   "pocket_ns2b_res": 6,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "7ZUM": {
+   "entry": "7ZUM",
+   "lig_code": "JN9",
+   "deposit_date": "2023-03-22",
+   "n_heavy": 57,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.352,
+   "fit_rmsd_core": 0.352,
+   "fit_n_kept": 154,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.68,
+    -12.39,
+    3.82
+   ],
+   "n_pocket_res": 22,
+   "pocket_ns2b_res": 6,
+   "nan": "False",
+   "ns2b_contacts": "7",
+   "site": 0
+  },
+  "7ZV4": {
+   "entry": "7ZV4",
+   "lig_code": "IBW",
+   "deposit_date": "2023-03-22",
+   "n_heavy": 56,
+   "ns3_modelled": 151,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 151,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.324,
+   "fit_rmsd_core": 0.324,
+   "fit_n_kept": 151,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.26,
+    -12.92,
+    3.73
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "12",
+   "site": 0
+  },
+  "7ZVV": {
+   "entry": "7ZVV",
+   "lig_code": "V8N",
+   "deposit_date": "2023-05-24",
+   "n_heavy": 13,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.347,
+   "fit_rmsd_core": 0.347,
+   "fit_n_kept": 154,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    4.48,
+    -8.27,
+    1.5
+   ],
+   "n_pocket_res": 7,
+   "pocket_ns2b_res": 1,
+   "nan": "True",
+   "ns2b_contacts": "1",
+   "site": 0
+  },
+  "7ZW5": {
+   "entry": "7ZW5",
+   "lig_code": "JG0",
+   "deposit_date": "2023-05-31",
+   "n_heavy": 46,
+   "ns3_modelled": 149,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 149,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.169,
+   "fit_rmsd_core": 0.169,
+   "fit_n_kept": 149,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.62,
+    -12.59,
+    3.04
+   ],
+   "n_pocket_res": 21,
+   "pocket_ns2b_res": 5,
+   "nan": "False",
+   "ns2b_contacts": "12",
+   "site": 0
+  },
+  "7ZYS": {
+   "entry": "7ZYS",
+   "lig_code": "KNR",
+   "deposit_date": "2022-07-13",
+   "n_heavy": 44,
+   "ns3_modelled": 154,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.243,
+   "fit_rmsd_core": 0.243,
+   "fit_n_kept": 154,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    6.09,
+    -12.74,
+    3.3
+   ],
+   "n_pocket_res": 18,
+   "pocket_ns2b_res": 3,
+   "nan": "False",
+   "ns2b_contacts": "9",
+   "site": 0
+  },
+  "8A15": {
+   "entry": "8A15",
+   "lig_code": "KPO",
+   "deposit_date": "2023-06-14",
+   "n_heavy": 51,
+   "ns3_modelled": 150,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 150,
+   "pair_identity": 1.0,
+   "fit_rmsd_all": 0.295,
+   "fit_rmsd_core": 0.295,
+   "fit_n_kept": 150,
+   "seq_mismatches": 0,
+   "lig_centroid": [
+    5.78,
+    -11.73,
+    2.86
+   ],
+   "n_pocket_res": 22,
+   "pocket_ns2b_res": 6,
+   "nan": "False",
+   "ns2b_contacts": "10",
+   "site": 0
+  },
+  "9QS2": {
+   "entry": "9QS2",
+   "lig_code": "A1I9X",
+   "deposit_date": "2026-04-15",
+   "n_heavy": 16,
+   "ns3_modelled": 153,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 153,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 0.779,
+   "fit_rmsd_core": 0.347,
+   "fit_n_kept": 148,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    8.89,
+    -13.79,
+    5.81
+   ],
+   "n_pocket_res": 10,
+   "pocket_ns2b_res": 0,
+   "nan": "False",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "9QSP": {
+   "entry": "9QSP",
+   "lig_code": "A1JAB",
+   "deposit_date": "2026-04-15",
+   "n_heavy": 12,
+   "ns3_modelled": 151,
+   "ns2b_modelled": 38,
+   "pair_method": "number",
+   "n_paired": 151,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 0.433,
+   "fit_rmsd_core": 0.371,
+   "fit_n_kept": 148,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    5.86,
+    -14.01,
+    5.3
+   ],
+   "n_pocket_res": 9,
+   "pocket_ns2b_res": 0,
+   "nan": "False",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "9RGA": {
+   "entry": "9RGA",
+   "lig_code": "A1JFZ",
+   "deposit_date": "2025-10-29",
+   "n_heavy": 17,
+   "ns3_modelled": 146,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 146,
+   "pair_identity": 0.993,
+   "fit_rmsd_all": 0.461,
+   "fit_rmsd_core": 0.427,
+   "fit_n_kept": 145,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    -14.64,
+    -22.08,
+    -4.06
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 4
+  },
+  "9RGF": {
+   "entry": "9RGF",
+   "lig_code": "A1JF3",
+   "deposit_date": "2025-10-29",
+   "n_heavy": 21,
+   "ns3_modelled": 158,
+   "ns2b_modelled": 40,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.216,
+   "fit_rmsd_core": 0.375,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    9.27,
+    -14.26,
+    6.14
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "9RGG": {
+   "entry": "9RGG",
+   "lig_code": "A1JF2",
+   "deposit_date": "2025-10-29",
+   "n_heavy": 24,
+   "ns3_modelled": 158,
+   "ns2b_modelled": 39,
+   "pair_method": "number",
+   "n_paired": 155,
+   "pair_identity": 0.994,
+   "fit_rmsd_all": 1.213,
+   "fit_rmsd_core": 0.364,
+   "fit_n_kept": 149,
+   "seq_mismatches": 1,
+   "lig_centroid": [
+    9.74,
+    -13.84,
+    5.78
+   ],
+   "n_pocket_res": 11,
+   "pocket_ns2b_res": 0,
+   "nan": "True",
+   "ns2b_contacts": "0",
+   "site": 0
+  },
+  "6L4Z": {
+   "entry": "6L4Z",
+   "lig_code": "E5X",
+   "deposit_date": "",
+   "n_heavy": 11,
+   "site": "6",
+   "fit_rmsd_all": "0.622",
+   "fit_rmsd_core": "0.426",
+   "fit_n_kept": "149",
+   "seq_mismatches": 0,
+   "ns3_modelled": "155",
+   "ns2b_modelled": "40",
+   "n_pocket_res": 0,
+   "pocket_ns2b_res": 0,
+   "lig_centroid": [
+    -22.97,
+    -47.6,
+    21.26
+   ],
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "nan": "",
+   "ns2b_contacts": "",
+   "added_by": "extend_template_library"
+  },
+  "9RM4": {
+   "entry": "9RM4",
+   "lig_code": "A1JHM",
+   "deposit_date": "",
+   "n_heavy": 27,
+   "site": "0",
+   "fit_rmsd_all": "0.893",
+   "fit_rmsd_core": "0.444",
+   "fit_n_kept": "149",
+   "seq_mismatches": 0,
+   "ns3_modelled": "153",
+   "ns2b_modelled": "38",
+   "n_pocket_res": 19,
+   "pocket_ns2b_res": 3,
+   "lig_centroid": [
+    3.71,
+    -13.43,
+    4.05
+   ],
+   "pair_method": "number",
+   "n_paired": 153,
+   "pair_identity": 1.0,
+   "nan": "",
+   "ns2b_contacts": "",
+   "added_by": "extend_template_library"
+  },
+  "9RM6": {
+   "entry": "9RM6",
+   "lig_code": "A1JHN",
+   "deposit_date": "",
+   "n_heavy": 22,
+   "site": "0",
+   "fit_rmsd_all": "0.949",
+   "fit_rmsd_core": "0.419",
+   "fit_n_kept": "148",
+   "seq_mismatches": 0,
+   "ns3_modelled": "154",
+   "ns2b_modelled": "40",
+   "n_pocket_res": 15,
+   "pocket_ns2b_res": 3,
+   "lig_centroid": [
+    1.89,
+    -13.68,
+    2.97
+   ],
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "nan": "",
+   "ns2b_contacts": "",
+   "added_by": "extend_template_library"
+  },
+  "9RM7": {
+   "entry": "9RM7",
+   "lig_code": "A1JHL",
+   "deposit_date": "",
+   "n_heavy": 29,
+   "site": "0",
+   "fit_rmsd_all": "0.874",
+   "fit_rmsd_core": "0.374",
+   "fit_n_kept": "149",
+   "seq_mismatches": 0,
+   "ns3_modelled": "154",
+   "ns2b_modelled": "39",
+   "n_pocket_res": 18,
+   "pocket_ns2b_res": 3,
+   "lig_centroid": [
+    2.54,
+    -13.1,
+    2.67
+   ],
+   "pair_method": "number",
+   "n_paired": 154,
+   "pair_identity": 1.0,
+   "nan": "",
+   "ns2b_contacts": "",
+   "added_by": "extend_template_library"
+  }
+ },
+ "pocket_by_entry": {
+  "5H4I": [
+   [
+    "B",
+    128
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "5H6V": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    36
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    133
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "5YOD": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "5YOF": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    36
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    133
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "6KK2": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "6KK3": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "6KK4": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "6KK5": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "6KK6": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "6KPQ": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "6L50": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "6Y3B": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1H": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1I": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1J": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1K": [
+   [
+    "B",
+    68
+   ],
+   [
+    "B",
+    69
+   ],
+   [
+    "B",
+    74
+   ],
+   [
+    "B",
+    78
+   ],
+   [
+    "B",
+    81
+   ],
+   [
+    "B",
+    82
+   ],
+   [
+    "B",
+    83
+   ],
+   [
+    "B",
+    168
+   ],
+   [
+    "B",
+    169
+   ]
+  ],
+  "7H1L": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1M": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1N": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1P": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    36
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    133
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ]
+  ],
+  "7H1Q": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1R": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1S": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1T": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1U": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1V": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    133
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1W": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1X": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H1Y": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H20": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H21": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H22": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H23": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H24": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H25": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H26": [
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H27": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H28": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H29": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2A": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2B": [
+   [
+    "A",
+    78
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "B",
+    73
+   ],
+   [
+    "B",
+    74
+   ],
+   [
+    "B",
+    118
+   ],
+   [
+    "B",
+    120
+   ],
+   [
+    "B",
+    121
+   ],
+   [
+    "B",
+    122
+   ],
+   [
+    "B",
+    123
+   ]
+  ],
+  "7H2C": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2D": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2E": [
+   [
+    "A",
+    78
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "B",
+    73
+   ],
+   [
+    "B",
+    74
+   ],
+   [
+    "B",
+    122
+   ],
+   [
+    "B",
+    123
+   ],
+   [
+    "B",
+    164
+   ],
+   [
+    "B",
+    165
+   ],
+   [
+    "B",
+    166
+   ],
+   [
+    "B",
+    167
+   ]
+  ],
+  "7H2F": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    133
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2G": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2H": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2I": [
+   [
+    "A",
+    51
+   ],
+   [
+    "B",
+    27
+   ],
+   [
+    "B",
+    29
+   ],
+   [
+    "B",
+    30
+   ],
+   [
+    "B",
+    36
+   ],
+   [
+    "B",
+    37
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    52
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    133
+   ],
+   [
+    "B",
+    135
+   ]
+  ],
+  "7H2J": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2K": [
+   [
+    "B",
+    128
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2L": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2M": [
+   [
+    "B",
+    68
+   ],
+   [
+    "B",
+    69
+   ],
+   [
+    "B",
+    74
+   ],
+   [
+    "B",
+    78
+   ],
+   [
+    "B",
+    81
+   ],
+   [
+    "B",
+    82
+   ],
+   [
+    "B",
+    83
+   ],
+   [
+    "B",
+    168
+   ],
+   [
+    "B",
+    169
+   ]
+  ],
+  "7H2N": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2O": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2P": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ]
+  ],
+  "7H2Q": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2R": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7H2S": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOJ": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOK": [
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOL": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    128
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOM": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOO": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOP": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    128
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ],
+   [
+    "B",
+    163
+   ]
+  ],
+  "7HOQ": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOR": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOS": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOT": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOU": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOV": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOW": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOX": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOY": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HOZ": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HP0": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HP1": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HP2": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HP3": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    57
+   ],
+   [
+    "B",
+    81
+   ],
+   [
+    "B",
+    136
+   ],
+   [
+    "B",
+    137
+   ],
+   [
+    "B",
+    138
+   ],
+   [
+    "B",
+    141
+   ],
+   [
+    "B",
+    156
+   ],
+   [
+    "B",
+    157
+   ],
+   [
+    "B",
+    158
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    167
+   ]
+  ],
+  "7HP4": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HP5": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HP6": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HP7": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HP8": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HP9": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HPA": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HPB": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    128
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HPC": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HPD": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HPE": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HPF": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HPG": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7HPH": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1K": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1L": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1M": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1N": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1O": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1P": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1Q": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1S": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1T": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1V": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1W": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1Y": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I1Z": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I20": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I21": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I22": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9J": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9K": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9L": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9M": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9N": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9O": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9P": [
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9Q": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9R": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9S": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9T": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9U": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9V": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9W": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9X": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9Y": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7I9Z": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IA0": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IA1": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IA2": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IA3": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    128
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IA4": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IA5": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    128
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IA6": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IA7": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IA8": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IA9": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAA": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAB": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAC": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAD": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAE": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAF": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAG": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAH": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAI": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAJ": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAK": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAL": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAM": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAN": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    133
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAO": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAP": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    161
+   ],
+   [
+    "B",
+    163
+   ]
+  ],
+  "7IAQ": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAR": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAS": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAT": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAU": [
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAV": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAW": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAX": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IAY": [
+   [
+    "B",
+    50
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    55
+   ],
+   [
+    "B",
+    56
+   ],
+   [
+    "B",
+    67
+   ],
+   [
+    "B",
+    69
+   ],
+   [
+    "B",
+    70
+   ],
+   [
+    "B",
+    77
+   ]
+  ],
+  "7IAZ": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IB0": [
+   [
+    "B",
+    50
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    55
+   ],
+   [
+    "B",
+    56
+   ],
+   [
+    "B",
+    67
+   ],
+   [
+    "B",
+    69
+   ],
+   [
+    "B",
+    70
+   ],
+   [
+    "B",
+    77
+   ]
+  ],
+  "7IB1": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7IB2": [
+   [
+    "B",
+    50
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    55
+   ],
+   [
+    "B",
+    56
+   ],
+   [
+    "B",
+    67
+   ],
+   [
+    "B",
+    70
+   ],
+   [
+    "B",
+    71
+   ],
+   [
+    "B",
+    72
+   ]
+  ],
+  "7IB3": [
+   [
+    "B",
+    50
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    55
+   ],
+   [
+    "B",
+    56
+   ],
+   [
+    "B",
+    67
+   ],
+   [
+    "B",
+    69
+   ],
+   [
+    "B",
+    70
+   ],
+   [
+    "B",
+    71
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    77
+   ]
+  ],
+  "7IB4": [
+   [
+    "B",
+    50
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    55
+   ],
+   [
+    "B",
+    56
+   ],
+   [
+    "B",
+    67
+   ],
+   [
+    "B",
+    69
+   ],
+   [
+    "B",
+    70
+   ],
+   [
+    "B",
+    77
+   ]
+  ],
+  "7IB5": [
+   [
+    "B",
+    50
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    55
+   ],
+   [
+    "B",
+    56
+   ],
+   [
+    "B",
+    67
+   ],
+   [
+    "B",
+    69
+   ],
+   [
+    "B",
+    70
+   ],
+   [
+    "B",
+    77
+   ]
+  ],
+  "7IB6": [
+   [
+    "B",
+    101
+   ],
+   [
+    "B",
+    104
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ]
+  ],
+  "7IB7": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ]
+  ],
+  "7O2M": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7VLG": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7VLH": [
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7VLI": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7VXX": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZLC": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZLD": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZMI": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZNO": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "A",
+    86
+   ],
+   [
+    "B",
+    36
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    52
+   ],
+   [
+    "B",
+    72
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    133
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZPD": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZQ1": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZQF": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "A",
+    86
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZTM": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "A",
+    86
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZUM": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "A",
+    86
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZV4": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZVV": [
+   [
+    "A",
+    84
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZW5": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "7ZYS": [
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "8A15": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "A",
+    84
+   ],
+   [
+    "A",
+    85
+   ],
+   [
+    "A",
+    86
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "9QS2": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "9QSP": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "9RGA": [
+   [
+    "B",
+    50
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    55
+   ],
+   [
+    "B",
+    56
+   ],
+   [
+    "B",
+    57
+   ],
+   [
+    "B",
+    66
+   ],
+   [
+    "B",
+    67
+   ],
+   [
+    "B",
+    68
+   ],
+   [
+    "B",
+    69
+   ],
+   [
+    "B",
+    70
+   ],
+   [
+    "B",
+    71
+   ]
+  ],
+  "9RGF": [
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "9RGG": [
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "6L4Z": [],
+  "9RM4": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    129
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    159
+   ],
+   [
+    "B",
+    160
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "9RM6": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ],
+  "9RM7": [
+   [
+    "A",
+    81
+   ],
+   [
+    "A",
+    82
+   ],
+   [
+    "A",
+    83
+   ],
+   [
+    "B",
+    51
+   ],
+   [
+    "B",
+    54
+   ],
+   [
+    "B",
+    75
+   ],
+   [
+    "B",
+    130
+   ],
+   [
+    "B",
+    131
+   ],
+   [
+    "B",
+    132
+   ],
+   [
+    "B",
+    134
+   ],
+   [
+    "B",
+    135
+   ],
+   [
+    "B",
+    150
+   ],
+   [
+    "B",
+    151
+   ],
+   [
+    "B",
+    152
+   ],
+   [
+    "B",
+    153
+   ],
+   [
+    "B",
+    154
+   ],
+   [
+    "B",
+    155
+   ],
+   [
+    "B",
+    161
+   ]
+  ]
+ },
+ "extended": [
+  "6L4Z",
+  "9RM4",
+  "9RM6",
+  "9RM7"
+ ]
+}

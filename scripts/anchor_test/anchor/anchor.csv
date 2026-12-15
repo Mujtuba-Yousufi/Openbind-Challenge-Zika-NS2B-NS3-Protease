@@ -1,0 +1,9 @@
+name,template,n_mcs,status,core_rmsd,n_clash,min_prot_dist,fit,ident,n_ca,div,how,secs
+blind_challenge_393,7I9J,29,ok,0.029,0,2.96,0.297,1.0,26,1.397,calcrms,2.2
+blind_challenge_236,7I9J,29,ok,0.031,10,1.61,0.291,1.0,26,3.876,calcrms,2.9
+blind_challenge_227,7I9J,29,ok,0.025,0,2.96,0.257,1.0,28,1.17,calcrms,2.8
+blind_challenge_176,7I9J,29,ok,0.028,0,2.96,0.278,1.0,29,1.06,calcrms,1.3
+blind_challenge_170,7I9K,29,ok,0.04,0,2.62,0.286,1.0,29,1.755,calcrms,1.9
+blind_challenge_168,7I9J,29,ok,0.028,1,1.89,0.242,1.0,28,0.714,calcrms,1.6
+blind_challenge_141,7I9J,29,ok,0.03,0,2.96,0.267,1.0,28,1.157,calcrms,1.6
+blind_challenge_246,7I9J,28,ok,0.029,0,2.96,0.25,1.0,28,0.865,calcrms,1.7

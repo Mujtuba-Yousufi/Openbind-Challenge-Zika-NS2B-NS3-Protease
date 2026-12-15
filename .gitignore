@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large, regenerable or third-party artefacts: never commit these
+*.pt
+*.ckpt
+*.npz
+*.cif.gz
+raw_pools/

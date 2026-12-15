@@ -1,0 +1,22 @@
+[
+  {
+    "id": "5YOF",
+    "model": "data/transplant/smoke/preds/5YOF.pdb",
+    "ref": "data/transplant/smoke/refs/5YOF.pdb"
+  },
+  {
+    "id": "6KK4",
+    "model": "data/transplant/smoke/preds/6KK4.pdb",
+    "ref": "data/transplant/smoke/refs/6KK4.pdb"
+  },
+  {
+    "id": "7H1H",
+    "model": "data/transplant/smoke/preds/7H1H.pdb",
+    "ref": "data/transplant/smoke/refs/7H1H.pdb"
+  },
+  {
+    "id": "7H1Q",
+    "model": "data/transplant/smoke/preds/7H1Q.pdb",
+    "ref": "data/transplant/smoke/refs/7H1Q.pdb"
+  }
+]

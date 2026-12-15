@@ -1,0 +1,48 @@
+RULE: shipped d_core in [2.0, 3.0) A, donor d_core < 1.5 A, frac >= 0.6 both, donor tier gated, same template
+
+compound               donor             shipped    donor   frac template
+  blind_challenge_098  of3                 2.60 A   0.79 A  0.938 7H1N_U4C
+  blind_challenge_244  of3                 2.24 A   0.82 A  0.844 7I9J_A1B89
+  blind_challenge_331  of3                 2.49 A   1.20 A  0.733 7H1X_T6R
+  blind_challenge_335  of3                 2.41 A   0.93 A  0.846 7H1X_T6R
+  blind_challenge_354  of3                 3.00 A   0.53 A  0.833 7H2O_UWD
+
+fired on 5 compound(s); 32 donor readings considered
+  == the rule's filed output: True
+
+per-candidate pb18/pb22 on the donor pose:
+  blind_challenge_098    pb18=1 pb22=1  ADMITTED
+  blind_challenge_244    pb18=1 pb22=1  ADMITTED
+  blind_challenge_331    pb18=1 pb22=1  ADMITTED
+  blind_challenge_335    pb18=1 pb22=1  ADMITTED
+  blind_challenge_354    pb18=1 pb22=1  ADMITTED
+
+differing from submission_arb3: 5  == the swap set: True
+d_cat re-read off the ASSEMBLED archive (cut 11.83 A):
+  blind_challenge_098     6.238 A
+  blind_challenge_244     5.858 A
+  blind_challenge_331     6.342 A
+  blind_challenge_335     6.134 A
+  blind_challenge_354     4.412 A
+
+full-400 pb18/pb22 re-gate ...
+  pb18 400/400   pb22 400/400
+
+STOP RULES
+  derived set == the filed rule   : True
+  per-candidate pb22              : True
+  change set == swap set (md5)    : True
+  swapped poses inside d_cat      : True
+  full-400 pb18 == 400/400        : True
+  full-400 pb22 == 400/400        : True
+packaging data/cofold_prod/submission_arb4 -> openbind_bc1_arb4.zip
+wrote data/cofold_prod/openbind_bc1_arb4.zip
+  members: 400 .pdb, flat at the archive root
+  size   : 13.1 MB
+  archive checks: 400/400 parse, chains A/B/C, exactly one LIG, one model, byte-identical to source
+
+READY TO UPLOAD
+
+zip openbind_bc1_arb4.zip  md5 448440b070115f4c917e6b5b9e129895  13093557 bytes
+content digest e62ea22c6db2da225ae3fcc1b0043bde
+  -> CLEARED (packaged, NOT sent; a send needs the user's go-ahead)

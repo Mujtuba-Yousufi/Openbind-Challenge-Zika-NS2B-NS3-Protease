@@ -1,0 +1,38 @@
+400 compounds x 5 samples
+  50/400 compounds
+  100/400 compounds
+  150/400 compounds
+  200/400 compounds
+  250/400 compounds
+  300/400 compounds
+  350/400 compounds
+  400/400 compounds
+
+Per-compound PoseBusters over the 5-sample pool, n = 400
+rule                                           18-check   22-check
+rank 0 only (what was submitted)                  67.8%      59.8%
+PB-filter then confidence-rank                    92.0%      84.8%
+oracle: ANY sample passes (ceiling)               92.0%      84.8%
+
+gain from using the pool : +24.2 pp (18)  +25.0 pp (22)
+headroom left unclaimed  : 0.0 pp (18)  0.0 pp (22)
+
+how many of the 5 samples pass the 18-check:
+  0/5 :   32 compounds
+  1/5 :   37 compounds
+  2/5 :   49 compounds
+  3/5 :   56 compounds
+  4/5 :   75 compounds
+  5/5 :  151 compounds
+
+18-check failures by check (all 2000 samples):
+  minimum_distance_to_protein: 638
+  non-aromatic_ring_non-flatness: 3
+  bond_lengths: 1
+  bond_angles: 1
+  volume_overlap_with_protein: 1
+
+identity-check failures (all 2000 samples):
+  tetrahedral_chirality: 197
+
+per-sample table: data/cofold_prod/cofold_pool_posebusters.csv

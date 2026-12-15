@@ -1,0 +1,6 @@
+name,donor,frac,d_core_before,stage,core_rmsd,pb18,pb22,d_cat,accepted,donor_clash,note
+blind_challenge_020,9RGA_A1JFZ,0.6,22.948,3,0.5,1,1,20.402,0,,
+blind_challenge_330,7H1P_US7,0.938,9.927,3,0.157,1,1,6.016,1,15,
+blind_challenge_359,7H1V_A1AJS,0.923,4.531,3,0.105,0,0,5.976,0,,PB18: minimum_distance_to_protein
+blind_challenge_369,7I9R_A1B9M,0.72,5.613,3,1.239,0,0,4.431,0,,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_373,7I9U_A1B9E,0.897,3.595,3,0.968,0,0,5.832,0,,PB18: minimum_distance_to_protein

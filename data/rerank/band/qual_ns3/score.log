@@ -1,0 +1,28 @@
+71 predictions, 71 with a reference
+running OpenStructure on 71 complexes ...
+running PoseBusters on 71 complexes ...
+PoseBusters `redock` returned 28 columns; 23 form the 18-check set, +4 identity = 22-check set
+   mol_pred_loaded, mol_true_loaded, mol_cond_loaded, sanitization, inchi_convertible, all_atoms_connected, no_radicals, molecular_formula, molecular_bonds, double_bond_stereochemistry, tetrahedral_chirality, bond_lengths, bond_angles, internal_steric_clash, aromatic_ring_flatness, non-aromatic_ring_non-flatness, double_bond_flatness, internal_energy, protein-ligand_maximum_distance, minimum_distance_to_protein, minimum_distance_to_organic_cofactors, minimum_distance_to_inorganic_cofactors, minimum_distance_to_waters, volume_overlap_with_protein, volume_overlap_with_organic_cofactors, volume_overlap_with_inorganic_cofactors, volume_overlap_with_waters, rmsd_?_2?
+
+scored 71 compounds
+----------------------------------------------------
+  BiSyRMSD < 1.5 passes :   97.2 %  (69/71)
+  LDDT-PLI  > 0.8 passes :   97.2 %  (69/71)
+  PoseBusters 18-check    :   94.4 %  (67/71)
+  PoseBusters 22-check    :   93.0 %  (66/71)
+  evaluable (not NaN)     :   98.6 %  (70/71)
+----------------------------------------------------
+  SUCCESS RATE (pb18)     :   93.0 %
+  SUCCESS RATE (pb22)     :   93.0 %
+  mean LDDT-PLI           :  0.973   (tiebreak)
+  mean BiSyRMSD           :  0.410
+  mean LDDT-LP            :  0.986
+
+  5 ligand/PoseBusters errors, e.g.:
+    5YOD: LIG connectivity does not match SMILES
+    7H1N: PB22 failed: tetrahedral_chirality
+    7H24: PB18 failed: minimum_distance_to_protein
+    7I1M: PB18 failed: minimum_distance_to_protein
+    7ZVV: LIG connectivity does not match SMILES
+
+wrote data/rerank/band/qual_ns3/scored/per_compound.csv and summary.json

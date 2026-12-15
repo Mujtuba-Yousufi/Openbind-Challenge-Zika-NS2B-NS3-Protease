@@ -1,0 +1,18 @@
+selector,cleared,n,med_rmsd,mean_rmsd,med_pli
+incumbent,12,65,3.954,4.007,0.503
+occ,18,65,2.63,3.066,0.636
+con,15,65,3.516,3.528,0.588
+cfp,18,65,2.901,2.949,0.616
+cfd,17,65,2.901,2.934,0.616
+cfs,17,65,2.956,2.964,0.611
+cen,12,65,3.616,3.386,0.564
+oracle,22,65,1.992,2.323,0.681
+oracle_gate,22,65,1.992,2.323,0.681
+random_expectation,11.63,65,,4.091,
+H9_occ,18,65,,,b=8 c=2 mcnemar=0.0547 wins=31 loss=11 tie=23 sign=0.0014
+H9_con,15,65,,,b=5 c=2 mcnemar=0.2266 wins=30 loss=16 tie=19 sign=0.0270
+H9_cfp,18,65,,,b=7 c=1 mcnemar=0.0352 wins=37 loss=13 tie=15 sign=0.0005
+H9_cfd,17,65,,,b=6 c=1 mcnemar=0.0625 wins=37 loss=13 tie=15 sign=0.0005
+H9_cfs,17,65,,,b=5 c=0 mcnemar=0.0312 wins=37 loss=13 tie=15 sign=0.0005
+H9_cen,12,65,,,b=5 c=5 mcnemar=0.6230 wins=33 loss=14 tie=18 sign=0.0040
+PREREG3_H9_verdict,15,65,,,primary=con c1=True c2=False c3=True c4=True H10=True VERDICT=FAIL

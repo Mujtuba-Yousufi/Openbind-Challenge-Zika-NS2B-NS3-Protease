@@ -1,0 +1,37 @@
+instrument self-check: 370 non-donor compounds, 0 readings differ
+
+compound               tier  shipped       B2  f_shp   f_b2  decision
+blind_challenge_027      T2    2.606    3.233  0.833  0.833  keep  B2 pose does not agree with the analogue (3.23 A)
+blind_challenge_028      T1    3.717    3.842  0.909  0.909  keep  B2 pose does not agree with the analogue (3.84 A)
+blind_challenge_029      T1    3.761    2.801    1.0    1.0  keep  B2 pose does not agree with the analogue (2.80 A)
+blind_challenge_030      T2    2.525    4.759    1.0    1.0  keep  B2 pose does not agree with the analogue (4.76 A)
+blind_challenge_034      T2    2.129    3.509  0.818  0.818  keep  B2 pose does not agree with the analogue (3.51 A)
+blind_challenge_040      T1    3.331    3.052  0.917  0.917  keep  B2 pose does not agree with the analogue (3.05 A)
+blind_challenge_043      T1    3.827    3.802  0.909  0.909  keep  B2 pose does not agree with the analogue (3.80 A)
+blind_challenge_045      T2    2.398    4.192    1.0    1.0  keep  B2 pose does not agree with the analogue (4.19 A)
+blind_challenge_047      T1    4.133    3.845  0.909  0.909  keep  B2 pose does not agree with the analogue (3.85 A)
+blind_challenge_087      T2    2.159    6.701  0.682  0.682  keep  B2 pose does not agree with the analogue (6.70 A)
+blind_challenge_089      T1    4.285    3.259  0.708  0.708  keep  B2 pose does not agree with the analogue (3.26 A)
+blind_challenge_090      T1    4.279    3.969   0.68   0.68  keep  B2 pose does not agree with the analogue (3.97 A)
+blind_challenge_091      T1    6.898     3.07  0.652  0.652  keep  B2 pose does not agree with the analogue (3.07 A)
+blind_challenge_100      T1    4.212    3.579   0.68   0.68  keep  B2 pose does not agree with the analogue (3.58 A)
+blind_challenge_239      T1    8.308    8.015  0.905  0.905  keep  B2 pose does not agree with the analogue (8.02 A)
+blind_challenge_247      T1    8.385     8.51  0.909  0.909  keep  B2 pose does not agree with the analogue (8.51 A)
+blind_challenge_321      T1    8.021    2.782  0.909  0.909  keep  B2 pose does not agree with the analogue (2.78 A)
+blind_challenge_322      T1    5.203    2.116  0.857  0.857  keep  B2 pose does not agree with the analogue (2.12 A)
+blind_challenge_328      T1     3.76    3.856  0.909  0.909  keep  B2 pose does not agree with the analogue (3.86 A)
+blind_challenge_331      T2    2.493    3.693  0.733  0.733  keep  B2 pose does not agree with the analogue (3.69 A)
+blind_challenge_333      T1    4.957    4.131  0.667  0.667  keep  B2 pose does not agree with the analogue (4.13 A)
+blind_challenge_334      T1    4.034    2.803  0.833  0.833  keep  B2 pose does not agree with the analogue (2.80 A)
+blind_challenge_335      T2     2.41    3.669  0.846  0.846  keep  B2 pose does not agree with the analogue (3.67 A)
+blind_challenge_347      T1     7.16    4.037  0.909  0.909  keep  B2 pose does not agree with the analogue (4.04 A)
+blind_challenge_352      T1    7.523    1.701  0.846  0.846  keep  B2 pose does not agree with the analogue (1.70 A)
+blind_challenge_354      T2    2.996    3.023  0.833  0.833  keep  B2 pose does not agree with the analogue (3.02 A)
+blind_challenge_357      T2    2.525    1.025  0.727  0.727  keep  agrees (1.02 A)
+blind_challenge_359      T1    4.531    2.119  0.923  0.923  keep  B2 pose does not agree with the analogue (2.12 A)
+blind_challenge_361      T2    2.567     3.59  0.615  0.615  keep  B2 pose does not agree with the analogue (3.59 A)
+blind_challenge_362      T2    2.727    6.214  0.909  0.909  keep  B2 pose does not agree with the analogue (6.21 A)
+
+agreeing B2 poses: 1 of 30 decided; swapped in this payload (T1): 0
+-> submission_b2t1_decisions.csv
+STOP: the rule fires on nothing -- no payload, nothing to send

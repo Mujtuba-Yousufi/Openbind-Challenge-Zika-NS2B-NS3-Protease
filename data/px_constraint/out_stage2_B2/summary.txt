@@ -1,0 +1,5 @@
+MODEL=protenix_base_constraint_v0.5.0 SAMPLES=5 SEED=42 IN=<WSLHOME>/px_work/constraint/px_stage2_B2.json
+EXIT=0  SEC=1535
+JOBS=33  DIRS=33  CIF=165 (expect 165)  QUERIES_WITH_POCKET=33 QUERIES_POCKET0=0
+--- errors ---
+Error parts:  []

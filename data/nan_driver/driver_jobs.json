@@ -1,0 +1,82 @@
+[
+  {
+    "id": "7ZVV|m=orig|r=orig",
+    "model": "data/exposure/complexes/7ZVV.pdb",
+    "ref": "data/exposure/complexes/7ZVV.pdb"
+  },
+  {
+    "id": "7ZVV|m=orig|r=moved",
+    "model": "data/exposure/complexes/7ZVV.pdb",
+    "ref": "data/nan_driver/7ZVV_moved.pdb"
+  },
+  {
+    "id": "7ZVV|m=moved|r=orig",
+    "model": "data/nan_driver/7ZVV_moved.pdb",
+    "ref": "data/exposure/complexes/7ZVV.pdb"
+  },
+  {
+    "id": "7ZVV|m=moved|r=moved",
+    "model": "data/nan_driver/7ZVV_moved.pdb",
+    "ref": "data/nan_driver/7ZVV_moved.pdb"
+  },
+  {
+    "id": "7H2G|m=orig|r=orig",
+    "model": "data/exposure/complexes/7H2G.pdb",
+    "ref": "data/exposure/complexes/7H2G.pdb"
+  },
+  {
+    "id": "7H2G|m=orig|r=moved",
+    "model": "data/exposure/complexes/7H2G.pdb",
+    "ref": "data/nan_driver/7H2G_moved.pdb"
+  },
+  {
+    "id": "7H2G|m=moved|r=orig",
+    "model": "data/nan_driver/7H2G_moved.pdb",
+    "ref": "data/exposure/complexes/7H2G.pdb"
+  },
+  {
+    "id": "7H2G|m=moved|r=moved",
+    "model": "data/nan_driver/7H2G_moved.pdb",
+    "ref": "data/nan_driver/7H2G_moved.pdb"
+  },
+  {
+    "id": "7H22|m=orig|r=orig",
+    "model": "data/exposure/complexes/7H22.pdb",
+    "ref": "data/exposure/complexes/7H22.pdb"
+  },
+  {
+    "id": "7H22|m=orig|r=moved",
+    "model": "data/exposure/complexes/7H22.pdb",
+    "ref": "data/nan_driver/7H22_moved.pdb"
+  },
+  {
+    "id": "7H22|m=moved|r=orig",
+    "model": "data/nan_driver/7H22_moved.pdb",
+    "ref": "data/exposure/complexes/7H22.pdb"
+  },
+  {
+    "id": "7H22|m=moved|r=moved",
+    "model": "data/nan_driver/7H22_moved.pdb",
+    "ref": "data/nan_driver/7H22_moved.pdb"
+  },
+  {
+    "id": "6L50|m=orig|r=orig",
+    "model": "data/exposure/complexes/6L50.pdb",
+    "ref": "data/exposure/complexes/6L50.pdb"
+  },
+  {
+    "id": "6L50|m=orig|r=moved",
+    "model": "data/exposure/complexes/6L50.pdb",
+    "ref": "data/nan_driver/6L50_moved.pdb"
+  },
+  {
+    "id": "6L50|m=moved|r=orig",
+    "model": "data/nan_driver/6L50_moved.pdb",
+    "ref": "data/exposure/complexes/6L50.pdb"
+  },
+  {
+    "id": "6L50|m=moved|r=moved",
+    "model": "data/nan_driver/6L50_moved.pdb",
+    "ref": "data/nan_driver/6L50_moved.pdb"
+  }
+]

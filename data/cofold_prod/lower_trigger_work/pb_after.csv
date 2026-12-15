@@ -1,0 +1,23 @@
+name,pb18,pb22,note
+blind_challenge_025,1,1,
+blind_challenge_026,1,1,
+blind_challenge_027,0,0,PB18: minimum_distance_to_protein
+blind_challenge_030,1,1,
+blind_challenge_087,0,0,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_089,0,0,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_090,0,0,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_100,0,0,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_111,0,0,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_112,0,0,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_137,1,1,
+blind_challenge_147,0,0,PB18: minimum_distance_to_protein
+blind_challenge_239,0,0,PB18: minimum_distance_to_protein
+blind_challenge_244,1,1,
+blind_challenge_247,0,0,PB18: minimum_distance_to_protein
+blind_challenge_319,1,1,
+blind_challenge_331,1,1,
+blind_challenge_333,1,1,
+blind_challenge_335,1,1,
+blind_challenge_346,1,1,
+blind_challenge_357,1,1,
+blind_challenge_362,1,1,

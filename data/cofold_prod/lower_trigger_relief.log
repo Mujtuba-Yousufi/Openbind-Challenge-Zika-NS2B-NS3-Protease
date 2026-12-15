@@ -1,0 +1,97 @@
+REUSE: restored 22 pre-relief poses from pdb_before
+
+GROUP A: 11 compounds no rule ever gated (pb22 never read)
+  blind_challenge_026    none     d_core 4.853    frac 0.778  n_clash 0   core 0.008
+  blind_challenge_089    C        d_core 4.285    frac 0.708  n_clash 11  core 0.037
+  blind_challenge_090    C        d_core 4.279    frac 0.68   n_clash 10  core 0.047
+  blind_challenge_100    C        d_core 4.212    frac 0.68   n_clash 17  core 0.036
+  blind_challenge_111    none     d_core 24.164   frac 0.609  n_clash 18  core 0.035
+  blind_challenge_112    none     d_core 3.855    frac 0.619  n_clash 7   core 0.055
+  blind_challenge_239    C        d_core 8.308    frac 0.905  n_clash 2   core 0.046
+  blind_challenge_247    C        d_core 8.385    frac 0.909  n_clash 2   core 0.044
+  blind_challenge_319    none     d_core 3.489    frac 0.6    n_clash 1   core 0.023
+  blind_challenge_333    none     d_core 4.957    frac 0.667  n_clash 0   core 0.03
+  blind_challenge_346    none     d_core 8.682    frac 0.6    n_clash 0   core 0.02
+  [*] n_clash == 0 has been 14/14 predictive of pb22: predicted
+      passers 026, 333, 346; relief candidates 239, 247, 319
+
+GROUP B: 13 candidates at 2.0-3.0 A; admitted by the FILED rule
+  d_core >= s_periph + 1.0 A  (PREREG_lower_trigger.md sec 2)
+  blind_challenge_354    [STOP] REJECTED by the filed resolution rule: margin +0.046 < 1.0
+  blind_challenge_362    BUILT stage 1 core 0.062 n_clash 0   margin +2.727
+  blind_challenge_027    BUILT stage 2 core 0.029 n_clash 1   margin +2.606
+  blind_challenge_030    s_periph unmeasured -> measuring with the sec 8ar cascade (8 builds)...
+      -> s_periph 0.000 over 0 periph atoms, margin +2.525
+  blind_challenge_030    BUILT stage 2 core 0.021 n_clash 0   margin +2.525
+  blind_challenge_357    BUILT stage 2 core 0.039 n_clash 0   margin +2.525
+  blind_challenge_331    BUILT stage 1 core 0.030 n_clash 1   margin +2.493
+  blind_challenge_335    BUILT stage 1 core 0.037 n_clash 1   margin +2.410
+  blind_challenge_045    s_periph unmeasured -> measuring with the sec 8ar cascade (8 builds)...
+      -> s_periph 0.000 over 0 periph atoms, margin +2.398
+  blind_challenge_045    [STOP] core_rmsd 0.845 > 0.50
+  blind_challenge_244    BUILT stage 1 core 0.026 n_clash 0   margin +1.202
+  blind_challenge_087    BUILT stage 1 core 0.033 n_clash 3   margin +2.159
+  blind_challenge_025    s_periph unmeasured -> measuring with the sec 8ar cascade (8 builds)...
+      -> s_periph 0.132 over 4 periph atoms, margin +1.964
+  blind_challenge_025    BUILT stage 3 core 0.355 n_clash 0   margin +1.964
+  blind_challenge_137    BUILT stage 1 core 0.021 n_clash 0   margin +1.330
+  blind_challenge_147    BUILT stage 1 core 0.022 n_clash 6   margin +1.805
+
+to write: 22 poses (A 11, B 11)
+reusing 22 poses already on disk (no rebuild)
+
+PASS 1 -- pb22 before relief
+  pb22 8 of 22
+
+RELIEF (sec 8as operator, ceilings imported UNCHANGED: displ <= 0.60, rmsd <= 0.25)
+  blind_challenge_027    pairs_in 2   worst_def 0.426   pairs_out 1   rounds 12  displ 0.215 rmsd 0.113 cip same -> within ceilings
+  blind_challenge_087    pairs_in 7   worst_def 1.819   pairs_out 4   rounds 12  displ 0.751 rmsd 0.189 cip same -> OVER CEILING, rejected
+  blind_challenge_089    pairs_in 12  worst_def 1.882   pairs_out 8   rounds 12  displ 1.148 rmsd 0.307 cip same -> OVER CEILING, rejected
+  blind_challenge_090    pairs_in 11  worst_def 1.925   pairs_out 7   rounds 12  displ 0.669 rmsd 0.235 cip same -> OVER CEILING, rejected
+  blind_challenge_100    pairs_in 22  worst_def 1.856   pairs_out 15  rounds 12  displ 0.773 rmsd 0.274 cip same -> OVER CEILING, rejected
+  blind_challenge_111    pairs_in 27  worst_def 1.820   pairs_out 12  rounds 12  displ 0.850 rmsd 0.472 cip same -> OVER CEILING, rejected
+  blind_challenge_112    pairs_in 13  worst_def 0.900   pairs_out 3   rounds 12  displ 0.979 rmsd 0.311 cip same -> OVER CEILING, rejected
+  blind_challenge_147    pairs_in 8   worst_def 1.722   pairs_out 3   rounds 12  displ 1.548 rmsd 0.453 cip same -> OVER CEILING, rejected
+  blind_challenge_239    pairs_in 2   worst_def 0.621   pairs_out 0   rounds 12  displ 0.797 rmsd 0.210 cip same -> OVER CEILING, rejected
+  blind_challenge_247    pairs_in 3   worst_def 0.855   pairs_out 1   rounds 12  displ 0.935 rmsd 0.236 cip same -> OVER CEILING, rejected
+  blind_challenge_319    pairs_in 1   worst_def 0.072   pairs_out 0   rounds 10  displ 0.083 rmsd 0.044 cip same -> within ceilings
+  blind_challenge_331    pairs_in 3   worst_def 0.124   pairs_out 0   rounds 12  displ 0.110 rmsd 0.064 cip same -> within ceilings
+  blind_challenge_335    pairs_in 1   worst_def 0.095   pairs_out 0   rounds 12  displ 0.275 rmsd 0.102 cip same -> within ceilings
+  blind_challenge_357    pairs_in 1   worst_def 0.223   pairs_out 0   rounds 12  displ 0.306 rmsd 0.111 cip same -> within ceilings
+  relieved in place: 5
+
+PASS 2 -- pb22 after relief (the AUTHORITATIVE read)
+
+-> data/cofold_prod/lower_trigger_gate.csv
+
+GROUP A: 11 candidates, 11 gated, pb22 4, relieved 1, ACCEPTED 4
+   blind_challenge_026    pb18 1 pb22 1 d_cat 7.431    acc 1  
+   blind_challenge_319    pb18 1 pb22 1 d_cat 5.27     acc 1  
+   blind_challenge_333    pb18 1 pb22 1 d_cat 9.857    acc 1  
+   blind_challenge_346    pb18 1 pb22 1 d_cat 6.256    acc 1  
+   blind_challenge_089    pb18 0 pb22 0 d_cat          acc 0  relief over the filed ceiling (displ 1.148)
+   blind_challenge_090    pb18 0 pb22 0 d_cat          acc 0  relief over the filed ceiling (displ 0.669)
+   blind_challenge_100    pb18 0 pb22 0 d_cat          acc 0  relief over the filed ceiling (displ 0.773)
+   blind_challenge_111    pb18 0 pb22 0 d_cat          acc 0  relief over the filed ceiling (displ 0.850)
+   blind_challenge_112    pb18 0 pb22 0 d_cat          acc 0  relief over the filed ceiling (displ 0.979)
+   blind_challenge_239    pb18 0 pb22 0 d_cat          acc 0  relief over the filed ceiling (displ 0.797)
+   blind_challenge_247    pb18 0 pb22 0 d_cat          acc 0  relief over the filed ceiling (displ 0.935)
+
+GROUP B: 13 candidates, 11 gated, pb22 8, relieved 4, ACCEPTED 8
+   blind_challenge_362    pb18 1 pb22 1 d_cat 5.326    acc 1  
+   blind_challenge_030    pb18 1 pb22 1 d_cat 5.931    acc 1  spread measured here (periph 0, builds 8)
+   blind_challenge_357    pb18 1 pb22 1 d_cat 4.73     acc 1  
+   blind_challenge_331    pb18 1 pb22 1 d_cat 6.701    acc 1  
+   blind_challenge_335    pb18 1 pb22 1 d_cat 6.124    acc 1  
+   blind_challenge_244    pb18 1 pb22 1 d_cat 5.907    acc 1  
+   blind_challenge_025    pb18 1 pb22 1 d_cat 5.471    acc 1  spread measured here (periph 4, builds 8)
+   blind_challenge_137    pb18 1 pb22 1 d_cat 5.703    acc 1  
+   blind_challenge_354    pb18 0 pb22 0 d_cat          acc 0  REJECTED by the filed resolution rule: margin +0.046 < 1.0
+   blind_challenge_027    pb18 0 pb22 0 d_cat          acc 0  PB18: minimum_distance_to_protein
+   blind_challenge_045    pb18 0 pb22 0 d_cat          acc 0  core_rmsd 0.845 > 0.50
+   blind_challenge_087    pb18 0 pb22 0 d_cat          acc 0  relief over the filed ceiling (displ 0.751)
+   blind_challenge_147    pb18 0 pb22 0 d_cat          acc 0  relief over the filed ceiling (displ 1.548)
+
+[STOP] The two groups are NOT pooled into one headline number.
+   total accepted: 12  (A 4, B 8)
+   relief contributed: 319(A), 357(B), 331(B), 335(B)

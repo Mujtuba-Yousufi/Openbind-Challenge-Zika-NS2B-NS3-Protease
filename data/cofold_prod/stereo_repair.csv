@@ -1,0 +1,16 @@
+name,rmsd,method,source,pdb
+blind_challenge_106,0.146,confs,<WINHOME>/px_prod/pdb400/blind_challenge_106/blind_challenge_106_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_106.pdb
+blind_challenge_190,0.441,confs,<WINHOME>/px_prod/pdb400/blind_challenge_190/blind_challenge_190_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_190.pdb
+blind_challenge_192,0.282,confs,<WINHOME>/px_prod/pdb400/blind_challenge_192/blind_challenge_192_sample_2_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_192.pdb
+blind_challenge_197,0.323,confs,<WINHOME>/px_prod/pdb400/blind_challenge_197/blind_challenge_197_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_197.pdb
+blind_challenge_202,0.422,confs,<WINHOME>/px_prod/pdb400/blind_challenge_202/blind_challenge_202_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_202.pdb
+blind_challenge_219,0.338,confs,<WINHOME>/px_prod/pdb400/blind_challenge_219/blind_challenge_219_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_219.pdb
+blind_challenge_263,0.225,confs,<WINHOME>/boltz_bench/of3_prod/blind_challenge_263/seed_42/blind_challenge_263_seed_42_sample_4_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_263.pdb
+blind_challenge_282,0.327,confs,<WINHOME>/px_prod/pdb400/blind_challenge_282/blind_challenge_282_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_282.pdb
+blind_challenge_287,0.386,confs,<WINHOME>/px_prod/pdb400/blind_challenge_287/blind_challenge_287_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_287.pdb
+blind_challenge_289,0.335,confs,<WINHOME>/px_prod/pdb400/blind_challenge_289/blind_challenge_289_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_289.pdb
+blind_challenge_337,0.169,confs,<WINHOME>/px_prod/pdb400/blind_challenge_337/blind_challenge_337_sample_1_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_337.pdb
+blind_challenge_371,0.441,confs,<WINHOME>/px_prod/pdb400/blind_challenge_371/blind_challenge_371_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_371.pdb
+blind_challenge_372,0.326,confs,<WINHOME>/px_prod/pdb400/blind_challenge_372/blind_challenge_372_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_372.pdb
+blind_challenge_386,0.333,confs,<WINHOME>/px_prod/pdb400/blind_challenge_386/blind_challenge_386_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_386.pdb
+blind_challenge_392,0.495,confs,<WINHOME>/px_prod/pdb400/blind_challenge_392/blind_challenge_392_sample_0_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_392.pdb

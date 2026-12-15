@@ -1,0 +1,42 @@
+{
+  "notes": {
+    "7ZVV": {
+      "shift_A": 0.26,
+      "min_dist_to_NS2B_after": 3.8
+    },
+    "7H2G": {
+      "shift_A": 2.41,
+      "min_dist_to_NS2B_after": 3.95
+    },
+    "7H22": {
+      "shift_A": 5.3,
+      "min_dist_to_NS2B_after": 3.95
+    },
+    "6L50": {
+      "shift_A": 6.17,
+      "min_dist_to_NS2B_after": 3.85
+    }
+  },
+  "verdicts": [
+    {
+      "entry": "7ZVV",
+      "model_fix": false,
+      "ref_fix": true
+    },
+    {
+      "entry": "7H2G",
+      "model_fix": false,
+      "ref_fix": true
+    },
+    {
+      "entry": "7H22",
+      "model_fix": false,
+      "ref_fix": true
+    },
+    {
+      "entry": "6L50",
+      "model_fix": false,
+      "ref_fix": true
+    }
+  ]
+}

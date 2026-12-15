@@ -1,0 +1,8 @@
+name,pairs_in,worst_deficit,pairs_out,rounds,max_displ,rmsd,cip_same,pb18,pb22,d_cat,accepted,note
+blind_challenge_039,0,0.0,0,1,0.0,0.0,1,1,1,4.351,1,
+blind_challenge_248,0,0.0,0,1,0.0,0.0,1,1,1,4.572,1,
+blind_challenge_336,0,0.0,0,1,0.0,0.0,1,1,1,6.125,1,
+blind_challenge_345,0,0.0,0,1,0.0,0.0,1,1,1,5.842,1,
+blind_challenge_349,0,0.0,0,1,0.0,0.0,1,1,1,6.253,1,
+blind_challenge_353,0,0.0,0,1,0.0,0.0,1,1,1,5.444,1,
+blind_challenge_360,0,0.0,0,1,0.0,0.0,1,1,1,6.382,1,

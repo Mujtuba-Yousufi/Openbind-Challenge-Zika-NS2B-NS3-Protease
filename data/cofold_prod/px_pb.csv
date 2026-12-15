@@ -1,0 +1,4000 @@
+name,sample,pb18,pb22,id_ok,note
+blind_challenge_001,0,1,1,1,
+blind_challenge_001,1,1,1,1,
+blind_challenge_001,2,1,1,1,
+blind_challenge_001,3,1,1,1,
+blind_challenge_001,4,1,1,1,
+blind_challenge_001,5,1,1,1,
+blind_challenge_001,6,1,1,1,
+blind_challenge_001,7,1,1,1,
+blind_challenge_001,8,1,1,1,
+blind_challenge_001,9,1,1,1,
+blind_challenge_002,0,1,1,1,
+blind_challenge_002,1,1,1,1,
+blind_challenge_002,2,1,1,1,
+blind_challenge_002,3,1,1,1,
+blind_challenge_002,4,1,1,1,
+blind_challenge_002,5,1,1,1,
+blind_challenge_002,6,1,1,1,
+blind_challenge_002,7,1,1,1,
+blind_challenge_002,8,1,1,1,
+blind_challenge_002,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_003,0,1,1,1,
+blind_challenge_003,1,1,1,1,
+blind_challenge_003,2,1,1,1,
+blind_challenge_003,3,1,1,1,
+blind_challenge_003,4,1,1,1,
+blind_challenge_003,5,1,1,1,
+blind_challenge_003,6,1,1,1,
+blind_challenge_003,7,1,1,1,
+blind_challenge_003,8,1,1,1,
+blind_challenge_003,9,1,1,1,
+blind_challenge_004,0,1,1,1,
+blind_challenge_004,1,1,1,1,
+blind_challenge_004,2,1,1,1,
+blind_challenge_004,3,1,1,1,
+blind_challenge_004,4,1,1,1,
+blind_challenge_004,5,1,1,1,
+blind_challenge_004,6,1,1,1,
+blind_challenge_004,7,1,1,1,
+blind_challenge_004,8,1,1,1,
+blind_challenge_004,9,1,1,1,
+blind_challenge_005,0,1,1,1,
+blind_challenge_005,1,1,1,1,
+blind_challenge_005,2,1,1,1,
+blind_challenge_005,3,1,1,1,
+blind_challenge_005,4,1,1,1,
+blind_challenge_005,5,1,1,1,
+blind_challenge_005,6,1,1,1,
+blind_challenge_005,7,1,1,1,
+blind_challenge_005,8,1,1,1,
+blind_challenge_005,9,1,1,1,
+blind_challenge_006,0,1,1,1,
+blind_challenge_006,1,1,1,1,
+blind_challenge_006,2,1,1,1,
+blind_challenge_006,3,1,1,1,
+blind_challenge_006,4,1,1,1,
+blind_challenge_006,5,1,1,1,
+blind_challenge_006,6,1,1,1,
+blind_challenge_006,7,1,1,1,
+blind_challenge_006,8,1,1,1,
+blind_challenge_006,9,1,1,1,
+blind_challenge_007,0,1,1,1,
+blind_challenge_007,1,1,1,1,
+blind_challenge_007,2,1,1,1,
+blind_challenge_007,3,1,1,1,
+blind_challenge_007,4,1,1,1,
+blind_challenge_007,5,1,1,1,
+blind_challenge_007,6,1,1,1,
+blind_challenge_007,7,1,1,1,
+blind_challenge_007,8,1,1,1,
+blind_challenge_007,9,1,1,1,
+blind_challenge_008,0,1,1,1,
+blind_challenge_008,1,1,1,1,
+blind_challenge_008,2,1,1,1,
+blind_challenge_008,3,1,1,1,
+blind_challenge_008,4,1,1,1,
+blind_challenge_008,5,1,1,1,
+blind_challenge_008,6,1,1,1,
+blind_challenge_008,7,1,1,1,
+blind_challenge_008,8,1,1,1,
+blind_challenge_008,9,1,1,1,
+blind_challenge_009,0,1,1,1,
+blind_challenge_009,1,1,1,1,
+blind_challenge_009,2,1,1,1,
+blind_challenge_009,3,1,1,1,
+blind_challenge_009,4,1,1,1,
+blind_challenge_009,5,1,1,1,
+blind_challenge_009,6,1,1,1,
+blind_challenge_009,7,1,1,1,
+blind_challenge_009,8,1,1,1,
+blind_challenge_009,9,1,1,1,
+blind_challenge_010,0,1,1,1,
+blind_challenge_010,1,1,1,1,
+blind_challenge_010,2,1,1,1,
+blind_challenge_010,3,1,1,1,
+blind_challenge_010,4,1,1,1,
+blind_challenge_010,5,1,1,1,
+blind_challenge_010,6,1,1,1,
+blind_challenge_010,7,1,1,1,
+blind_challenge_010,8,1,1,1,
+blind_challenge_010,9,1,1,1,
+blind_challenge_011,0,1,1,1,
+blind_challenge_011,1,1,1,1,
+blind_challenge_011,2,1,1,1,
+blind_challenge_011,3,1,1,1,
+blind_challenge_011,4,1,1,1,
+blind_challenge_011,5,1,1,1,
+blind_challenge_011,6,1,1,1,
+blind_challenge_011,7,1,1,1,
+blind_challenge_011,8,1,1,1,
+blind_challenge_011,9,1,1,1,
+blind_challenge_012,0,1,1,1,
+blind_challenge_012,1,1,1,1,
+blind_challenge_012,2,1,1,1,
+blind_challenge_012,3,1,1,1,
+blind_challenge_012,4,1,1,1,
+blind_challenge_012,5,1,1,1,
+blind_challenge_012,6,1,1,1,
+blind_challenge_012,7,1,1,1,
+blind_challenge_012,8,1,1,1,
+blind_challenge_012,9,1,1,1,
+blind_challenge_013,0,1,1,1,
+blind_challenge_013,1,1,1,1,
+blind_challenge_013,2,1,1,1,
+blind_challenge_013,3,1,1,1,
+blind_challenge_013,4,1,1,1,
+blind_challenge_013,5,1,1,1,
+blind_challenge_013,6,1,1,1,
+blind_challenge_013,7,1,1,1,
+blind_challenge_013,8,1,1,1,
+blind_challenge_013,9,1,1,1,
+blind_challenge_014,0,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_014,1,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_014,2,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_014,3,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_014,4,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_014,5,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_014,6,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_014,7,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_014,8,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_014,9,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_015,0,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_015,1,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_015,2,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_015,3,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_015,4,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_015,5,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_015,6,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_015,7,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_015,8,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_015,9,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_016,0,1,1,1,
+blind_challenge_016,1,1,1,1,
+blind_challenge_016,2,1,1,1,
+blind_challenge_016,3,1,1,1,
+blind_challenge_016,4,1,1,1,
+blind_challenge_016,5,1,1,1,
+blind_challenge_016,6,1,1,1,
+blind_challenge_016,7,1,1,1,
+blind_challenge_016,8,1,1,1,
+blind_challenge_016,9,1,1,1,
+blind_challenge_017,0,1,1,1,
+blind_challenge_017,1,1,1,1,
+blind_challenge_017,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_017,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_017,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_017,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_017,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_017,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_017,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_017,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_018,0,1,1,1,
+blind_challenge_018,1,1,1,1,
+blind_challenge_018,2,1,1,1,
+blind_challenge_018,3,1,1,1,
+blind_challenge_018,4,1,1,1,
+blind_challenge_018,5,1,1,1,
+blind_challenge_018,6,1,1,1,
+blind_challenge_018,7,1,1,1,
+blind_challenge_018,8,1,1,1,
+blind_challenge_018,9,1,1,1,
+blind_challenge_019,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_019,1,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_019,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_019,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_019,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_019,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_019,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_019,7,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_019,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_019,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_020,0,1,1,1,
+blind_challenge_020,1,1,1,1,
+blind_challenge_020,2,1,1,1,
+blind_challenge_020,3,1,1,1,
+blind_challenge_020,4,1,1,1,
+blind_challenge_020,5,1,1,1,
+blind_challenge_020,6,1,1,1,
+blind_challenge_020,7,1,1,1,
+blind_challenge_020,8,1,1,1,
+blind_challenge_020,9,1,1,1,
+blind_challenge_021,0,1,1,1,
+blind_challenge_021,1,1,1,1,
+blind_challenge_021,2,1,1,1,
+blind_challenge_021,3,1,1,1,
+blind_challenge_021,4,1,1,1,
+blind_challenge_021,5,1,1,1,
+blind_challenge_021,6,1,1,1,
+blind_challenge_021,7,1,1,1,
+blind_challenge_021,8,1,1,1,
+blind_challenge_021,9,1,1,1,
+blind_challenge_022,0,1,1,1,
+blind_challenge_022,1,1,1,1,
+blind_challenge_022,2,1,1,1,
+blind_challenge_022,3,1,1,1,
+blind_challenge_022,4,1,1,1,
+blind_challenge_022,5,1,1,1,
+blind_challenge_022,6,1,1,1,
+blind_challenge_022,7,1,1,1,
+blind_challenge_022,8,1,1,1,
+blind_challenge_022,9,1,1,1,
+blind_challenge_023,0,1,1,1,
+blind_challenge_023,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_023,2,1,1,1,
+blind_challenge_023,3,1,1,1,
+blind_challenge_023,4,1,1,1,
+blind_challenge_023,5,1,1,1,
+blind_challenge_023,6,1,1,1,
+blind_challenge_023,7,1,1,1,
+blind_challenge_023,8,1,1,1,
+blind_challenge_023,9,1,1,1,
+blind_challenge_024,0,1,1,1,
+blind_challenge_024,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_024,2,1,1,1,
+blind_challenge_024,3,1,1,1,
+blind_challenge_024,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_024,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_024,6,1,1,1,
+blind_challenge_024,7,1,1,1,
+blind_challenge_024,8,1,1,1,
+blind_challenge_024,9,1,1,1,
+blind_challenge_025,0,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_025,1,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_025,2,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_025,3,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_025,4,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_025,5,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_025,6,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_025,7,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_025,8,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_025,9,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_026,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_026,1,1,1,1,
+blind_challenge_026,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_026,3,1,1,1,
+blind_challenge_026,4,1,1,1,
+blind_challenge_026,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_026,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_026,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_026,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_026,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_027,0,1,1,1,
+blind_challenge_027,1,1,1,1,
+blind_challenge_027,2,1,1,1,
+blind_challenge_027,3,1,1,1,
+blind_challenge_027,4,1,1,1,
+blind_challenge_027,5,1,1,1,
+blind_challenge_027,6,1,1,1,
+blind_challenge_027,7,1,1,1,
+blind_challenge_027,8,1,1,1,
+blind_challenge_027,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_028,0,1,1,1,
+blind_challenge_028,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_028,2,1,1,1,
+blind_challenge_028,3,1,1,1,
+blind_challenge_028,4,1,1,1,
+blind_challenge_028,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_028,6,1,1,1,
+blind_challenge_028,7,1,1,1,
+blind_challenge_028,8,1,1,1,
+blind_challenge_028,9,1,1,1,
+blind_challenge_029,0,1,1,1,
+blind_challenge_029,1,1,1,1,
+blind_challenge_029,2,1,1,1,
+blind_challenge_029,3,1,1,1,
+blind_challenge_029,4,1,1,1,
+blind_challenge_029,5,1,1,1,
+blind_challenge_029,6,1,1,1,
+blind_challenge_029,7,1,1,1,
+blind_challenge_029,8,1,1,1,
+blind_challenge_029,9,1,1,1,
+blind_challenge_030,0,1,1,1,
+blind_challenge_030,1,1,1,1,
+blind_challenge_030,2,1,1,1,
+blind_challenge_030,3,1,1,1,
+blind_challenge_030,4,1,1,1,
+blind_challenge_030,5,1,1,1,
+blind_challenge_030,6,1,1,1,
+blind_challenge_030,7,1,1,1,
+blind_challenge_030,8,1,1,1,
+blind_challenge_030,9,1,1,1,
+blind_challenge_031,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_031,1,1,1,1,
+blind_challenge_031,2,1,1,1,
+blind_challenge_031,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_031,4,1,1,1,
+blind_challenge_031,5,1,1,1,
+blind_challenge_031,6,1,1,1,
+blind_challenge_031,7,1,1,1,
+blind_challenge_031,8,1,1,1,
+blind_challenge_031,9,1,1,1,
+blind_challenge_032,0,1,1,1,
+blind_challenge_032,1,1,1,1,
+blind_challenge_032,2,1,1,1,
+blind_challenge_032,3,1,1,1,
+blind_challenge_032,4,1,1,1,
+blind_challenge_032,5,1,1,1,
+blind_challenge_032,6,1,1,1,
+blind_challenge_032,7,1,1,1,
+blind_challenge_032,8,1,1,1,
+blind_challenge_032,9,1,1,1,
+blind_challenge_033,0,1,1,1,
+blind_challenge_033,1,1,1,1,
+blind_challenge_033,2,1,1,1,
+blind_challenge_033,3,1,1,1,
+blind_challenge_033,4,1,1,1,
+blind_challenge_033,5,1,1,1,
+blind_challenge_033,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_033,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_033,8,1,1,1,
+blind_challenge_033,9,1,1,1,
+blind_challenge_034,0,1,1,1,
+blind_challenge_034,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_034,2,1,1,1,
+blind_challenge_034,3,1,1,1,
+blind_challenge_034,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_034,5,1,1,1,
+blind_challenge_034,6,1,1,1,
+blind_challenge_034,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_034,8,1,1,1,
+blind_challenge_034,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_035,0,1,1,1,
+blind_challenge_035,1,1,1,1,
+blind_challenge_035,2,1,1,1,
+blind_challenge_035,3,1,1,1,
+blind_challenge_035,4,1,1,1,
+blind_challenge_035,5,1,1,1,
+blind_challenge_035,6,1,1,1,
+blind_challenge_035,7,1,1,1,
+blind_challenge_035,8,1,1,1,
+blind_challenge_035,9,1,1,1,
+blind_challenge_036,0,1,1,1,
+blind_challenge_036,1,1,1,1,
+blind_challenge_036,2,1,1,1,
+blind_challenge_036,3,1,1,1,
+blind_challenge_036,4,1,1,1,
+blind_challenge_036,5,1,1,1,
+blind_challenge_036,6,1,1,1,
+blind_challenge_036,7,1,1,1,
+blind_challenge_036,8,1,1,1,
+blind_challenge_036,9,1,1,1,
+blind_challenge_037,0,1,1,1,
+blind_challenge_037,1,1,1,1,
+blind_challenge_037,2,1,1,1,
+blind_challenge_037,3,1,1,1,
+blind_challenge_037,4,1,1,1,
+blind_challenge_037,5,1,1,1,
+blind_challenge_037,6,1,1,1,
+blind_challenge_037,7,1,1,1,
+blind_challenge_037,8,1,1,1,
+blind_challenge_037,9,1,1,1,
+blind_challenge_038,0,1,1,1,
+blind_challenge_038,1,1,1,1,
+blind_challenge_038,2,1,1,1,
+blind_challenge_038,3,1,1,1,
+blind_challenge_038,4,1,1,1,
+blind_challenge_038,5,1,1,1,
+blind_challenge_038,6,1,1,1,
+blind_challenge_038,7,1,1,1,
+blind_challenge_038,8,1,1,1,
+blind_challenge_038,9,1,1,1,
+blind_challenge_039,0,1,1,1,
+blind_challenge_039,1,1,1,1,
+blind_challenge_039,2,1,1,1,
+blind_challenge_039,3,1,1,1,
+blind_challenge_039,4,1,1,1,
+blind_challenge_039,5,1,1,1,
+blind_challenge_039,6,1,1,1,
+blind_challenge_039,7,1,1,1,
+blind_challenge_039,8,1,1,1,
+blind_challenge_039,9,1,1,1,
+blind_challenge_040,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_040,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_040,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_040,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_040,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_040,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_040,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_040,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_040,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_040,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_041,0,1,1,1,
+blind_challenge_041,1,1,1,1,
+blind_challenge_041,2,1,1,1,
+blind_challenge_041,3,1,1,1,
+blind_challenge_041,4,1,1,1,
+blind_challenge_041,5,1,1,1,
+blind_challenge_041,6,1,1,1,
+blind_challenge_041,7,1,1,1,
+blind_challenge_041,8,1,1,1,
+blind_challenge_041,9,1,1,1,
+blind_challenge_042,0,1,1,1,
+blind_challenge_042,1,1,1,1,
+blind_challenge_042,2,1,1,1,
+blind_challenge_042,3,1,1,1,
+blind_challenge_042,4,1,1,1,
+blind_challenge_042,5,1,1,1,
+blind_challenge_042,6,1,1,1,
+blind_challenge_042,7,1,1,1,
+blind_challenge_042,8,1,1,1,
+blind_challenge_042,9,1,1,1,
+blind_challenge_043,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_043,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_043,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_043,3,1,1,1,
+blind_challenge_043,4,1,1,1,
+blind_challenge_043,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_043,6,1,1,1,
+blind_challenge_043,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_043,8,1,1,1,
+blind_challenge_043,9,1,1,1,
+blind_challenge_044,0,1,1,1,
+blind_challenge_044,1,1,1,1,
+blind_challenge_044,2,1,1,1,
+blind_challenge_044,3,1,1,1,
+blind_challenge_044,4,1,1,1,
+blind_challenge_044,5,1,1,1,
+blind_challenge_044,6,1,1,1,
+blind_challenge_044,7,1,1,1,
+blind_challenge_044,8,1,1,1,
+blind_challenge_044,9,1,1,1,
+blind_challenge_045,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_045,1,1,1,1,
+blind_challenge_045,2,1,1,1,
+blind_challenge_045,3,1,1,1,
+blind_challenge_045,4,1,1,1,
+blind_challenge_045,5,1,1,1,
+blind_challenge_045,6,1,1,1,
+blind_challenge_045,7,1,1,1,
+blind_challenge_045,8,1,1,1,
+blind_challenge_045,9,1,1,1,
+blind_challenge_046,0,1,1,1,
+blind_challenge_046,1,1,1,1,
+blind_challenge_046,2,1,1,1,
+blind_challenge_046,3,1,1,1,
+blind_challenge_046,4,1,1,1,
+blind_challenge_046,5,1,1,1,
+blind_challenge_046,6,1,1,1,
+blind_challenge_046,7,1,1,1,
+blind_challenge_046,8,1,1,1,
+blind_challenge_046,9,1,1,1,
+blind_challenge_047,0,1,1,1,
+blind_challenge_047,1,1,1,1,
+blind_challenge_047,2,1,1,1,
+blind_challenge_047,3,1,1,1,
+blind_challenge_047,4,1,1,1,
+blind_challenge_047,5,1,1,1,
+blind_challenge_047,6,1,1,1,
+blind_challenge_047,7,1,1,1,
+blind_challenge_047,8,1,1,1,
+blind_challenge_047,9,1,1,1,
+blind_challenge_048,0,1,1,1,
+blind_challenge_048,1,1,1,1,
+blind_challenge_048,2,1,1,1,
+blind_challenge_048,3,1,1,1,
+blind_challenge_048,4,1,1,1,
+blind_challenge_048,5,1,1,1,
+blind_challenge_048,6,1,1,1,
+blind_challenge_048,7,1,1,1,
+blind_challenge_048,8,1,1,1,
+blind_challenge_048,9,1,1,1,
+blind_challenge_049,0,1,1,1,
+blind_challenge_049,1,1,1,1,
+blind_challenge_049,2,1,1,1,
+blind_challenge_049,3,1,1,1,
+blind_challenge_049,4,1,1,1,
+blind_challenge_049,5,1,1,1,
+blind_challenge_049,6,1,1,1,
+blind_challenge_049,7,1,1,1,
+blind_challenge_049,8,1,1,1,
+blind_challenge_049,9,1,1,1,
+blind_challenge_050,0,0,0,1,PB18: bond_lengths
+blind_challenge_050,1,0,0,1,PB18: bond_lengths
+blind_challenge_050,2,0,0,1,PB18: bond_lengths
+blind_challenge_050,3,0,0,1,PB18: bond_lengths
+blind_challenge_050,4,0,0,1,PB18: bond_lengths
+blind_challenge_050,5,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_050,6,0,0,1,PB18: bond_lengths
+blind_challenge_050,7,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_050,8,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_050,9,0,0,1,PB18: bond_lengths
+blind_challenge_051,0,1,1,1,
+blind_challenge_051,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_051,2,1,1,1,
+blind_challenge_051,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_051,4,1,1,1,
+blind_challenge_051,5,1,1,1,
+blind_challenge_051,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_051,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_051,8,1,1,1,
+blind_challenge_051,9,1,1,1,
+blind_challenge_052,0,1,1,1,
+blind_challenge_052,1,1,1,1,
+blind_challenge_052,2,1,1,1,
+blind_challenge_052,3,1,1,1,
+blind_challenge_052,4,1,1,1,
+blind_challenge_052,5,1,1,1,
+blind_challenge_052,6,1,1,1,
+blind_challenge_052,7,1,1,1,
+blind_challenge_052,8,1,1,1,
+blind_challenge_052,9,1,1,1,
+blind_challenge_053,0,1,1,1,
+blind_challenge_053,1,1,1,1,
+blind_challenge_053,2,1,1,1,
+blind_challenge_053,3,1,1,1,
+blind_challenge_053,4,1,1,1,
+blind_challenge_053,5,1,1,1,
+blind_challenge_053,6,1,1,1,
+blind_challenge_053,7,1,1,1,
+blind_challenge_053,8,1,1,1,
+blind_challenge_053,9,1,1,1,
+blind_challenge_054,0,1,1,1,
+blind_challenge_054,1,1,1,1,
+blind_challenge_054,2,1,1,1,
+blind_challenge_054,3,1,1,1,
+blind_challenge_054,4,1,1,1,
+blind_challenge_054,5,1,1,1,
+blind_challenge_054,6,1,1,1,
+blind_challenge_054,7,1,1,1,
+blind_challenge_054,8,1,1,1,
+blind_challenge_054,9,1,1,1,
+blind_challenge_055,0,1,1,1,
+blind_challenge_055,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_055,2,1,1,1,
+blind_challenge_055,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_055,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_055,5,1,1,1,
+blind_challenge_055,6,1,1,1,
+blind_challenge_055,7,1,1,1,
+blind_challenge_055,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_055,9,1,1,1,
+blind_challenge_056,0,1,1,1,
+blind_challenge_056,1,1,1,1,
+blind_challenge_056,2,1,1,1,
+blind_challenge_056,3,1,1,1,
+blind_challenge_056,4,1,1,1,
+blind_challenge_056,5,1,1,1,
+blind_challenge_056,6,1,1,1,
+blind_challenge_056,7,1,1,1,
+blind_challenge_056,8,1,1,1,
+blind_challenge_056,9,1,1,1,
+blind_challenge_057,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_057,1,1,1,1,
+blind_challenge_057,2,1,1,1,
+blind_challenge_057,3,1,1,1,
+blind_challenge_057,4,1,1,1,
+blind_challenge_057,5,1,1,1,
+blind_challenge_057,6,1,1,1,
+blind_challenge_057,7,1,1,1,
+blind_challenge_057,8,1,1,1,
+blind_challenge_057,9,1,1,1,
+blind_challenge_058,0,1,1,1,
+blind_challenge_058,1,1,1,1,
+blind_challenge_058,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_058,3,1,1,1,
+blind_challenge_058,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_058,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_058,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_058,7,1,1,1,
+blind_challenge_058,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_058,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_059,0,1,1,1,
+blind_challenge_059,1,1,1,1,
+blind_challenge_059,2,1,1,1,
+blind_challenge_059,3,1,1,1,
+blind_challenge_059,4,1,1,1,
+blind_challenge_059,5,1,1,1,
+blind_challenge_059,6,1,1,1,
+blind_challenge_059,7,1,1,1,
+blind_challenge_059,8,1,1,1,
+blind_challenge_059,9,1,1,1,
+blind_challenge_060,0,1,1,1,
+blind_challenge_060,1,1,1,1,
+blind_challenge_060,2,1,1,1,
+blind_challenge_060,3,1,1,1,
+blind_challenge_060,4,1,1,1,
+blind_challenge_060,5,1,1,1,
+blind_challenge_060,6,1,1,1,
+blind_challenge_060,7,1,1,1,
+blind_challenge_060,8,1,1,1,
+blind_challenge_060,9,1,1,1,
+blind_challenge_061,0,1,1,1,
+blind_challenge_061,1,1,1,1,
+blind_challenge_061,2,1,1,1,
+blind_challenge_061,3,1,1,1,
+blind_challenge_061,4,1,1,1,
+blind_challenge_061,5,1,1,1,
+blind_challenge_061,6,1,1,1,
+blind_challenge_061,7,1,1,1,
+blind_challenge_061,8,1,1,1,
+blind_challenge_061,9,1,1,1,
+blind_challenge_062,0,1,1,1,
+blind_challenge_062,1,1,1,1,
+blind_challenge_062,2,1,1,1,
+blind_challenge_062,3,1,1,1,
+blind_challenge_062,4,1,1,1,
+blind_challenge_062,5,1,1,1,
+blind_challenge_062,6,1,1,1,
+blind_challenge_062,7,1,1,1,
+blind_challenge_062,8,1,1,1,
+blind_challenge_062,9,1,1,1,
+blind_challenge_063,0,1,1,1,
+blind_challenge_063,1,1,1,1,
+blind_challenge_063,2,1,1,1,
+blind_challenge_063,3,1,1,1,
+blind_challenge_063,4,1,1,1,
+blind_challenge_063,5,1,1,1,
+blind_challenge_063,6,1,1,1,
+blind_challenge_063,7,1,1,1,
+blind_challenge_063,8,1,1,1,
+blind_challenge_063,9,1,1,1,
+blind_challenge_064,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_064,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_064,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_064,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_064,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_064,5,1,1,1,
+blind_challenge_064,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_064,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_064,8,1,1,1,
+blind_challenge_064,9,1,1,1,
+blind_challenge_065,0,1,1,1,
+blind_challenge_065,1,1,1,1,
+blind_challenge_065,2,1,1,1,
+blind_challenge_065,3,1,1,1,
+blind_challenge_065,4,1,1,1,
+blind_challenge_065,5,1,1,1,
+blind_challenge_065,6,1,1,1,
+blind_challenge_065,7,1,1,1,
+blind_challenge_065,8,1,1,1,
+blind_challenge_065,9,1,1,1,
+blind_challenge_066,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_066,1,1,1,1,
+blind_challenge_066,2,1,1,1,
+blind_challenge_066,3,1,1,1,
+blind_challenge_066,4,1,1,1,
+blind_challenge_066,5,1,1,1,
+blind_challenge_066,6,1,1,1,
+blind_challenge_066,7,1,1,1,
+blind_challenge_066,8,1,1,1,
+blind_challenge_066,9,1,1,1,
+blind_challenge_067,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_067,1,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_067,2,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_067,3,0,0,1,PB18: bond_lengths
+blind_challenge_067,4,0,0,1,PB18: bond_lengths
+blind_challenge_067,5,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_067,6,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_067,7,0,0,1,PB18: bond_lengths
+blind_challenge_067,8,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_067,9,0,0,1,PB18: bond_lengths
+blind_challenge_068,0,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_068,1,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_068,2,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_068,3,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_068,4,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_068,5,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_068,6,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_068,7,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_068,8,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_068,9,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_069,0,1,1,1,
+blind_challenge_069,1,1,1,1,
+blind_challenge_069,2,1,1,1,
+blind_challenge_069,3,1,1,1,
+blind_challenge_069,4,1,1,1,
+blind_challenge_069,5,1,1,1,
+blind_challenge_069,6,1,1,1,
+blind_challenge_069,7,1,1,1,
+blind_challenge_069,8,1,1,1,
+blind_challenge_069,9,1,1,1,
+blind_challenge_070,0,1,1,1,
+blind_challenge_070,1,1,1,1,
+blind_challenge_070,2,1,1,1,
+blind_challenge_070,3,1,1,1,
+blind_challenge_070,4,1,1,1,
+blind_challenge_070,5,1,1,1,
+blind_challenge_070,6,1,1,1,
+blind_challenge_070,7,1,1,1,
+blind_challenge_070,8,1,1,1,
+blind_challenge_070,9,1,1,1,
+blind_challenge_071,0,1,1,1,
+blind_challenge_071,1,1,1,1,
+blind_challenge_071,2,1,1,1,
+blind_challenge_071,3,1,1,1,
+blind_challenge_071,4,1,1,1,
+blind_challenge_071,5,1,1,1,
+blind_challenge_071,6,1,1,1,
+blind_challenge_071,7,1,1,1,
+blind_challenge_071,8,1,1,1,
+blind_challenge_071,9,1,1,1,
+blind_challenge_072,0,1,1,1,
+blind_challenge_072,1,1,1,1,
+blind_challenge_072,2,1,1,1,
+blind_challenge_072,3,1,1,1,
+blind_challenge_072,4,1,1,1,
+blind_challenge_072,5,1,1,1,
+blind_challenge_072,6,1,1,1,
+blind_challenge_072,7,1,1,1,
+blind_challenge_072,8,1,1,1,
+blind_challenge_072,9,1,1,1,
+blind_challenge_073,0,1,1,1,
+blind_challenge_073,1,1,1,1,
+blind_challenge_073,2,1,1,1,
+blind_challenge_073,3,1,1,1,
+blind_challenge_073,4,1,1,1,
+blind_challenge_073,5,1,1,1,
+blind_challenge_073,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_073,7,1,1,1,
+blind_challenge_073,8,1,1,1,
+blind_challenge_073,9,1,1,1,
+blind_challenge_074,0,1,1,1,
+blind_challenge_074,1,1,1,1,
+blind_challenge_074,2,1,1,1,
+blind_challenge_074,3,1,1,1,
+blind_challenge_074,4,1,1,1,
+blind_challenge_074,5,1,1,1,
+blind_challenge_074,6,1,1,1,
+blind_challenge_074,7,1,1,1,
+blind_challenge_074,8,1,1,1,
+blind_challenge_074,9,1,1,1,
+blind_challenge_075,0,1,1,1,
+blind_challenge_075,1,1,1,1,
+blind_challenge_075,2,1,1,1,
+blind_challenge_075,3,1,1,1,
+blind_challenge_075,4,1,1,1,
+blind_challenge_075,5,1,1,1,
+blind_challenge_075,6,1,1,1,
+blind_challenge_075,7,1,1,1,
+blind_challenge_075,8,1,1,1,
+blind_challenge_075,9,1,1,1,
+blind_challenge_076,0,1,1,1,
+blind_challenge_076,1,1,1,1,
+blind_challenge_076,2,1,1,1,
+blind_challenge_076,3,1,1,1,
+blind_challenge_076,4,1,1,1,
+blind_challenge_076,5,1,1,1,
+blind_challenge_076,6,1,1,1,
+blind_challenge_076,7,1,1,1,
+blind_challenge_076,8,1,1,1,
+blind_challenge_076,9,1,1,1,
+blind_challenge_077,0,1,1,1,
+blind_challenge_077,1,1,1,1,
+blind_challenge_077,2,1,1,1,
+blind_challenge_077,3,1,1,1,
+blind_challenge_077,4,1,1,1,
+blind_challenge_077,5,1,1,1,
+blind_challenge_077,6,1,1,1,
+blind_challenge_077,7,1,1,1,
+blind_challenge_077,8,1,1,1,
+blind_challenge_077,9,1,1,1,
+blind_challenge_078,0,1,1,1,
+blind_challenge_078,1,1,1,1,
+blind_challenge_078,2,1,1,1,
+blind_challenge_078,3,1,1,1,
+blind_challenge_078,4,1,1,1,
+blind_challenge_078,5,1,1,1,
+blind_challenge_078,6,1,1,1,
+blind_challenge_078,7,1,1,1,
+blind_challenge_078,8,1,1,1,
+blind_challenge_078,9,1,1,1,
+blind_challenge_079,0,1,1,1,
+blind_challenge_079,1,1,1,1,
+blind_challenge_079,2,1,1,1,
+blind_challenge_079,3,1,1,1,
+blind_challenge_079,4,1,1,1,
+blind_challenge_079,5,1,1,1,
+blind_challenge_079,6,1,1,1,
+blind_challenge_079,7,1,1,1,
+blind_challenge_079,8,1,1,1,
+blind_challenge_079,9,1,1,1,
+blind_challenge_080,0,1,1,1,
+blind_challenge_080,1,1,1,1,
+blind_challenge_080,2,1,1,1,
+blind_challenge_080,3,1,1,1,
+blind_challenge_080,4,1,1,1,
+blind_challenge_080,5,1,1,1,
+blind_challenge_080,6,1,1,1,
+blind_challenge_080,7,1,1,1,
+blind_challenge_080,8,1,1,1,
+blind_challenge_080,9,1,1,1,
+blind_challenge_081,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_081,1,1,1,1,
+blind_challenge_081,2,1,1,1,
+blind_challenge_081,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_081,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_081,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_081,6,1,1,1,
+blind_challenge_081,7,1,1,1,
+blind_challenge_081,8,1,1,1,
+blind_challenge_081,9,1,1,1,
+blind_challenge_082,0,1,1,1,
+blind_challenge_082,1,1,1,1,
+blind_challenge_082,2,1,1,1,
+blind_challenge_082,3,1,1,1,
+blind_challenge_082,4,1,1,1,
+blind_challenge_082,5,1,1,1,
+blind_challenge_082,6,1,1,1,
+blind_challenge_082,7,1,1,1,
+blind_challenge_082,8,1,1,1,
+blind_challenge_082,9,1,1,1,
+blind_challenge_083,0,1,1,1,
+blind_challenge_083,1,1,1,1,
+blind_challenge_083,2,1,1,1,
+blind_challenge_083,3,1,1,1,
+blind_challenge_083,4,1,1,1,
+blind_challenge_083,5,1,1,1,
+blind_challenge_083,6,1,1,1,
+blind_challenge_083,7,1,1,1,
+blind_challenge_083,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_083,9,1,1,1,
+blind_challenge_084,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_084,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_084,2,1,1,1,
+blind_challenge_084,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_084,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_084,6,1,1,1,
+blind_challenge_084,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_084,8,1,1,1,
+blind_challenge_084,9,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_085,0,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_085,1,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_085,2,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_085,3,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_085,4,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_085,5,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_085,6,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_085,7,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_085,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_085,9,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_086,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_086,1,1,1,1,
+blind_challenge_086,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_086,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_086,4,1,1,1,
+blind_challenge_086,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_086,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_086,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_086,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_086,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_087,0,1,1,1,
+blind_challenge_087,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_087,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_087,3,1,1,1,
+blind_challenge_087,4,1,1,1,
+blind_challenge_087,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_087,6,1,1,1,
+blind_challenge_087,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_087,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_087,9,1,1,1,
+blind_challenge_088,0,1,1,1,
+blind_challenge_088,1,1,1,1,
+blind_challenge_088,2,1,1,1,
+blind_challenge_088,3,1,1,1,
+blind_challenge_088,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_088,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_088,6,1,1,1,
+blind_challenge_088,7,1,1,1,
+blind_challenge_088,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_088,9,1,1,1,
+blind_challenge_089,0,1,1,1,
+blind_challenge_089,1,1,1,1,
+blind_challenge_089,2,1,1,1,
+blind_challenge_089,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_089,4,1,1,1,
+blind_challenge_089,5,1,1,1,
+blind_challenge_089,6,1,1,1,
+blind_challenge_089,7,1,1,1,
+blind_challenge_089,8,1,1,1,
+blind_challenge_089,9,1,1,1,
+blind_challenge_090,0,0,0,1,PB18: bond_lengths
+blind_challenge_090,1,0,0,1,PB18: bond_lengths
+blind_challenge_090,2,0,0,1,PB18: bond_lengths
+blind_challenge_090,3,0,0,1,PB18: bond_lengths
+blind_challenge_090,4,0,0,1,PB18: bond_lengths
+blind_challenge_090,5,0,0,1,PB18: bond_lengths
+blind_challenge_090,6,0,0,1,PB18: bond_lengths
+blind_challenge_090,7,0,0,1,PB18: bond_lengths
+blind_challenge_090,8,1,1,1,
+blind_challenge_090,9,0,0,1,PB18: bond_lengths
+blind_challenge_091,0,1,1,1,
+blind_challenge_091,1,1,1,1,
+blind_challenge_091,2,1,1,1,
+blind_challenge_091,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_091,4,1,1,1,
+blind_challenge_091,5,1,1,1,
+blind_challenge_091,6,1,1,1,
+blind_challenge_091,7,1,1,1,
+blind_challenge_091,8,1,1,1,
+blind_challenge_091,9,1,1,1,
+blind_challenge_092,0,1,1,1,
+blind_challenge_092,1,1,1,1,
+blind_challenge_092,2,1,1,1,
+blind_challenge_092,3,1,1,1,
+blind_challenge_092,4,1,1,1,
+blind_challenge_092,5,1,1,1,
+blind_challenge_092,6,1,1,1,
+blind_challenge_092,7,1,1,1,
+blind_challenge_092,8,1,1,1,
+blind_challenge_092,9,1,1,1,
+blind_challenge_093,0,1,1,1,
+blind_challenge_093,1,1,1,1,
+blind_challenge_093,2,1,1,1,
+blind_challenge_093,3,1,1,1,
+blind_challenge_093,4,1,1,1,
+blind_challenge_093,5,1,1,1,
+blind_challenge_093,6,1,1,1,
+blind_challenge_093,7,1,1,1,
+blind_challenge_093,8,1,1,1,
+blind_challenge_093,9,1,1,1,
+blind_challenge_094,0,1,1,1,
+blind_challenge_094,1,1,1,1,
+blind_challenge_094,2,1,1,1,
+blind_challenge_094,3,1,1,1,
+blind_challenge_094,4,1,1,1,
+blind_challenge_094,5,1,1,1,
+blind_challenge_094,6,1,1,1,
+blind_challenge_094,7,1,1,1,
+blind_challenge_094,8,1,1,1,
+blind_challenge_094,9,1,1,1,
+blind_challenge_095,0,1,1,1,
+blind_challenge_095,1,1,1,1,
+blind_challenge_095,2,1,1,1,
+blind_challenge_095,3,1,1,1,
+blind_challenge_095,4,1,1,1,
+blind_challenge_095,5,1,1,1,
+blind_challenge_095,6,1,1,1,
+blind_challenge_095,7,1,1,1,
+blind_challenge_095,8,1,1,1,
+blind_challenge_095,9,1,1,1,
+blind_challenge_096,0,1,1,1,
+blind_challenge_096,1,1,1,1,
+blind_challenge_096,2,1,1,1,
+blind_challenge_096,3,1,1,1,
+blind_challenge_096,4,1,1,1,
+blind_challenge_096,5,1,1,1,
+blind_challenge_096,6,1,1,1,
+blind_challenge_096,7,1,1,1,
+blind_challenge_096,8,1,1,1,
+blind_challenge_096,9,1,1,1,
+blind_challenge_097,0,1,1,1,
+blind_challenge_097,1,1,1,1,
+blind_challenge_097,2,1,1,1,
+blind_challenge_097,3,1,1,1,
+blind_challenge_097,4,1,1,1,
+blind_challenge_097,5,1,1,1,
+blind_challenge_097,6,1,1,1,
+blind_challenge_097,7,1,1,1,
+blind_challenge_097,8,1,1,1,
+blind_challenge_097,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_098,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_098,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_098,2,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_098,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_098,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_098,5,1,1,1,
+blind_challenge_098,6,1,1,1,
+blind_challenge_098,7,1,1,1,
+blind_challenge_098,8,1,1,1,
+blind_challenge_098,9,1,1,1,
+blind_challenge_099,0,1,1,1,
+blind_challenge_099,1,1,1,1,
+blind_challenge_099,2,1,1,1,
+blind_challenge_099,3,1,1,1,
+blind_challenge_099,4,1,1,1,
+blind_challenge_099,5,1,1,1,
+blind_challenge_099,6,1,1,1,
+blind_challenge_099,7,1,1,1,
+blind_challenge_099,8,1,1,1,
+blind_challenge_099,9,1,1,1,
+blind_challenge_100,0,1,1,1,
+blind_challenge_100,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_100,2,1,1,1,
+blind_challenge_100,3,1,1,1,
+blind_challenge_100,4,1,1,1,
+blind_challenge_100,5,1,1,1,
+blind_challenge_100,6,1,1,1,
+blind_challenge_100,7,1,1,1,
+blind_challenge_100,8,1,1,1,
+blind_challenge_100,9,1,1,1,
+blind_challenge_101,0,1,1,1,
+blind_challenge_101,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_101,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_101,3,1,1,1,
+blind_challenge_101,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_101,5,1,1,1,
+blind_challenge_101,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_101,7,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_101,8,1,1,1,
+blind_challenge_101,9,1,1,1,
+blind_challenge_102,0,1,1,1,
+blind_challenge_102,1,1,1,1,
+blind_challenge_102,2,1,1,1,
+blind_challenge_102,3,1,1,1,
+blind_challenge_102,4,1,1,1,
+blind_challenge_102,5,1,1,1,
+blind_challenge_102,6,1,1,1,
+blind_challenge_102,7,1,1,1,
+blind_challenge_102,8,1,1,1,
+blind_challenge_102,9,1,1,1,
+blind_challenge_103,0,1,1,1,
+blind_challenge_103,1,1,1,1,
+blind_challenge_103,2,1,1,1,
+blind_challenge_103,3,1,1,1,
+blind_challenge_103,4,1,1,1,
+blind_challenge_103,5,1,1,1,
+blind_challenge_103,6,1,1,1,
+blind_challenge_103,7,1,1,1,
+blind_challenge_103,8,1,1,1,
+blind_challenge_103,9,1,1,1,
+blind_challenge_104,0,1,1,1,
+blind_challenge_104,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_104,2,1,1,1,
+blind_challenge_104,3,1,1,1,
+blind_challenge_104,4,1,1,1,
+blind_challenge_104,5,1,1,1,
+blind_challenge_104,6,1,1,1,
+blind_challenge_104,7,1,1,1,
+blind_challenge_104,8,1,1,1,
+blind_challenge_104,9,1,1,1,
+blind_challenge_105,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_105,1,1,1,1,
+blind_challenge_105,2,1,1,1,
+blind_challenge_105,3,1,1,1,
+blind_challenge_105,4,1,1,1,
+blind_challenge_105,5,1,1,1,
+blind_challenge_105,6,1,1,1,
+blind_challenge_105,7,1,1,1,
+blind_challenge_105,8,1,1,1,
+blind_challenge_105,9,1,1,1,
+blind_challenge_106,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_106,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_106,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_106,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_106,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_106,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_106,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_106,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_106,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_106,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_107,0,1,1,1,
+blind_challenge_107,1,1,1,1,
+blind_challenge_107,2,1,1,1,
+blind_challenge_107,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_107,4,1,1,1,
+blind_challenge_107,5,1,1,1,
+blind_challenge_107,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_107,7,1,1,1,
+blind_challenge_107,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_107,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_108,0,1,1,1,
+blind_challenge_108,1,1,1,1,
+blind_challenge_108,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_108,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_108,4,1,1,1,
+blind_challenge_108,5,1,1,1,
+blind_challenge_108,6,1,1,1,
+blind_challenge_108,7,1,1,1,
+blind_challenge_108,8,1,1,1,
+blind_challenge_108,9,1,1,1,
+blind_challenge_109,0,1,1,1,
+blind_challenge_109,1,1,1,1,
+blind_challenge_109,2,1,1,1,
+blind_challenge_109,3,1,1,1,
+blind_challenge_109,4,1,1,1,
+blind_challenge_109,5,1,1,1,
+blind_challenge_109,6,1,1,1,
+blind_challenge_109,7,1,1,1,
+blind_challenge_109,8,1,1,1,
+blind_challenge_109,9,1,1,1,
+blind_challenge_110,0,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_110,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_110,2,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_110,3,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: molecular_formula,molecular_bonds,tetrahedral_chirality"
+blind_challenge_110,4,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_110,5,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_110,6,1,1,1,
+blind_challenge_110,7,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_110,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_110,9,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_111,0,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_111,1,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_111,2,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_111,3,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_111,4,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_111,5,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_111,6,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_111,7,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_111,8,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_111,9,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_112,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_112,1,1,1,1,
+blind_challenge_112,2,1,1,1,
+blind_challenge_112,3,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_112,4,1,1,1,
+blind_challenge_112,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_112,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_112,7,1,1,1,
+blind_challenge_112,8,1,1,1,
+blind_challenge_112,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_113,0,1,1,1,
+blind_challenge_113,1,1,1,1,
+blind_challenge_113,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_113,3,1,1,1,
+blind_challenge_113,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_113,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_113,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_113,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_113,8,1,1,1,
+blind_challenge_113,9,1,1,1,
+blind_challenge_114,0,1,1,1,
+blind_challenge_114,1,1,1,1,
+blind_challenge_114,2,1,1,1,
+blind_challenge_114,3,1,1,1,
+blind_challenge_114,4,1,1,1,
+blind_challenge_114,5,1,1,1,
+blind_challenge_114,6,1,1,1,
+blind_challenge_114,7,1,1,1,
+blind_challenge_114,8,1,1,1,
+blind_challenge_114,9,1,1,1,
+blind_challenge_115,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_115,1,1,1,1,
+blind_challenge_115,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_115,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_115,4,1,1,1,
+blind_challenge_115,5,1,1,1,
+blind_challenge_115,6,1,1,1,
+blind_challenge_115,7,1,1,1,
+blind_challenge_115,8,1,1,1,
+blind_challenge_115,9,1,1,1,
+blind_challenge_116,0,1,1,1,
+blind_challenge_116,1,1,1,1,
+blind_challenge_116,2,1,1,1,
+blind_challenge_116,3,1,1,1,
+blind_challenge_116,4,1,1,1,
+blind_challenge_116,5,1,1,1,
+blind_challenge_116,6,1,1,1,
+blind_challenge_116,7,1,1,1,
+blind_challenge_116,8,1,1,1,
+blind_challenge_116,9,1,1,1,
+blind_challenge_117,0,1,1,1,
+blind_challenge_117,1,1,1,1,
+blind_challenge_117,2,1,1,1,
+blind_challenge_117,3,1,1,1,
+blind_challenge_117,4,1,1,1,
+blind_challenge_117,5,1,1,1,
+blind_challenge_117,6,1,1,1,
+blind_challenge_117,7,1,1,1,
+blind_challenge_117,8,1,1,1,
+blind_challenge_117,9,1,1,1,
+blind_challenge_118,0,1,1,1,
+blind_challenge_118,1,1,1,1,
+blind_challenge_118,2,1,1,1,
+blind_challenge_118,3,1,1,1,
+blind_challenge_118,4,1,1,1,
+blind_challenge_118,5,1,1,1,
+blind_challenge_118,6,1,1,1,
+blind_challenge_118,7,1,1,1,
+blind_challenge_118,8,1,1,1,
+blind_challenge_118,9,1,1,1,
+blind_challenge_119,0,1,1,1,
+blind_challenge_119,1,1,1,1,
+blind_challenge_119,2,1,1,1,
+blind_challenge_119,3,1,1,1,
+blind_challenge_119,4,1,1,1,
+blind_challenge_119,5,1,1,1,
+blind_challenge_119,6,1,1,1,
+blind_challenge_119,7,1,1,1,
+blind_challenge_119,8,1,1,1,
+blind_challenge_119,9,1,1,1,
+blind_challenge_120,0,1,1,1,
+blind_challenge_120,1,1,1,1,
+blind_challenge_120,2,1,1,1,
+blind_challenge_120,3,1,1,1,
+blind_challenge_120,4,1,1,1,
+blind_challenge_120,5,1,1,1,
+blind_challenge_120,6,1,1,1,
+blind_challenge_120,7,1,1,1,
+blind_challenge_120,8,1,1,1,
+blind_challenge_120,9,1,1,1,
+blind_challenge_121,0,1,1,1,
+blind_challenge_121,1,1,1,1,
+blind_challenge_121,2,1,1,1,
+blind_challenge_121,3,1,1,1,
+blind_challenge_121,4,1,1,1,
+blind_challenge_121,5,1,1,1,
+blind_challenge_121,6,1,1,1,
+blind_challenge_121,7,1,1,1,
+blind_challenge_121,8,1,1,1,
+blind_challenge_121,9,1,1,1,
+blind_challenge_122,0,1,1,1,
+blind_challenge_122,1,1,1,1,
+blind_challenge_122,2,1,1,1,
+blind_challenge_122,3,1,1,1,
+blind_challenge_122,4,1,1,1,
+blind_challenge_122,5,1,1,1,
+blind_challenge_122,6,1,1,1,
+blind_challenge_122,7,1,1,1,
+blind_challenge_122,8,1,1,1,
+blind_challenge_122,9,1,1,1,
+blind_challenge_123,0,1,1,1,
+blind_challenge_123,1,1,1,1,
+blind_challenge_123,2,1,1,1,
+blind_challenge_123,3,1,1,1,
+blind_challenge_123,4,1,1,1,
+blind_challenge_123,5,1,1,1,
+blind_challenge_123,6,1,1,1,
+blind_challenge_123,7,1,1,1,
+blind_challenge_123,8,1,1,1,
+blind_challenge_123,9,1,1,1,
+blind_challenge_124,0,1,1,1,
+blind_challenge_124,1,1,1,1,
+blind_challenge_124,2,1,1,1,
+blind_challenge_124,3,1,1,1,
+blind_challenge_124,4,1,1,1,
+blind_challenge_124,5,1,1,1,
+blind_challenge_124,6,1,1,1,
+blind_challenge_124,7,1,1,1,
+blind_challenge_124,8,1,1,1,
+blind_challenge_124,9,1,1,1,
+blind_challenge_125,0,1,1,1,
+blind_challenge_125,1,1,1,1,
+blind_challenge_125,2,1,1,1,
+blind_challenge_125,3,1,1,1,
+blind_challenge_125,4,1,1,1,
+blind_challenge_125,5,1,1,1,
+blind_challenge_125,6,1,1,1,
+blind_challenge_125,7,1,1,1,
+blind_challenge_125,8,1,1,1,
+blind_challenge_125,9,1,1,1,
+blind_challenge_126,0,1,1,1,
+blind_challenge_126,1,1,1,1,
+blind_challenge_126,2,1,1,1,
+blind_challenge_126,3,1,1,1,
+blind_challenge_126,4,1,1,1,
+blind_challenge_126,5,1,1,1,
+blind_challenge_126,6,1,1,1,
+blind_challenge_126,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_126,8,1,1,1,
+blind_challenge_126,9,1,1,1,
+blind_challenge_127,0,1,1,1,
+blind_challenge_127,1,1,1,1,
+blind_challenge_127,2,1,1,1,
+blind_challenge_127,3,1,1,1,
+blind_challenge_127,4,1,1,1,
+blind_challenge_127,5,1,1,1,
+blind_challenge_127,6,1,1,1,
+blind_challenge_127,7,1,1,1,
+blind_challenge_127,8,1,1,1,
+blind_challenge_127,9,1,1,1,
+blind_challenge_128,0,1,1,1,
+blind_challenge_128,1,1,1,1,
+blind_challenge_128,2,1,1,1,
+blind_challenge_128,3,1,1,1,
+blind_challenge_128,4,1,1,1,
+blind_challenge_128,5,1,1,1,
+blind_challenge_128,6,1,1,1,
+blind_challenge_128,7,1,1,1,
+blind_challenge_128,8,1,1,1,
+blind_challenge_128,9,1,1,1,
+blind_challenge_129,0,1,1,1,
+blind_challenge_129,1,1,1,1,
+blind_challenge_129,2,1,1,1,
+blind_challenge_129,3,1,1,1,
+blind_challenge_129,4,1,1,1,
+blind_challenge_129,5,1,1,1,
+blind_challenge_129,6,1,1,1,
+blind_challenge_129,7,1,1,1,
+blind_challenge_129,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_129,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_130,0,1,1,1,
+blind_challenge_130,1,1,1,1,
+blind_challenge_130,2,1,1,1,
+blind_challenge_130,3,1,1,1,
+blind_challenge_130,4,1,1,1,
+blind_challenge_130,5,1,1,1,
+blind_challenge_130,6,1,1,1,
+blind_challenge_130,7,1,1,1,
+blind_challenge_130,8,1,1,1,
+blind_challenge_130,9,1,1,1,
+blind_challenge_131,0,1,1,1,
+blind_challenge_131,1,1,1,1,
+blind_challenge_131,2,1,1,1,
+blind_challenge_131,3,1,1,1,
+blind_challenge_131,4,1,1,1,
+blind_challenge_131,5,1,1,1,
+blind_challenge_131,6,1,1,1,
+blind_challenge_131,7,1,1,1,
+blind_challenge_131,8,1,1,1,
+blind_challenge_131,9,1,1,1,
+blind_challenge_132,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_132,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_132,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_132,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_132,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_132,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_132,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_132,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_132,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_132,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_133,0,1,1,1,
+blind_challenge_133,1,1,1,1,
+blind_challenge_133,2,1,1,1,
+blind_challenge_133,3,1,1,1,
+blind_challenge_133,4,1,1,1,
+blind_challenge_133,5,1,1,1,
+blind_challenge_133,6,1,1,1,
+blind_challenge_133,7,1,1,1,
+blind_challenge_133,8,1,1,1,
+blind_challenge_133,9,1,1,1,
+blind_challenge_134,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_134,1,1,1,1,
+blind_challenge_134,2,1,1,1,
+blind_challenge_134,3,1,1,1,
+blind_challenge_134,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_134,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_134,6,1,1,1,
+blind_challenge_134,7,1,1,1,
+blind_challenge_134,8,1,1,1,
+blind_challenge_134,9,1,1,1,
+blind_challenge_135,0,1,1,1,
+blind_challenge_135,1,1,1,1,
+blind_challenge_135,2,1,1,1,
+blind_challenge_135,3,1,1,1,
+blind_challenge_135,4,1,1,1,
+blind_challenge_135,5,1,1,1,
+blind_challenge_135,6,1,1,1,
+blind_challenge_135,7,1,1,1,
+blind_challenge_135,8,1,1,1,
+blind_challenge_135,9,1,1,1,
+blind_challenge_136,0,1,1,1,
+blind_challenge_136,1,1,1,1,
+blind_challenge_136,2,1,1,1,
+blind_challenge_136,3,1,1,1,
+blind_challenge_136,4,1,1,1,
+blind_challenge_136,5,1,1,1,
+blind_challenge_136,6,1,1,1,
+blind_challenge_136,7,1,1,1,
+blind_challenge_136,8,1,1,1,
+blind_challenge_136,9,1,1,1,
+blind_challenge_137,0,1,1,1,
+blind_challenge_137,1,1,1,1,
+blind_challenge_137,2,1,1,1,
+blind_challenge_137,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_137,4,1,1,1,
+blind_challenge_137,5,1,1,1,
+blind_challenge_137,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_137,7,1,1,1,
+blind_challenge_137,8,1,1,1,
+blind_challenge_137,9,1,1,1,
+blind_challenge_138,0,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_138,1,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_138,2,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_138,3,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_138,4,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_138,5,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_138,6,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_138,7,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_138,8,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_138,9,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_139,0,1,1,1,
+blind_challenge_139,1,1,1,1,
+blind_challenge_139,2,1,1,1,
+blind_challenge_139,3,1,1,1,
+blind_challenge_139,4,1,1,1,
+blind_challenge_139,5,1,1,1,
+blind_challenge_139,6,1,1,1,
+blind_challenge_139,7,1,1,1,
+blind_challenge_139,8,1,1,1,
+blind_challenge_139,9,1,1,1,
+blind_challenge_140,0,1,1,1,
+blind_challenge_140,1,1,1,1,
+blind_challenge_140,2,1,1,1,
+blind_challenge_140,3,1,1,1,
+blind_challenge_140,4,1,1,1,
+blind_challenge_140,5,1,1,1,
+blind_challenge_140,6,1,1,1,
+blind_challenge_140,7,1,1,1,
+blind_challenge_140,8,1,1,1,
+blind_challenge_140,9,1,1,1,
+blind_challenge_141,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_141,1,1,1,1,
+blind_challenge_141,2,1,1,1,
+blind_challenge_141,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_141,4,1,1,1,
+blind_challenge_141,5,1,1,1,
+blind_challenge_141,6,1,1,1,
+blind_challenge_141,7,1,1,1,
+blind_challenge_141,8,1,1,1,
+blind_challenge_141,9,1,1,1,
+blind_challenge_142,0,0,0,1,PB18: bond_lengths
+blind_challenge_142,1,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_142,2,0,0,1,PB18: bond_lengths
+blind_challenge_142,3,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_142,4,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_142,5,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_142,6,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_142,7,0,0,1,PB18: bond_lengths
+blind_challenge_142,8,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_142,9,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_143,0,1,1,1,
+blind_challenge_143,1,1,1,1,
+blind_challenge_143,2,1,1,1,
+blind_challenge_143,3,1,1,1,
+blind_challenge_143,4,1,1,1,
+blind_challenge_143,5,1,1,1,
+blind_challenge_143,6,1,1,1,
+blind_challenge_143,7,1,1,1,
+blind_challenge_143,8,1,1,1,
+blind_challenge_143,9,1,1,1,
+blind_challenge_144,0,1,1,1,
+blind_challenge_144,1,1,1,1,
+blind_challenge_144,2,1,1,1,
+blind_challenge_144,3,1,1,1,
+blind_challenge_144,4,1,1,1,
+blind_challenge_144,5,1,1,1,
+blind_challenge_144,6,1,1,1,
+blind_challenge_144,7,1,1,1,
+blind_challenge_144,8,1,1,1,
+blind_challenge_144,9,1,1,1,
+blind_challenge_145,0,1,1,1,
+blind_challenge_145,1,1,1,1,
+blind_challenge_145,2,1,1,1,
+blind_challenge_145,3,1,1,1,
+blind_challenge_145,4,1,1,1,
+blind_challenge_145,5,1,1,1,
+blind_challenge_145,6,1,1,1,
+blind_challenge_145,7,1,1,1,
+blind_challenge_145,8,1,1,1,
+blind_challenge_145,9,1,1,1,
+blind_challenge_146,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_146,1,1,1,1,
+blind_challenge_146,2,1,1,1,
+blind_challenge_146,3,1,1,1,
+blind_challenge_146,4,1,1,1,
+blind_challenge_146,5,1,1,1,
+blind_challenge_146,6,1,1,1,
+blind_challenge_146,7,1,1,1,
+blind_challenge_146,8,1,1,1,
+blind_challenge_146,9,1,1,1,
+blind_challenge_147,0,1,1,1,
+blind_challenge_147,1,1,1,1,
+blind_challenge_147,2,1,1,1,
+blind_challenge_147,3,1,1,1,
+blind_challenge_147,4,1,1,1,
+blind_challenge_147,5,1,1,1,
+blind_challenge_147,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_147,7,1,1,1,
+blind_challenge_147,8,1,1,1,
+blind_challenge_147,9,1,1,1,
+blind_challenge_148,0,1,1,1,
+blind_challenge_148,1,1,1,1,
+blind_challenge_148,2,1,1,1,
+blind_challenge_148,3,1,1,1,
+blind_challenge_148,4,1,1,1,
+blind_challenge_148,5,1,1,1,
+blind_challenge_148,6,1,1,1,
+blind_challenge_148,7,1,1,1,
+blind_challenge_148,8,1,1,1,
+blind_challenge_148,9,1,1,1,
+blind_challenge_149,0,1,1,1,
+blind_challenge_149,1,1,1,1,
+blind_challenge_149,2,1,1,1,
+blind_challenge_149,3,1,1,1,
+blind_challenge_149,4,1,1,1,
+blind_challenge_149,5,1,1,1,
+blind_challenge_149,6,1,1,1,
+blind_challenge_149,7,1,1,1,
+blind_challenge_149,8,1,1,1,
+blind_challenge_149,9,1,1,1,
+blind_challenge_150,0,1,1,1,
+blind_challenge_150,1,1,1,1,
+blind_challenge_150,2,1,1,1,
+blind_challenge_150,3,1,1,1,
+blind_challenge_150,4,1,1,1,
+blind_challenge_150,5,1,1,1,
+blind_challenge_150,6,1,1,1,
+blind_challenge_150,7,1,1,1,
+blind_challenge_150,8,1,1,1,
+blind_challenge_150,9,1,1,1,
+blind_challenge_151,0,1,1,1,
+blind_challenge_151,1,1,1,1,
+blind_challenge_151,2,1,1,1,
+blind_challenge_151,3,1,1,1,
+blind_challenge_151,4,1,1,1,
+blind_challenge_151,5,1,1,1,
+blind_challenge_151,6,1,1,1,
+blind_challenge_151,7,1,1,1,
+blind_challenge_151,8,1,1,1,
+blind_challenge_151,9,1,1,1,
+blind_challenge_152,0,1,1,1,
+blind_challenge_152,1,1,1,1,
+blind_challenge_152,2,1,1,1,
+blind_challenge_152,3,1,1,1,
+blind_challenge_152,4,1,1,1,
+blind_challenge_152,5,1,1,1,
+blind_challenge_152,6,1,1,1,
+blind_challenge_152,7,1,1,1,
+blind_challenge_152,8,1,1,1,
+blind_challenge_152,9,1,1,1,
+blind_challenge_153,0,1,1,1,
+blind_challenge_153,1,1,1,1,
+blind_challenge_153,2,1,1,1,
+blind_challenge_153,3,1,1,1,
+blind_challenge_153,4,1,1,1,
+blind_challenge_153,5,1,1,1,
+blind_challenge_153,6,1,1,1,
+blind_challenge_153,7,1,1,1,
+blind_challenge_153,8,1,1,1,
+blind_challenge_153,9,1,1,1,
+blind_challenge_154,0,1,1,1,
+blind_challenge_154,1,1,1,1,
+blind_challenge_154,2,1,1,1,
+blind_challenge_154,3,1,1,1,
+blind_challenge_154,4,1,1,1,
+blind_challenge_154,5,1,1,1,
+blind_challenge_154,6,1,1,1,
+blind_challenge_154,7,1,1,1,
+blind_challenge_154,8,1,1,1,
+blind_challenge_154,9,1,1,1,
+blind_challenge_155,0,1,1,1,
+blind_challenge_155,1,1,1,1,
+blind_challenge_155,2,1,1,1,
+blind_challenge_155,3,1,1,1,
+blind_challenge_155,4,1,1,1,
+blind_challenge_155,5,1,1,1,
+blind_challenge_155,6,1,1,1,
+blind_challenge_155,7,1,1,1,
+blind_challenge_155,8,1,1,1,
+blind_challenge_155,9,1,1,1,
+blind_challenge_156,0,1,1,1,
+blind_challenge_156,1,1,1,1,
+blind_challenge_156,2,1,1,1,
+blind_challenge_156,3,1,1,1,
+blind_challenge_156,4,1,1,1,
+blind_challenge_156,5,1,1,1,
+blind_challenge_156,6,1,1,1,
+blind_challenge_156,7,1,1,1,
+blind_challenge_156,8,1,1,1,
+blind_challenge_156,9,1,1,1,
+blind_challenge_157,0,1,1,1,
+blind_challenge_157,1,1,1,1,
+blind_challenge_157,2,1,1,1,
+blind_challenge_157,3,1,1,1,
+blind_challenge_157,4,1,1,1,
+blind_challenge_157,5,1,1,1,
+blind_challenge_157,6,1,1,1,
+blind_challenge_157,7,1,1,1,
+blind_challenge_157,8,1,1,1,
+blind_challenge_157,9,1,1,1,
+blind_challenge_158,0,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_158,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_158,2,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_158,3,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_158,4,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_158,5,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_158,6,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_158,7,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_158,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_158,9,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_159,0,1,1,1,
+blind_challenge_159,1,1,1,1,
+blind_challenge_159,2,1,1,1,
+blind_challenge_159,3,1,1,1,
+blind_challenge_159,4,1,1,1,
+blind_challenge_159,5,1,1,1,
+blind_challenge_159,6,1,1,1,
+blind_challenge_159,7,1,1,1,
+blind_challenge_159,8,1,1,1,
+blind_challenge_159,9,1,1,1,
+blind_challenge_160,0,1,1,1,
+blind_challenge_160,1,1,1,1,
+blind_challenge_160,2,1,1,1,
+blind_challenge_160,3,1,1,1,
+blind_challenge_160,4,1,1,1,
+blind_challenge_160,5,1,1,1,
+blind_challenge_160,6,1,1,1,
+blind_challenge_160,7,1,1,1,
+blind_challenge_160,8,1,1,1,
+blind_challenge_160,9,1,1,1,
+blind_challenge_161,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_161,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_161,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_161,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_161,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_161,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_161,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_161,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_161,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_161,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_162,0,1,1,1,
+blind_challenge_162,1,1,1,1,
+blind_challenge_162,2,1,1,1,
+blind_challenge_162,3,1,1,1,
+blind_challenge_162,4,1,1,1,
+blind_challenge_162,5,1,1,1,
+blind_challenge_162,6,1,1,1,
+blind_challenge_162,7,1,1,1,
+blind_challenge_162,8,1,1,1,
+blind_challenge_162,9,1,1,1,
+blind_challenge_163,0,1,1,1,
+blind_challenge_163,1,1,1,1,
+blind_challenge_163,2,1,1,1,
+blind_challenge_163,3,1,1,1,
+blind_challenge_163,4,1,1,1,
+blind_challenge_163,5,1,1,1,
+blind_challenge_163,6,1,1,1,
+blind_challenge_163,7,1,1,1,
+blind_challenge_163,8,1,1,1,
+blind_challenge_163,9,1,1,1,
+blind_challenge_164,0,1,1,1,
+blind_challenge_164,1,1,1,1,
+blind_challenge_164,2,1,1,1,
+blind_challenge_164,3,1,1,1,
+blind_challenge_164,4,1,1,1,
+blind_challenge_164,5,1,1,1,
+blind_challenge_164,6,1,1,1,
+blind_challenge_164,7,1,1,1,
+blind_challenge_164,8,1,1,1,
+blind_challenge_164,9,1,1,1,
+blind_challenge_165,0,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_165,1,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_165,2,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_165,3,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_165,4,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_165,5,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_165,6,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_165,7,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_165,8,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_165,9,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_166,0,1,1,1,
+blind_challenge_166,1,1,1,1,
+blind_challenge_166,2,1,1,1,
+blind_challenge_166,3,1,1,1,
+blind_challenge_166,4,1,1,1,
+blind_challenge_166,5,1,1,1,
+blind_challenge_166,6,1,1,1,
+blind_challenge_166,7,1,1,1,
+blind_challenge_166,8,1,1,1,
+blind_challenge_166,9,1,1,1,
+blind_challenge_167,0,1,1,1,
+blind_challenge_167,1,1,1,1,
+blind_challenge_167,2,1,1,1,
+blind_challenge_167,3,1,1,1,
+blind_challenge_167,4,1,1,1,
+blind_challenge_167,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_167,6,1,1,1,
+blind_challenge_167,7,1,1,1,
+blind_challenge_167,8,1,1,1,
+blind_challenge_167,9,0,0,1,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_168,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_168,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_168,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_168,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_168,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_168,5,1,1,1,
+blind_challenge_168,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_168,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_168,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_168,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_169,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_169,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_169,2,1,1,1,
+blind_challenge_169,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_169,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_169,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_169,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_169,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_169,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_169,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_170,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_170,1,1,1,1,
+blind_challenge_170,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_170,3,1,1,1,
+blind_challenge_170,4,1,1,1,
+blind_challenge_170,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_170,6,1,1,1,
+blind_challenge_170,7,1,1,1,
+blind_challenge_170,8,1,1,1,
+blind_challenge_170,9,1,1,1,
+blind_challenge_171,0,1,1,1,
+blind_challenge_171,1,1,1,1,
+blind_challenge_171,2,1,1,1,
+blind_challenge_171,3,1,1,1,
+blind_challenge_171,4,1,1,1,
+blind_challenge_171,5,1,1,1,
+blind_challenge_171,6,1,1,1,
+blind_challenge_171,7,1,1,1,
+blind_challenge_171,8,1,1,1,
+blind_challenge_171,9,1,1,1,
+blind_challenge_172,0,1,1,1,
+blind_challenge_172,1,1,1,1,
+blind_challenge_172,2,1,1,1,
+blind_challenge_172,3,1,1,1,
+blind_challenge_172,4,1,1,1,
+blind_challenge_172,5,1,1,1,
+blind_challenge_172,6,1,1,1,
+blind_challenge_172,7,1,1,1,
+blind_challenge_172,8,1,1,1,
+blind_challenge_172,9,1,1,1,
+blind_challenge_173,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_173,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_173,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_173,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_173,4,1,1,1,
+blind_challenge_173,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_173,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_173,7,1,1,1,
+blind_challenge_173,8,1,1,1,
+blind_challenge_173,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_174,0,1,1,1,
+blind_challenge_174,1,1,1,1,
+blind_challenge_174,2,1,1,1,
+blind_challenge_174,3,1,1,1,
+blind_challenge_174,4,1,1,1,
+blind_challenge_174,5,1,1,1,
+blind_challenge_174,6,1,1,1,
+blind_challenge_174,7,1,1,1,
+blind_challenge_174,8,1,1,1,
+blind_challenge_174,9,1,1,1,
+blind_challenge_175,0,1,1,1,
+blind_challenge_175,1,1,1,1,
+blind_challenge_175,2,1,1,1,
+blind_challenge_175,3,1,1,1,
+blind_challenge_175,4,1,1,1,
+blind_challenge_175,5,1,1,1,
+blind_challenge_175,6,1,1,1,
+blind_challenge_175,7,1,1,1,
+blind_challenge_175,8,1,1,1,
+blind_challenge_175,9,1,1,1,
+blind_challenge_176,0,1,1,1,
+blind_challenge_176,1,1,1,1,
+blind_challenge_176,2,1,1,1,
+blind_challenge_176,3,1,1,1,
+blind_challenge_176,4,1,1,1,
+blind_challenge_176,5,1,1,1,
+blind_challenge_176,6,1,1,1,
+blind_challenge_176,7,1,1,1,
+blind_challenge_176,8,1,1,1,
+blind_challenge_176,9,1,1,1,
+blind_challenge_177,0,1,1,1,
+blind_challenge_177,1,1,1,1,
+blind_challenge_177,2,1,1,1,
+blind_challenge_177,3,1,1,1,
+blind_challenge_177,4,1,1,1,
+blind_challenge_177,5,1,1,1,
+blind_challenge_177,6,1,1,1,
+blind_challenge_177,7,1,1,1,
+blind_challenge_177,8,1,1,1,
+blind_challenge_177,9,1,1,1,
+blind_challenge_178,0,1,1,1,
+blind_challenge_178,1,1,1,1,
+blind_challenge_178,2,1,1,1,
+blind_challenge_178,3,1,1,1,
+blind_challenge_178,4,1,1,1,
+blind_challenge_178,5,1,1,1,
+blind_challenge_178,6,1,1,1,
+blind_challenge_178,7,1,1,1,
+blind_challenge_178,8,1,1,1,
+blind_challenge_178,9,1,1,1,
+blind_challenge_179,0,1,1,1,
+blind_challenge_179,1,1,1,1,
+blind_challenge_179,2,1,1,1,
+blind_challenge_179,3,1,1,1,
+blind_challenge_179,4,1,1,1,
+blind_challenge_179,5,1,1,1,
+blind_challenge_179,6,1,1,1,
+blind_challenge_179,7,1,1,1,
+blind_challenge_179,8,1,1,1,
+blind_challenge_179,9,1,1,1,
+blind_challenge_180,0,1,1,1,
+blind_challenge_180,1,1,1,1,
+blind_challenge_180,2,1,1,1,
+blind_challenge_180,3,1,1,1,
+blind_challenge_180,4,1,1,1,
+blind_challenge_180,5,1,1,1,
+blind_challenge_180,6,1,1,1,
+blind_challenge_180,7,1,1,1,
+blind_challenge_180,8,1,1,1,
+blind_challenge_180,9,1,1,1,
+blind_challenge_181,0,1,1,1,
+blind_challenge_181,1,1,1,1,
+blind_challenge_181,2,1,1,1,
+blind_challenge_181,3,1,1,1,
+blind_challenge_181,4,1,1,1,
+blind_challenge_181,5,1,1,1,
+blind_challenge_181,6,1,1,1,
+blind_challenge_181,7,1,1,1,
+blind_challenge_181,8,1,1,1,
+blind_challenge_181,9,1,1,1,
+blind_challenge_182,0,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_182,1,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_182,2,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_182,3,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_182,4,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_182,5,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_182,6,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_182,7,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_182,8,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_182,9,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_183,0,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_183,1,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_183,2,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_183,3,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_183,4,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_183,5,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_183,6,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_183,7,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_183,8,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_183,9,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_184,0,1,1,1,
+blind_challenge_184,1,1,1,1,
+blind_challenge_184,2,1,1,1,
+blind_challenge_184,3,1,1,1,
+blind_challenge_184,4,1,1,1,
+blind_challenge_184,5,1,1,1,
+blind_challenge_184,6,1,1,1,
+blind_challenge_184,7,1,1,1,
+blind_challenge_184,8,1,1,1,
+blind_challenge_184,9,1,1,1,
+blind_challenge_185,0,1,1,1,
+blind_challenge_185,1,1,1,1,
+blind_challenge_185,2,1,1,1,
+blind_challenge_185,3,1,1,1,
+blind_challenge_185,4,1,1,1,
+blind_challenge_185,5,1,1,1,
+blind_challenge_185,6,1,1,1,
+blind_challenge_185,7,1,1,1,
+blind_challenge_185,8,1,1,1,
+blind_challenge_185,9,1,1,1,
+blind_challenge_186,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_186,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_186,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_186,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_186,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_186,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_186,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_186,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_186,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_186,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_187,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_187,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_187,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_187,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_187,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_187,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_187,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_187,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_187,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_187,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_188,0,1,1,1,
+blind_challenge_188,1,1,1,1,
+blind_challenge_188,2,1,1,1,
+blind_challenge_188,3,1,1,1,
+blind_challenge_188,4,1,1,1,
+blind_challenge_188,5,1,1,1,
+blind_challenge_188,6,1,1,1,
+blind_challenge_188,7,1,1,1,
+blind_challenge_188,8,1,1,1,
+blind_challenge_188,9,1,1,1,
+blind_challenge_189,0,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_189,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_189,2,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_189,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_189,4,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_189,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_189,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_189,7,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_189,8,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_189,9,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_190,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_190,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_190,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_190,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_190,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_190,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_190,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_190,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_190,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_190,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_191,0,1,1,1,
+blind_challenge_191,1,1,1,1,
+blind_challenge_191,2,1,1,1,
+blind_challenge_191,3,1,1,1,
+blind_challenge_191,4,1,1,1,
+blind_challenge_191,5,1,1,1,
+blind_challenge_191,6,1,1,1,
+blind_challenge_191,7,1,1,1,
+blind_challenge_191,8,1,1,1,
+blind_challenge_191,9,1,1,1,
+blind_challenge_192,0,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_192,1,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_192,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_192,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_192,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_192,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_192,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_192,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_192,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_192,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_193,0,1,1,1,
+blind_challenge_193,1,1,1,1,
+blind_challenge_193,2,1,1,1,
+blind_challenge_193,3,1,1,1,
+blind_challenge_193,4,1,1,1,
+blind_challenge_193,5,1,1,1,
+blind_challenge_193,6,1,1,1,
+blind_challenge_193,7,1,1,1,
+blind_challenge_193,8,1,1,1,
+blind_challenge_193,9,1,1,1,
+blind_challenge_194,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_194,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_194,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_194,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_194,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_194,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_194,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_194,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_194,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_194,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_195,0,1,1,1,
+blind_challenge_195,1,1,1,1,
+blind_challenge_195,2,1,1,1,
+blind_challenge_195,3,1,1,1,
+blind_challenge_195,4,1,1,1,
+blind_challenge_195,5,1,1,1,
+blind_challenge_195,6,1,1,1,
+blind_challenge_195,7,1,1,1,
+blind_challenge_195,8,1,1,1,
+blind_challenge_195,9,1,1,1,
+blind_challenge_196,0,1,1,1,
+blind_challenge_196,1,1,1,1,
+blind_challenge_196,2,1,1,1,
+blind_challenge_196,3,1,1,1,
+blind_challenge_196,4,1,1,1,
+blind_challenge_196,5,1,1,1,
+blind_challenge_196,6,1,1,1,
+blind_challenge_196,7,1,1,1,
+blind_challenge_196,8,1,1,1,
+blind_challenge_196,9,1,1,1,
+blind_challenge_197,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_197,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_197,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_197,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_197,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_197,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_197,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_197,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_197,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_197,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_198,0,1,1,1,
+blind_challenge_198,1,1,1,1,
+blind_challenge_198,2,1,1,1,
+blind_challenge_198,3,1,1,1,
+blind_challenge_198,4,1,1,1,
+blind_challenge_198,5,1,1,1,
+blind_challenge_198,6,1,1,1,
+blind_challenge_198,7,1,1,1,
+blind_challenge_198,8,1,1,1,
+blind_challenge_198,9,1,1,1,
+blind_challenge_199,0,1,1,1,
+blind_challenge_199,1,1,1,1,
+blind_challenge_199,2,1,1,1,
+blind_challenge_199,3,1,1,1,
+blind_challenge_199,4,1,1,1,
+blind_challenge_199,5,1,1,1,
+blind_challenge_199,6,1,1,1,
+blind_challenge_199,7,1,1,1,
+blind_challenge_199,8,1,1,1,
+blind_challenge_199,9,1,1,1,
+blind_challenge_200,0,1,1,1,
+blind_challenge_200,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_200,2,1,1,1,
+blind_challenge_200,3,1,1,1,
+blind_challenge_200,4,1,1,1,
+blind_challenge_200,5,1,1,1,
+blind_challenge_200,6,1,1,1,
+blind_challenge_200,7,1,1,1,
+blind_challenge_200,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_200,9,1,1,1,
+blind_challenge_201,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_201,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_201,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_201,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_201,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_201,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_201,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_201,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_201,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_201,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_202,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_202,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_202,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_202,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_202,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_202,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_202,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_202,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_202,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_202,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_203,0,1,1,1,
+blind_challenge_203,1,1,1,1,
+blind_challenge_203,2,1,1,1,
+blind_challenge_203,3,1,1,1,
+blind_challenge_203,4,1,1,1,
+blind_challenge_203,5,1,1,1,
+blind_challenge_203,6,1,1,1,
+blind_challenge_203,7,1,1,1,
+blind_challenge_203,8,1,1,1,
+blind_challenge_203,9,1,1,1,
+blind_challenge_204,0,1,1,1,
+blind_challenge_204,1,1,1,1,
+blind_challenge_204,2,1,1,1,
+blind_challenge_204,3,1,1,1,
+blind_challenge_204,4,1,1,1,
+blind_challenge_204,5,1,1,1,
+blind_challenge_204,6,1,1,1,
+blind_challenge_204,7,1,1,1,
+blind_challenge_204,8,1,1,1,
+blind_challenge_204,9,1,1,1,
+blind_challenge_205,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_205,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_205,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_205,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_205,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_205,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_205,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_205,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_205,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_205,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_206,0,1,1,1,
+blind_challenge_206,1,1,1,1,
+blind_challenge_206,2,1,1,1,
+blind_challenge_206,3,1,1,1,
+blind_challenge_206,4,1,1,1,
+blind_challenge_206,5,1,1,1,
+blind_challenge_206,6,1,1,1,
+blind_challenge_206,7,1,1,1,
+blind_challenge_206,8,1,1,1,
+blind_challenge_206,9,1,1,1,
+blind_challenge_207,0,1,1,1,
+blind_challenge_207,1,1,1,1,
+blind_challenge_207,2,1,1,1,
+blind_challenge_207,3,1,1,1,
+blind_challenge_207,4,1,1,1,
+blind_challenge_207,5,1,1,1,
+blind_challenge_207,6,1,1,1,
+blind_challenge_207,7,1,1,1,
+blind_challenge_207,8,1,1,1,
+blind_challenge_207,9,1,1,1,
+blind_challenge_208,0,1,1,1,
+blind_challenge_208,1,1,1,1,
+blind_challenge_208,2,1,1,1,
+blind_challenge_208,3,1,1,1,
+blind_challenge_208,4,1,1,1,
+blind_challenge_208,5,1,1,1,
+blind_challenge_208,6,1,1,1,
+blind_challenge_208,7,1,1,1,
+blind_challenge_208,8,1,1,1,
+blind_challenge_208,9,1,1,1,
+blind_challenge_209,0,1,1,1,
+blind_challenge_209,1,1,1,1,
+blind_challenge_209,2,1,1,1,
+blind_challenge_209,3,1,1,1,
+blind_challenge_209,4,1,1,1,
+blind_challenge_209,5,1,1,1,
+blind_challenge_209,6,1,1,1,
+blind_challenge_209,7,1,1,1,
+blind_challenge_209,8,1,1,1,
+blind_challenge_209,9,1,1,1,
+blind_challenge_210,0,1,1,1,
+blind_challenge_210,1,1,1,1,
+blind_challenge_210,2,1,1,1,
+blind_challenge_210,3,1,1,1,
+blind_challenge_210,4,1,1,1,
+blind_challenge_210,5,1,1,1,
+blind_challenge_210,6,1,1,1,
+blind_challenge_210,7,1,1,1,
+blind_challenge_210,8,1,1,1,
+blind_challenge_210,9,1,1,1,
+blind_challenge_211,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_211,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_211,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_211,3,1,1,1,
+blind_challenge_211,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_211,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_211,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_211,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_211,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_211,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_212,0,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_212,1,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_212,2,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_212,3,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_212,4,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_212,5,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_212,6,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_212,7,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_212,8,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_212,9,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_213,0,1,1,1,
+blind_challenge_213,1,1,1,1,
+blind_challenge_213,2,1,1,1,
+blind_challenge_213,3,1,1,1,
+blind_challenge_213,4,1,1,1,
+blind_challenge_213,5,1,1,1,
+blind_challenge_213,6,1,1,1,
+blind_challenge_213,7,1,1,1,
+blind_challenge_213,8,1,1,1,
+blind_challenge_213,9,1,1,1,
+blind_challenge_214,0,1,1,1,
+blind_challenge_214,1,1,1,1,
+blind_challenge_214,2,1,1,1,
+blind_challenge_214,3,1,1,1,
+blind_challenge_214,4,1,1,1,
+blind_challenge_214,5,1,1,1,
+blind_challenge_214,6,1,1,1,
+blind_challenge_214,7,1,1,1,
+blind_challenge_214,8,1,1,1,
+blind_challenge_214,9,1,1,1,
+blind_challenge_215,0,1,1,1,
+blind_challenge_215,1,1,1,1,
+blind_challenge_215,2,1,1,1,
+blind_challenge_215,3,1,1,1,
+blind_challenge_215,4,1,1,1,
+blind_challenge_215,5,1,1,1,
+blind_challenge_215,6,1,1,1,
+blind_challenge_215,7,1,1,1,
+blind_challenge_215,8,1,1,1,
+blind_challenge_215,9,1,1,1,
+blind_challenge_216,0,1,1,1,
+blind_challenge_216,1,1,1,1,
+blind_challenge_216,2,1,1,1,
+blind_challenge_216,3,1,1,1,
+blind_challenge_216,4,1,1,1,
+blind_challenge_216,5,1,1,1,
+blind_challenge_216,6,1,1,1,
+blind_challenge_216,7,1,1,1,
+blind_challenge_216,8,1,1,1,
+blind_challenge_216,9,1,1,1,
+blind_challenge_217,0,1,1,1,
+blind_challenge_217,1,1,1,1,
+blind_challenge_217,2,1,1,1,
+blind_challenge_217,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_217,4,1,1,1,
+blind_challenge_217,5,1,1,1,
+blind_challenge_217,6,1,1,1,
+blind_challenge_217,7,1,1,1,
+blind_challenge_217,8,1,1,1,
+blind_challenge_217,9,1,1,1,
+blind_challenge_218,0,1,1,1,
+blind_challenge_218,1,1,1,1,
+blind_challenge_218,2,1,1,1,
+blind_challenge_218,3,1,1,1,
+blind_challenge_218,4,1,1,1,
+blind_challenge_218,5,1,1,1,
+blind_challenge_218,6,1,1,1,
+blind_challenge_218,7,1,1,1,
+blind_challenge_218,8,1,1,1,
+blind_challenge_218,9,1,1,1,
+blind_challenge_219,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_219,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_219,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_219,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_219,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_219,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_219,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_219,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_219,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_219,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_220,0,1,1,1,
+blind_challenge_220,1,1,1,1,
+blind_challenge_220,2,1,1,1,
+blind_challenge_220,3,1,1,1,
+blind_challenge_220,4,1,1,1,
+blind_challenge_220,5,1,1,1,
+blind_challenge_220,6,1,1,1,
+blind_challenge_220,7,1,1,1,
+blind_challenge_220,8,1,1,1,
+blind_challenge_220,9,1,1,1,
+blind_challenge_221,0,1,1,1,
+blind_challenge_221,1,1,1,1,
+blind_challenge_221,2,1,1,1,
+blind_challenge_221,3,1,1,1,
+blind_challenge_221,4,1,1,1,
+blind_challenge_221,5,1,1,1,
+blind_challenge_221,6,1,1,1,
+blind_challenge_221,7,1,1,1,
+blind_challenge_221,8,1,1,1,
+blind_challenge_221,9,1,1,1,
+blind_challenge_222,0,1,1,1,
+blind_challenge_222,1,1,1,1,
+blind_challenge_222,2,1,1,1,
+blind_challenge_222,3,1,1,1,
+blind_challenge_222,4,1,1,1,
+blind_challenge_222,5,1,1,1,
+blind_challenge_222,6,1,1,1,
+blind_challenge_222,7,1,1,1,
+blind_challenge_222,8,1,1,1,
+blind_challenge_222,9,1,1,1,
+blind_challenge_223,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_223,1,1,1,1,
+blind_challenge_223,2,1,1,1,
+blind_challenge_223,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_223,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_223,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_223,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_223,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_223,8,1,1,1,
+blind_challenge_223,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_224,0,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_224,1,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_224,2,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_224,3,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_224,4,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_224,5,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_224,6,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_224,7,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_224,8,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_224,9,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_225,0,1,1,1,
+blind_challenge_225,1,1,1,1,
+blind_challenge_225,2,1,1,1,
+blind_challenge_225,3,1,1,1,
+blind_challenge_225,4,1,1,1,
+blind_challenge_225,5,1,1,1,
+blind_challenge_225,6,1,1,1,
+blind_challenge_225,7,1,1,1,
+blind_challenge_225,8,1,1,1,
+blind_challenge_225,9,1,1,1,
+blind_challenge_226,0,1,1,1,
+blind_challenge_226,1,1,1,1,
+blind_challenge_226,2,1,1,1,
+blind_challenge_226,3,1,1,1,
+blind_challenge_226,4,1,1,1,
+blind_challenge_226,5,1,1,1,
+blind_challenge_226,6,1,1,1,
+blind_challenge_226,7,1,1,1,
+blind_challenge_226,8,1,1,1,
+blind_challenge_226,9,1,1,1,
+blind_challenge_227,0,1,1,1,
+blind_challenge_227,1,1,1,1,
+blind_challenge_227,2,1,1,1,
+blind_challenge_227,3,1,1,1,
+blind_challenge_227,4,1,1,1,
+blind_challenge_227,5,1,1,1,
+blind_challenge_227,6,1,1,1,
+blind_challenge_227,7,1,1,1,
+blind_challenge_227,8,1,1,1,
+blind_challenge_227,9,1,1,1,
+blind_challenge_228,0,1,1,1,
+blind_challenge_228,1,1,1,1,
+blind_challenge_228,2,1,1,1,
+blind_challenge_228,3,1,1,1,
+blind_challenge_228,4,1,1,1,
+blind_challenge_228,5,1,1,1,
+blind_challenge_228,6,1,1,1,
+blind_challenge_228,7,1,1,1,
+blind_challenge_228,8,1,1,1,
+blind_challenge_228,9,1,1,1,
+blind_challenge_229,0,1,1,1,
+blind_challenge_229,1,1,1,1,
+blind_challenge_229,2,1,1,1,
+blind_challenge_229,3,1,1,1,
+blind_challenge_229,4,1,1,1,
+blind_challenge_229,5,1,1,1,
+blind_challenge_229,6,1,1,1,
+blind_challenge_229,7,1,1,1,
+blind_challenge_229,8,1,1,1,
+blind_challenge_229,9,1,1,1,
+blind_challenge_230,0,1,1,1,
+blind_challenge_230,1,1,1,1,
+blind_challenge_230,2,1,1,1,
+blind_challenge_230,3,1,1,1,
+blind_challenge_230,4,1,1,1,
+blind_challenge_230,5,1,1,1,
+blind_challenge_230,6,1,1,1,
+blind_challenge_230,7,1,1,1,
+blind_challenge_230,8,1,1,1,
+blind_challenge_230,9,1,1,1,
+blind_challenge_231,0,1,1,1,
+blind_challenge_231,1,1,1,1,
+blind_challenge_231,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_231,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_231,4,1,1,1,
+blind_challenge_231,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_231,6,1,1,1,
+blind_challenge_231,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_231,8,1,1,1,
+blind_challenge_231,9,1,1,1,
+blind_challenge_232,0,1,1,1,
+blind_challenge_232,1,1,1,1,
+blind_challenge_232,2,1,1,1,
+blind_challenge_232,3,1,1,1,
+blind_challenge_232,4,1,1,1,
+blind_challenge_232,5,1,1,1,
+blind_challenge_232,6,1,1,1,
+blind_challenge_232,7,1,1,1,
+blind_challenge_232,8,1,1,1,
+blind_challenge_232,9,1,1,1,
+blind_challenge_233,0,1,1,1,
+blind_challenge_233,1,1,1,1,
+blind_challenge_233,2,1,1,1,
+blind_challenge_233,3,1,1,1,
+blind_challenge_233,4,1,1,1,
+blind_challenge_233,5,1,1,1,
+blind_challenge_233,6,1,1,1,
+blind_challenge_233,7,1,1,1,
+blind_challenge_233,8,1,1,1,
+blind_challenge_233,9,1,1,1,
+blind_challenge_234,0,1,1,1,
+blind_challenge_234,1,1,1,1,
+blind_challenge_234,2,1,1,1,
+blind_challenge_234,3,1,1,1,
+blind_challenge_234,4,1,1,1,
+blind_challenge_234,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_234,6,1,1,1,
+blind_challenge_234,7,1,1,1,
+blind_challenge_234,8,1,1,1,
+blind_challenge_234,9,1,1,1,
+blind_challenge_235,0,1,1,1,
+blind_challenge_235,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_235,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_235,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_235,4,1,1,1,
+blind_challenge_235,5,1,1,1,
+blind_challenge_235,6,1,1,1,
+blind_challenge_235,7,1,1,1,
+blind_challenge_235,8,1,1,1,
+blind_challenge_235,9,1,1,1,
+blind_challenge_236,0,1,1,1,
+blind_challenge_236,1,1,1,1,
+blind_challenge_236,2,1,1,1,
+blind_challenge_236,3,1,1,1,
+blind_challenge_236,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_236,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_236,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_236,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_236,8,1,1,1,
+blind_challenge_236,9,1,1,1,
+blind_challenge_237,0,1,1,1,
+blind_challenge_237,1,1,1,1,
+blind_challenge_237,2,1,1,1,
+blind_challenge_237,3,1,1,1,
+blind_challenge_237,4,1,1,1,
+blind_challenge_237,5,1,1,1,
+blind_challenge_237,6,1,1,1,
+blind_challenge_237,7,1,1,1,
+blind_challenge_237,8,1,1,1,
+blind_challenge_237,9,1,1,1,
+blind_challenge_238,0,1,1,1,
+blind_challenge_238,1,1,1,1,
+blind_challenge_238,2,1,1,1,
+blind_challenge_238,3,1,1,1,
+blind_challenge_238,4,1,1,1,
+blind_challenge_238,5,1,1,1,
+blind_challenge_238,6,1,1,1,
+blind_challenge_238,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_238,8,1,1,1,
+blind_challenge_238,9,1,1,1,
+blind_challenge_239,0,1,1,1,
+blind_challenge_239,1,1,1,1,
+blind_challenge_239,2,1,1,1,
+blind_challenge_239,3,1,1,1,
+blind_challenge_239,4,1,1,1,
+blind_challenge_239,5,1,1,1,
+blind_challenge_239,6,1,1,1,
+blind_challenge_239,7,1,1,1,
+blind_challenge_239,8,1,1,1,
+blind_challenge_239,9,1,1,1,
+blind_challenge_240,0,1,1,1,
+blind_challenge_240,1,1,1,1,
+blind_challenge_240,2,1,1,1,
+blind_challenge_240,3,1,1,1,
+blind_challenge_240,4,1,1,1,
+blind_challenge_240,5,1,1,1,
+blind_challenge_240,6,1,1,1,
+blind_challenge_240,7,1,1,1,
+blind_challenge_240,8,1,1,1,
+blind_challenge_240,9,1,1,1,
+blind_challenge_241,0,1,1,1,
+blind_challenge_241,1,1,1,1,
+blind_challenge_241,2,1,1,1,
+blind_challenge_241,3,1,1,1,
+blind_challenge_241,4,1,1,1,
+blind_challenge_241,5,1,1,1,
+blind_challenge_241,6,1,1,1,
+blind_challenge_241,7,1,1,1,
+blind_challenge_241,8,1,1,1,
+blind_challenge_241,9,1,1,1,
+blind_challenge_242,0,1,1,1,
+blind_challenge_242,1,1,1,1,
+blind_challenge_242,2,1,1,1,
+blind_challenge_242,3,1,1,1,
+blind_challenge_242,4,1,1,1,
+blind_challenge_242,5,1,1,1,
+blind_challenge_242,6,1,1,1,
+blind_challenge_242,7,1,1,1,
+blind_challenge_242,8,1,1,1,
+blind_challenge_242,9,1,1,1,
+blind_challenge_243,0,1,1,1,
+blind_challenge_243,1,1,1,1,
+blind_challenge_243,2,1,1,1,
+blind_challenge_243,3,1,1,1,
+blind_challenge_243,4,1,1,1,
+blind_challenge_243,5,1,1,1,
+blind_challenge_243,6,1,1,1,
+blind_challenge_243,7,1,1,1,
+blind_challenge_243,8,1,1,1,
+blind_challenge_243,9,1,1,1,
+blind_challenge_244,0,1,1,1,
+blind_challenge_244,1,1,1,1,
+blind_challenge_244,2,1,1,1,
+blind_challenge_244,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_244,4,1,1,1,
+blind_challenge_244,5,1,1,1,
+blind_challenge_244,6,1,1,1,
+blind_challenge_244,7,1,1,1,
+blind_challenge_244,8,1,1,1,
+blind_challenge_244,9,1,1,1,
+blind_challenge_245,0,1,1,1,
+blind_challenge_245,1,1,1,1,
+blind_challenge_245,2,1,1,1,
+blind_challenge_245,3,1,1,1,
+blind_challenge_245,4,1,1,1,
+blind_challenge_245,5,1,1,1,
+blind_challenge_245,6,1,1,1,
+blind_challenge_245,7,1,1,1,
+blind_challenge_245,8,1,1,1,
+blind_challenge_245,9,1,1,1,
+blind_challenge_246,0,1,1,1,
+blind_challenge_246,1,1,1,1,
+blind_challenge_246,2,1,1,1,
+blind_challenge_246,3,1,1,1,
+blind_challenge_246,4,1,1,1,
+blind_challenge_246,5,1,1,1,
+blind_challenge_246,6,1,1,1,
+blind_challenge_246,7,1,1,1,
+blind_challenge_246,8,1,1,1,
+blind_challenge_246,9,1,1,1,
+blind_challenge_247,0,1,1,1,
+blind_challenge_247,1,1,1,1,
+blind_challenge_247,2,1,1,1,
+blind_challenge_247,3,1,1,1,
+blind_challenge_247,4,1,1,1,
+blind_challenge_247,5,1,1,1,
+blind_challenge_247,6,1,1,1,
+blind_challenge_247,7,1,1,1,
+blind_challenge_247,8,1,1,1,
+blind_challenge_247,9,1,1,1,
+blind_challenge_248,0,1,1,1,
+blind_challenge_248,1,1,1,1,
+blind_challenge_248,2,1,1,1,
+blind_challenge_248,3,1,1,1,
+blind_challenge_248,4,1,1,1,
+blind_challenge_248,5,1,1,1,
+blind_challenge_248,6,1,1,1,
+blind_challenge_248,7,1,1,1,
+blind_challenge_248,8,1,1,1,
+blind_challenge_248,9,1,1,1,
+blind_challenge_249,0,1,1,1,
+blind_challenge_249,1,1,1,1,
+blind_challenge_249,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_249,3,1,1,1,
+blind_challenge_249,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_249,5,1,1,1,
+blind_challenge_249,6,1,1,1,
+blind_challenge_249,7,1,1,1,
+blind_challenge_249,8,1,1,1,
+blind_challenge_249,9,1,1,1,
+blind_challenge_250,0,1,1,1,
+blind_challenge_250,1,1,1,1,
+blind_challenge_250,2,1,1,1,
+blind_challenge_250,3,1,1,1,
+blind_challenge_250,4,1,1,1,
+blind_challenge_250,5,1,1,1,
+blind_challenge_250,6,1,1,1,
+blind_challenge_250,7,1,1,1,
+blind_challenge_250,8,1,1,1,
+blind_challenge_250,9,1,1,1,
+blind_challenge_251,0,1,1,1,
+blind_challenge_251,1,1,1,1,
+blind_challenge_251,2,1,1,1,
+blind_challenge_251,3,1,1,1,
+blind_challenge_251,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_251,5,1,1,1,
+blind_challenge_251,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_251,7,1,1,1,
+blind_challenge_251,8,1,1,1,
+blind_challenge_251,9,1,1,1,
+blind_challenge_252,0,1,1,1,
+blind_challenge_252,1,1,1,1,
+blind_challenge_252,2,1,1,1,
+blind_challenge_252,3,1,1,1,
+blind_challenge_252,4,1,1,1,
+blind_challenge_252,5,1,1,1,
+blind_challenge_252,6,1,1,1,
+blind_challenge_252,7,1,1,1,
+blind_challenge_252,8,0,0,1,PB18: bond_lengths
+blind_challenge_252,9,1,1,1,
+blind_challenge_253,0,1,1,1,
+blind_challenge_253,1,1,1,1,
+blind_challenge_253,2,1,1,1,
+blind_challenge_253,3,1,1,1,
+blind_challenge_253,4,1,1,1,
+blind_challenge_253,5,1,1,1,
+blind_challenge_253,6,1,1,1,
+blind_challenge_253,7,1,1,1,
+blind_challenge_253,8,1,1,1,
+blind_challenge_253,9,1,1,1,
+blind_challenge_254,0,1,1,1,
+blind_challenge_254,1,1,1,1,
+blind_challenge_254,2,1,1,1,
+blind_challenge_254,3,1,1,1,
+blind_challenge_254,4,1,1,1,
+blind_challenge_254,5,1,1,1,
+blind_challenge_254,6,1,1,1,
+blind_challenge_254,7,1,1,1,
+blind_challenge_254,8,1,1,1,
+blind_challenge_254,9,1,1,1,
+blind_challenge_255,0,1,1,1,
+blind_challenge_255,1,1,1,1,
+blind_challenge_255,2,1,1,1,
+blind_challenge_255,3,1,1,1,
+blind_challenge_255,4,1,1,1,
+blind_challenge_255,5,1,1,1,
+blind_challenge_255,6,1,1,1,
+blind_challenge_255,7,1,1,1,
+blind_challenge_255,8,1,1,1,
+blind_challenge_255,9,1,1,1,
+blind_challenge_256,0,1,1,1,
+blind_challenge_256,1,1,1,1,
+blind_challenge_256,2,1,1,1,
+blind_challenge_256,3,1,1,1,
+blind_challenge_256,4,1,1,1,
+blind_challenge_256,5,1,1,1,
+blind_challenge_256,6,1,1,1,
+blind_challenge_256,7,1,1,1,
+blind_challenge_256,8,1,1,1,
+blind_challenge_256,9,1,1,1,
+blind_challenge_257,0,1,1,1,
+blind_challenge_257,1,1,1,1,
+blind_challenge_257,2,1,1,1,
+blind_challenge_257,3,1,1,1,
+blind_challenge_257,4,1,1,1,
+blind_challenge_257,5,1,1,1,
+blind_challenge_257,6,1,1,1,
+blind_challenge_257,7,1,1,1,
+blind_challenge_257,8,1,1,1,
+blind_challenge_257,9,1,1,1,
+blind_challenge_258,0,1,1,1,
+blind_challenge_258,1,1,1,1,
+blind_challenge_258,2,1,1,1,
+blind_challenge_258,3,1,1,1,
+blind_challenge_258,4,1,1,1,
+blind_challenge_258,5,1,1,1,
+blind_challenge_258,6,1,1,1,
+blind_challenge_258,7,1,1,1,
+blind_challenge_258,8,1,1,1,
+blind_challenge_258,9,1,1,1,
+blind_challenge_259,0,1,1,1,
+blind_challenge_259,1,1,1,1,
+blind_challenge_259,2,1,1,1,
+blind_challenge_259,3,1,1,1,
+blind_challenge_259,4,1,1,1,
+blind_challenge_259,5,1,1,1,
+blind_challenge_259,6,1,1,1,
+blind_challenge_259,7,1,1,1,
+blind_challenge_259,8,1,1,1,
+blind_challenge_259,9,1,1,1,
+blind_challenge_260,0,1,1,1,
+blind_challenge_260,1,1,1,1,
+blind_challenge_260,2,1,1,1,
+blind_challenge_260,3,1,1,1,
+blind_challenge_260,4,1,1,1,
+blind_challenge_260,5,1,1,1,
+blind_challenge_260,6,1,1,1,
+blind_challenge_260,7,1,1,1,
+blind_challenge_260,8,1,1,1,
+blind_challenge_260,9,1,1,1,
+blind_challenge_261,0,1,1,1,
+blind_challenge_261,1,1,1,1,
+blind_challenge_261,2,1,1,1,
+blind_challenge_261,3,1,1,1,
+blind_challenge_261,4,1,1,1,
+blind_challenge_261,5,1,1,1,
+blind_challenge_261,6,1,1,1,
+blind_challenge_261,7,1,1,1,
+blind_challenge_261,8,1,1,1,
+blind_challenge_261,9,1,1,1,
+blind_challenge_262,0,1,1,1,
+blind_challenge_262,1,1,1,1,
+blind_challenge_262,2,1,1,1,
+blind_challenge_262,3,1,1,1,
+blind_challenge_262,4,1,1,1,
+blind_challenge_262,5,1,1,1,
+blind_challenge_262,6,1,1,1,
+blind_challenge_262,7,1,1,1,
+blind_challenge_262,8,1,1,1,
+blind_challenge_262,9,1,1,1,
+blind_challenge_263,0,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_263,1,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_263,2,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_263,3,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_263,4,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_263,5,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_263,6,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_263,7,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_263,8,0,0,1,"PB18: non-aromatic_ring_non-flatness,minimum_distance_to_protein"
+blind_challenge_263,9,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_264,0,1,1,1,
+blind_challenge_264,1,1,1,1,
+blind_challenge_264,2,1,1,1,
+blind_challenge_264,3,1,1,1,
+blind_challenge_264,4,1,1,1,
+blind_challenge_264,5,1,1,1,
+blind_challenge_264,6,1,1,1,
+blind_challenge_264,7,1,1,1,
+blind_challenge_264,8,1,1,1,
+blind_challenge_264,9,1,1,1,
+blind_challenge_265,0,1,1,1,
+blind_challenge_265,1,1,1,1,
+blind_challenge_265,2,1,1,1,
+blind_challenge_265,3,1,1,1,
+blind_challenge_265,4,1,1,1,
+blind_challenge_265,5,1,1,1,
+blind_challenge_265,6,1,1,1,
+blind_challenge_265,7,1,1,1,
+blind_challenge_265,8,1,1,1,
+blind_challenge_265,9,1,1,1,
+blind_challenge_266,0,1,1,1,
+blind_challenge_266,1,1,1,1,
+blind_challenge_266,2,1,1,1,
+blind_challenge_266,3,1,1,1,
+blind_challenge_266,4,1,1,1,
+blind_challenge_266,5,1,1,1,
+blind_challenge_266,6,1,1,1,
+blind_challenge_266,7,1,1,1,
+blind_challenge_266,8,1,1,1,
+blind_challenge_266,9,1,1,1,
+blind_challenge_267,0,1,1,1,
+blind_challenge_267,1,1,1,1,
+blind_challenge_267,2,1,1,1,
+blind_challenge_267,3,1,1,1,
+blind_challenge_267,4,1,1,1,
+blind_challenge_267,5,1,1,1,
+blind_challenge_267,6,1,1,1,
+blind_challenge_267,7,1,1,1,
+blind_challenge_267,8,1,1,1,
+blind_challenge_267,9,1,1,1,
+blind_challenge_268,0,1,1,1,
+blind_challenge_268,1,1,1,1,
+blind_challenge_268,2,1,1,1,
+blind_challenge_268,3,1,1,1,
+blind_challenge_268,4,1,1,1,
+blind_challenge_268,5,1,1,1,
+blind_challenge_268,6,1,1,1,
+blind_challenge_268,7,1,1,1,
+blind_challenge_268,8,1,1,1,
+blind_challenge_268,9,1,1,1,
+blind_challenge_269,0,1,1,1,
+blind_challenge_269,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_269,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_269,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_269,4,1,1,1,
+blind_challenge_269,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_269,6,1,1,1,
+blind_challenge_269,7,1,1,1,
+blind_challenge_269,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_269,9,1,1,1,
+blind_challenge_270,0,1,1,1,
+blind_challenge_270,1,1,1,1,
+blind_challenge_270,2,1,1,1,
+blind_challenge_270,3,1,1,1,
+blind_challenge_270,4,1,1,1,
+blind_challenge_270,5,1,1,1,
+blind_challenge_270,6,1,1,1,
+blind_challenge_270,7,1,1,1,
+blind_challenge_270,8,1,1,1,
+blind_challenge_270,9,1,1,1,
+blind_challenge_271,0,1,1,1,
+blind_challenge_271,1,1,1,1,
+blind_challenge_271,2,1,1,1,
+blind_challenge_271,3,1,1,1,
+blind_challenge_271,4,1,1,1,
+blind_challenge_271,5,1,1,1,
+blind_challenge_271,6,1,1,1,
+blind_challenge_271,7,1,1,1,
+blind_challenge_271,8,1,1,1,
+blind_challenge_271,9,1,1,1,
+blind_challenge_272,0,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_272,1,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_272,2,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_272,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_272,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_272,5,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_272,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_272,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_272,8,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_272,9,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_273,0,1,1,1,
+blind_challenge_273,1,1,1,1,
+blind_challenge_273,2,1,1,1,
+blind_challenge_273,3,1,1,1,
+blind_challenge_273,4,1,1,1,
+blind_challenge_273,5,1,1,1,
+blind_challenge_273,6,1,1,1,
+blind_challenge_273,7,1,1,1,
+blind_challenge_273,8,1,1,1,
+blind_challenge_273,9,1,1,1,
+blind_challenge_274,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_274,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_274,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_274,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_274,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_274,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_274,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_274,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_274,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_274,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_275,0,1,1,1,
+blind_challenge_275,1,1,1,1,
+blind_challenge_275,2,1,1,1,
+blind_challenge_275,3,1,1,1,
+blind_challenge_275,4,1,1,1,
+blind_challenge_275,5,1,1,1,
+blind_challenge_275,6,1,1,1,
+blind_challenge_275,7,1,1,1,
+blind_challenge_275,8,1,1,1,
+blind_challenge_275,9,1,1,1,
+blind_challenge_276,0,1,1,1,
+blind_challenge_276,1,1,1,1,
+blind_challenge_276,2,1,1,1,
+blind_challenge_276,3,1,1,1,
+blind_challenge_276,4,1,1,1,
+blind_challenge_276,5,1,1,1,
+blind_challenge_276,6,1,1,1,
+blind_challenge_276,7,1,1,1,
+blind_challenge_276,8,1,1,1,
+blind_challenge_276,9,1,1,1,
+blind_challenge_277,0,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_277,1,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_277,2,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_277,3,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_277,4,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_277,5,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_277,6,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_277,7,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_277,8,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_277,9,0,0,1,PB18: non-aromatic_ring_non-flatness
+blind_challenge_278,0,1,1,1,
+blind_challenge_278,1,1,1,1,
+blind_challenge_278,2,1,1,1,
+blind_challenge_278,3,1,1,1,
+blind_challenge_278,4,1,1,1,
+blind_challenge_278,5,1,1,1,
+blind_challenge_278,6,1,1,1,
+blind_challenge_278,7,1,1,1,
+blind_challenge_278,8,1,1,1,
+blind_challenge_278,9,1,1,1,
+blind_challenge_279,0,1,1,1,
+blind_challenge_279,1,1,1,1,
+blind_challenge_279,2,1,1,1,
+blind_challenge_279,3,1,1,1,
+blind_challenge_279,4,1,1,1,
+blind_challenge_279,5,1,1,1,
+blind_challenge_279,6,1,1,1,
+blind_challenge_279,7,1,1,1,
+blind_challenge_279,8,1,1,1,
+blind_challenge_279,9,1,1,1,
+blind_challenge_280,0,1,1,1,
+blind_challenge_280,1,1,1,1,
+blind_challenge_280,2,1,1,1,
+blind_challenge_280,3,1,1,1,
+blind_challenge_280,4,1,1,1,
+blind_challenge_280,5,1,1,1,
+blind_challenge_280,6,1,1,1,
+blind_challenge_280,7,1,1,1,
+blind_challenge_280,8,1,1,1,
+blind_challenge_280,9,1,1,1,
+blind_challenge_281,0,1,1,1,
+blind_challenge_281,1,1,1,1,
+blind_challenge_281,2,1,1,1,
+blind_challenge_281,3,1,1,1,
+blind_challenge_281,4,1,1,1,
+blind_challenge_281,5,1,1,1,
+blind_challenge_281,6,1,1,1,
+blind_challenge_281,7,1,1,1,
+blind_challenge_281,8,1,1,1,
+blind_challenge_281,9,1,1,1,
+blind_challenge_282,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_282,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_282,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_282,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_282,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_282,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_282,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_282,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_282,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_282,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_283,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_283,1,1,1,1,
+blind_challenge_283,2,1,1,1,
+blind_challenge_283,3,1,1,1,
+blind_challenge_283,4,1,1,1,
+blind_challenge_283,5,1,1,1,
+blind_challenge_283,6,1,1,1,
+blind_challenge_283,7,1,1,1,
+blind_challenge_283,8,1,1,1,
+blind_challenge_283,9,1,1,1,
+blind_challenge_284,0,1,1,1,
+blind_challenge_284,1,1,1,1,
+blind_challenge_284,2,1,1,1,
+blind_challenge_284,3,1,1,1,
+blind_challenge_284,4,1,1,1,
+blind_challenge_284,5,1,1,1,
+blind_challenge_284,6,1,1,1,
+blind_challenge_284,7,1,1,1,
+blind_challenge_284,8,1,1,1,
+blind_challenge_284,9,1,1,1,
+blind_challenge_285,0,1,1,1,
+blind_challenge_285,1,1,1,1,
+blind_challenge_285,2,1,1,1,
+blind_challenge_285,3,1,1,1,
+blind_challenge_285,4,1,1,1,
+blind_challenge_285,5,1,1,1,
+blind_challenge_285,6,1,1,1,
+blind_challenge_285,7,1,1,1,
+blind_challenge_285,8,1,1,1,
+blind_challenge_285,9,1,1,1,
+blind_challenge_286,0,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_286,1,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_286,2,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_286,3,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_286,4,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_286,5,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_286,6,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_286,7,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_286,8,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_286,9,0,0,1,PB18: non-aromatic_ring_non-flatness; ID: tetrahedral_chirality
+blind_challenge_287,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_287,1,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_287,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_287,3,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_287,4,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_287,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_287,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_287,7,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_287,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_287,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_288,0,1,1,1,
+blind_challenge_288,1,1,1,1,
+blind_challenge_288,2,1,1,1,
+blind_challenge_288,3,1,1,1,
+blind_challenge_288,4,1,1,1,
+blind_challenge_288,5,1,1,1,
+blind_challenge_288,6,1,1,1,
+blind_challenge_288,7,1,1,1,
+blind_challenge_288,8,1,1,1,
+blind_challenge_288,9,1,1,1,
+blind_challenge_289,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_289,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_289,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_289,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_289,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_289,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_289,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_289,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_289,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_289,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_290,0,1,1,1,
+blind_challenge_290,1,0,0,1,PB18: bond_lengths
+blind_challenge_290,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_290,3,0,0,1,PB18: bond_lengths; ID: tetrahedral_chirality
+blind_challenge_290,4,1,1,1,
+blind_challenge_290,5,1,1,1,
+blind_challenge_290,6,1,1,1,
+blind_challenge_290,7,0,0,1,PB18: bond_lengths
+blind_challenge_290,8,1,1,1,
+blind_challenge_290,9,0,0,1,PB18: bond_lengths
+blind_challenge_291,0,1,1,1,
+blind_challenge_291,1,1,1,1,
+blind_challenge_291,2,1,1,1,
+blind_challenge_291,3,1,1,1,
+blind_challenge_291,4,1,1,1,
+blind_challenge_291,5,1,1,1,
+blind_challenge_291,6,1,1,1,
+blind_challenge_291,7,1,1,1,
+blind_challenge_291,8,1,1,1,
+blind_challenge_291,9,1,1,1,
+blind_challenge_292,0,1,1,1,
+blind_challenge_292,1,1,1,1,
+blind_challenge_292,2,1,1,1,
+blind_challenge_292,3,1,1,1,
+blind_challenge_292,4,1,1,1,
+blind_challenge_292,5,1,1,1,
+blind_challenge_292,6,1,1,1,
+blind_challenge_292,7,1,1,1,
+blind_challenge_292,8,1,1,1,
+blind_challenge_292,9,1,1,1,
+blind_challenge_293,0,1,1,1,
+blind_challenge_293,1,1,1,1,
+blind_challenge_293,2,1,1,1,
+blind_challenge_293,3,1,1,1,
+blind_challenge_293,4,1,1,1,
+blind_challenge_293,5,1,1,1,
+blind_challenge_293,6,1,1,1,
+blind_challenge_293,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_293,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_293,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_294,0,1,1,1,
+blind_challenge_294,1,1,1,1,
+blind_challenge_294,2,1,1,1,
+blind_challenge_294,3,1,1,1,
+blind_challenge_294,4,1,1,1,
+blind_challenge_294,5,1,1,1,
+blind_challenge_294,6,1,1,1,
+blind_challenge_294,7,1,1,1,
+blind_challenge_294,8,1,1,1,
+blind_challenge_294,9,1,1,1,
+blind_challenge_295,0,1,1,1,
+blind_challenge_295,1,1,1,1,
+blind_challenge_295,2,1,1,1,
+blind_challenge_295,3,1,1,1,
+blind_challenge_295,4,1,1,1,
+blind_challenge_295,5,1,1,1,
+blind_challenge_295,6,1,1,1,
+blind_challenge_295,7,1,1,1,
+blind_challenge_295,8,1,1,1,
+blind_challenge_295,9,1,1,1,
+blind_challenge_296,0,1,1,1,
+blind_challenge_296,1,1,1,1,
+blind_challenge_296,2,1,1,1,
+blind_challenge_296,3,1,1,1,
+blind_challenge_296,4,1,1,1,
+blind_challenge_296,5,1,1,1,
+blind_challenge_296,6,1,1,1,
+blind_challenge_296,7,1,1,1,
+blind_challenge_296,8,1,1,1,
+blind_challenge_296,9,1,1,1,
+blind_challenge_297,0,1,1,1,
+blind_challenge_297,1,1,1,1,
+blind_challenge_297,2,1,1,1,
+blind_challenge_297,3,1,1,1,
+blind_challenge_297,4,1,1,1,
+blind_challenge_297,5,1,1,1,
+blind_challenge_297,6,1,1,1,
+blind_challenge_297,7,1,1,1,
+blind_challenge_297,8,1,1,1,
+blind_challenge_297,9,1,1,1,
+blind_challenge_298,0,1,1,1,
+blind_challenge_298,1,1,1,1,
+blind_challenge_298,2,1,1,1,
+blind_challenge_298,3,1,1,1,
+blind_challenge_298,4,1,1,1,
+blind_challenge_298,5,1,1,1,
+blind_challenge_298,6,1,1,1,
+blind_challenge_298,7,1,1,1,
+blind_challenge_298,8,1,1,1,
+blind_challenge_298,9,1,1,1,
+blind_challenge_299,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_299,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_299,2,1,1,1,
+blind_challenge_299,3,1,1,1,
+blind_challenge_299,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_299,5,1,1,1,
+blind_challenge_299,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_299,7,1,1,1,
+blind_challenge_299,8,1,1,1,
+blind_challenge_299,9,1,1,1,
+blind_challenge_300,0,1,1,1,
+blind_challenge_300,1,1,1,1,
+blind_challenge_300,2,1,1,1,
+blind_challenge_300,3,1,1,1,
+blind_challenge_300,4,1,1,1,
+blind_challenge_300,5,1,1,1,
+blind_challenge_300,6,1,1,1,
+blind_challenge_300,7,1,1,1,
+blind_challenge_300,8,1,1,1,
+blind_challenge_300,9,1,1,1,
+blind_challenge_301,0,1,1,1,
+blind_challenge_301,1,1,1,1,
+blind_challenge_301,2,1,1,1,
+blind_challenge_301,3,1,1,1,
+blind_challenge_301,4,1,1,1,
+blind_challenge_301,5,1,1,1,
+blind_challenge_301,6,1,1,1,
+blind_challenge_301,7,1,1,1,
+blind_challenge_301,8,1,1,1,
+blind_challenge_301,9,1,1,1,
+blind_challenge_302,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_302,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_302,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_302,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_302,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_302,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_302,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_302,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_302,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_302,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_303,0,1,1,1,
+blind_challenge_303,1,1,1,1,
+blind_challenge_303,2,1,1,1,
+blind_challenge_303,3,1,1,1,
+blind_challenge_303,4,1,1,1,
+blind_challenge_303,5,1,1,1,
+blind_challenge_303,6,1,1,1,
+blind_challenge_303,7,1,1,1,
+blind_challenge_303,8,1,1,1,
+blind_challenge_303,9,1,1,1,
+blind_challenge_304,0,1,1,1,
+blind_challenge_304,1,1,1,1,
+blind_challenge_304,2,1,1,1,
+blind_challenge_304,3,1,1,1,
+blind_challenge_304,4,1,1,1,
+blind_challenge_304,5,1,1,1,
+blind_challenge_304,6,1,1,1,
+blind_challenge_304,7,1,1,1,
+blind_challenge_304,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_304,9,1,1,1,
+blind_challenge_305,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_305,1,1,1,1,
+blind_challenge_305,2,1,1,1,
+blind_challenge_305,3,1,1,1,
+blind_challenge_305,4,1,1,1,
+blind_challenge_305,5,1,1,1,
+blind_challenge_305,6,1,1,1,
+blind_challenge_305,7,1,1,1,
+blind_challenge_305,8,1,1,1,
+blind_challenge_305,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_306,0,1,1,1,
+blind_challenge_306,1,1,1,1,
+blind_challenge_306,2,1,1,1,
+blind_challenge_306,3,1,1,1,
+blind_challenge_306,4,1,1,1,
+blind_challenge_306,5,1,1,1,
+blind_challenge_306,6,1,1,1,
+blind_challenge_306,7,1,1,1,
+blind_challenge_306,8,1,1,1,
+blind_challenge_306,9,1,1,1,
+blind_challenge_307,0,1,1,1,
+blind_challenge_307,1,1,1,1,
+blind_challenge_307,2,1,1,1,
+blind_challenge_307,3,1,1,1,
+blind_challenge_307,4,1,1,1,
+blind_challenge_307,5,1,1,1,
+blind_challenge_307,6,1,1,1,
+blind_challenge_307,7,1,1,1,
+blind_challenge_307,8,1,1,1,
+blind_challenge_307,9,1,1,1,
+blind_challenge_308,0,1,1,1,
+blind_challenge_308,1,1,1,1,
+blind_challenge_308,2,1,1,1,
+blind_challenge_308,3,1,1,1,
+blind_challenge_308,4,1,1,1,
+blind_challenge_308,5,1,1,1,
+blind_challenge_308,6,1,1,1,
+blind_challenge_308,7,1,1,1,
+blind_challenge_308,8,1,1,1,
+blind_challenge_308,9,1,1,1,
+blind_challenge_309,0,1,1,1,
+blind_challenge_309,1,1,1,1,
+blind_challenge_309,2,1,1,1,
+blind_challenge_309,3,1,1,1,
+blind_challenge_309,4,1,1,1,
+blind_challenge_309,5,1,1,1,
+blind_challenge_309,6,1,1,1,
+blind_challenge_309,7,1,1,1,
+blind_challenge_309,8,1,1,1,
+blind_challenge_309,9,1,1,1,
+blind_challenge_310,0,1,1,1,
+blind_challenge_310,1,1,1,1,
+blind_challenge_310,2,1,1,1,
+blind_challenge_310,3,1,1,1,
+blind_challenge_310,4,1,1,1,
+blind_challenge_310,5,1,1,1,
+blind_challenge_310,6,1,1,1,
+blind_challenge_310,7,1,1,1,
+blind_challenge_310,8,1,1,1,
+blind_challenge_310,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_311,0,1,1,1,
+blind_challenge_311,1,1,1,1,
+blind_challenge_311,2,1,1,1,
+blind_challenge_311,3,1,1,1,
+blind_challenge_311,4,1,1,1,
+blind_challenge_311,5,1,1,1,
+blind_challenge_311,6,1,1,1,
+blind_challenge_311,7,1,1,1,
+blind_challenge_311,8,1,1,1,
+blind_challenge_311,9,1,1,1,
+blind_challenge_312,0,1,1,1,
+blind_challenge_312,1,1,1,1,
+blind_challenge_312,2,1,1,1,
+blind_challenge_312,3,1,1,1,
+blind_challenge_312,4,1,1,1,
+blind_challenge_312,5,1,1,1,
+blind_challenge_312,6,1,1,1,
+blind_challenge_312,7,1,1,1,
+blind_challenge_312,8,1,1,1,
+blind_challenge_312,9,1,1,1,
+blind_challenge_313,0,1,1,1,
+blind_challenge_313,1,1,1,1,
+blind_challenge_313,2,1,1,1,
+blind_challenge_313,3,1,1,1,
+blind_challenge_313,4,1,1,1,
+blind_challenge_313,5,1,1,1,
+blind_challenge_313,6,1,1,1,
+blind_challenge_313,7,1,1,1,
+blind_challenge_313,8,1,1,1,
+blind_challenge_313,9,1,1,1,
+blind_challenge_314,0,1,1,1,
+blind_challenge_314,1,1,1,1,
+blind_challenge_314,2,1,1,1,
+blind_challenge_314,3,1,1,1,
+blind_challenge_314,4,1,1,1,
+blind_challenge_314,5,1,1,1,
+blind_challenge_314,6,1,1,1,
+blind_challenge_314,7,1,1,1,
+blind_challenge_314,8,1,1,1,
+blind_challenge_314,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_315,0,1,1,1,
+blind_challenge_315,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_315,2,1,1,1,
+blind_challenge_315,3,1,1,1,
+blind_challenge_315,4,1,1,1,
+blind_challenge_315,5,1,1,1,
+blind_challenge_315,6,1,1,1,
+blind_challenge_315,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_315,8,1,1,1,
+blind_challenge_315,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_316,0,1,1,1,
+blind_challenge_316,1,1,1,1,
+blind_challenge_316,2,1,1,1,
+blind_challenge_316,3,1,1,1,
+blind_challenge_316,4,1,1,1,
+blind_challenge_316,5,1,1,1,
+blind_challenge_316,6,1,1,1,
+blind_challenge_316,7,1,1,1,
+blind_challenge_316,8,1,1,1,
+blind_challenge_316,9,1,1,1,
+blind_challenge_317,0,1,1,1,
+blind_challenge_317,1,1,1,1,
+blind_challenge_317,2,1,1,1,
+blind_challenge_317,3,1,1,1,
+blind_challenge_317,4,1,1,1,
+blind_challenge_317,5,1,1,1,
+blind_challenge_317,6,1,1,1,
+blind_challenge_317,7,1,1,1,
+blind_challenge_317,8,1,1,1,
+blind_challenge_317,9,1,1,1,
+blind_challenge_318,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_318,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_318,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_318,3,1,1,1,
+blind_challenge_318,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_318,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_318,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_318,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_318,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_318,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_319,0,1,1,1,
+blind_challenge_319,1,1,1,1,
+blind_challenge_319,2,1,1,1,
+blind_challenge_319,3,1,1,1,
+blind_challenge_319,4,1,1,1,
+blind_challenge_319,5,1,1,1,
+blind_challenge_319,6,1,1,1,
+blind_challenge_319,7,1,1,1,
+blind_challenge_319,8,1,1,1,
+blind_challenge_319,9,1,1,1,
+blind_challenge_320,0,1,1,1,
+blind_challenge_320,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_320,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_320,3,1,1,1,
+blind_challenge_320,4,1,1,1,
+blind_challenge_320,5,1,1,1,
+blind_challenge_320,6,1,1,1,
+blind_challenge_320,7,1,1,1,
+blind_challenge_320,8,1,1,1,
+blind_challenge_320,9,1,1,1,
+blind_challenge_321,0,1,1,1,
+blind_challenge_321,1,1,1,1,
+blind_challenge_321,2,1,1,1,
+blind_challenge_321,3,1,1,1,
+blind_challenge_321,4,1,1,1,
+blind_challenge_321,5,1,1,1,
+blind_challenge_321,6,1,1,1,
+blind_challenge_321,7,1,1,1,
+blind_challenge_321,8,1,1,1,
+blind_challenge_321,9,1,1,1,
+blind_challenge_322,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_322,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_322,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_322,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_322,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_322,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_322,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_322,7,1,1,1,
+blind_challenge_322,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_322,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_323,0,0,0,1,PB18: bond_lengths
+blind_challenge_323,1,0,0,1,PB18: bond_lengths
+blind_challenge_323,2,0,0,1,PB18: bond_lengths
+blind_challenge_323,3,0,0,1,PB18: bond_lengths
+blind_challenge_323,4,0,0,1,PB18: bond_lengths
+blind_challenge_323,5,0,0,1,PB18: bond_lengths
+blind_challenge_323,6,0,0,1,PB18: bond_lengths
+blind_challenge_323,7,0,0,1,PB18: bond_lengths
+blind_challenge_323,8,1,1,1,
+blind_challenge_323,9,0,0,1,PB18: bond_lengths
+blind_challenge_324,0,1,1,1,
+blind_challenge_324,1,1,1,1,
+blind_challenge_324,2,1,1,1,
+blind_challenge_324,3,1,1,1,
+blind_challenge_324,4,1,1,1,
+blind_challenge_324,5,1,1,1,
+blind_challenge_324,6,1,1,1,
+blind_challenge_324,7,1,1,1,
+blind_challenge_324,8,1,1,1,
+blind_challenge_324,9,1,1,1,
+blind_challenge_325,0,1,1,1,
+blind_challenge_325,1,1,1,1,
+blind_challenge_325,2,1,1,1,
+blind_challenge_325,3,1,1,1,
+blind_challenge_325,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_325,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_325,6,1,1,1,
+blind_challenge_325,7,1,1,1,
+blind_challenge_325,8,1,1,1,
+blind_challenge_325,9,1,1,1,
+blind_challenge_326,0,1,1,1,
+blind_challenge_326,1,1,1,1,
+blind_challenge_326,2,1,1,1,
+blind_challenge_326,3,1,1,1,
+blind_challenge_326,4,1,1,1,
+blind_challenge_326,5,1,1,1,
+blind_challenge_326,6,1,1,1,
+blind_challenge_326,7,1,1,1,
+blind_challenge_326,8,1,1,1,
+blind_challenge_326,9,1,1,1,
+blind_challenge_327,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_327,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_327,2,1,1,1,
+blind_challenge_327,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_327,4,0,0,1,"PB18: internal_energy,minimum_distance_to_protein"
+blind_challenge_327,5,1,1,1,
+blind_challenge_327,6,1,1,1,
+blind_challenge_327,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_327,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_327,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_328,0,1,1,1,
+blind_challenge_328,1,1,1,1,
+blind_challenge_328,2,1,1,1,
+blind_challenge_328,3,1,1,1,
+blind_challenge_328,4,1,1,1,
+blind_challenge_328,5,1,1,1,
+blind_challenge_328,6,1,1,1,
+blind_challenge_328,7,1,1,1,
+blind_challenge_328,8,1,1,1,
+blind_challenge_328,9,1,1,1,
+blind_challenge_329,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_329,1,0,0,1,PB18: bond_lengths
+blind_challenge_329,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_329,3,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_329,4,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_329,5,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_329,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_329,7,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_329,8,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein"
+blind_challenge_329,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_330,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_330,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_330,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_330,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_330,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_330,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_330,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_330,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_330,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_330,9,1,1,1,
+blind_challenge_331,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_331,1,1,1,1,
+blind_challenge_331,2,1,1,1,
+blind_challenge_331,3,1,1,1,
+blind_challenge_331,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_331,5,1,1,1,
+blind_challenge_331,6,1,1,1,
+blind_challenge_331,7,1,1,1,
+blind_challenge_331,8,1,1,1,
+blind_challenge_331,9,1,1,1,
+blind_challenge_332,0,1,1,1,
+blind_challenge_332,1,1,1,1,
+blind_challenge_332,2,1,1,1,
+blind_challenge_332,3,1,1,1,
+blind_challenge_332,4,1,1,1,
+blind_challenge_332,5,1,1,1,
+blind_challenge_332,6,1,1,1,
+blind_challenge_332,7,1,1,1,
+blind_challenge_332,8,1,1,1,
+blind_challenge_332,9,1,1,1,
+blind_challenge_333,0,1,1,1,
+blind_challenge_333,1,1,1,1,
+blind_challenge_333,2,1,1,1,
+blind_challenge_333,3,1,1,1,
+blind_challenge_333,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_333,5,1,1,1,
+blind_challenge_333,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_333,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_333,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_333,9,1,1,1,
+blind_challenge_334,0,1,1,1,
+blind_challenge_334,1,1,1,1,
+blind_challenge_334,2,1,1,1,
+blind_challenge_334,3,1,1,1,
+blind_challenge_334,4,1,1,1,
+blind_challenge_334,5,1,1,1,
+blind_challenge_334,6,1,1,1,
+blind_challenge_334,7,1,1,1,
+blind_challenge_334,8,1,1,1,
+blind_challenge_334,9,1,1,1,
+blind_challenge_335,0,1,1,1,
+blind_challenge_335,1,1,1,1,
+blind_challenge_335,2,1,1,1,
+blind_challenge_335,3,1,1,1,
+blind_challenge_335,4,1,1,1,
+blind_challenge_335,5,1,1,1,
+blind_challenge_335,6,1,1,1,
+blind_challenge_335,7,1,1,1,
+blind_challenge_335,8,1,1,1,
+blind_challenge_335,9,1,1,1,
+blind_challenge_336,0,1,1,1,
+blind_challenge_336,1,1,1,1,
+blind_challenge_336,2,1,1,1,
+blind_challenge_336,3,1,1,1,
+blind_challenge_336,4,1,1,1,
+blind_challenge_336,5,1,1,1,
+blind_challenge_336,6,1,1,1,
+blind_challenge_336,7,1,1,1,
+blind_challenge_336,8,1,1,1,
+blind_challenge_336,9,1,1,1,
+blind_challenge_337,0,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_337,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_337,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_337,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_337,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_337,5,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_337,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_337,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_337,8,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_337,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_338,0,1,1,1,
+blind_challenge_338,1,1,1,1,
+blind_challenge_338,2,1,1,1,
+blind_challenge_338,3,1,1,1,
+blind_challenge_338,4,1,1,1,
+blind_challenge_338,5,1,1,1,
+blind_challenge_338,6,1,1,1,
+blind_challenge_338,7,1,1,1,
+blind_challenge_338,8,1,1,1,
+blind_challenge_338,9,1,1,1,
+blind_challenge_339,0,1,1,1,
+blind_challenge_339,1,1,1,1,
+blind_challenge_339,2,1,1,1,
+blind_challenge_339,3,1,1,1,
+blind_challenge_339,4,1,1,1,
+blind_challenge_339,5,1,1,1,
+blind_challenge_339,6,1,1,1,
+blind_challenge_339,7,1,1,1,
+blind_challenge_339,8,1,1,1,
+blind_challenge_339,9,1,1,1,
+blind_challenge_340,0,1,1,1,
+blind_challenge_340,1,1,1,1,
+blind_challenge_340,2,1,1,1,
+blind_challenge_340,3,1,1,1,
+blind_challenge_340,4,1,1,1,
+blind_challenge_340,5,1,1,1,
+blind_challenge_340,6,1,1,1,
+blind_challenge_340,7,1,1,1,
+blind_challenge_340,8,1,1,1,
+blind_challenge_340,9,1,1,1,
+blind_challenge_341,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_341,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_341,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_341,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_341,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_341,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_341,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_341,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_341,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_341,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_342,0,1,1,1,
+blind_challenge_342,1,1,1,1,
+blind_challenge_342,2,1,1,1,
+blind_challenge_342,3,1,1,1,
+blind_challenge_342,4,1,1,1,
+blind_challenge_342,5,1,1,1,
+blind_challenge_342,6,1,1,1,
+blind_challenge_342,7,1,1,1,
+blind_challenge_342,8,1,1,1,
+blind_challenge_342,9,1,1,1,
+blind_challenge_343,0,1,1,1,
+blind_challenge_343,1,1,1,1,
+blind_challenge_343,2,1,1,1,
+blind_challenge_343,3,1,1,1,
+blind_challenge_343,4,1,1,1,
+blind_challenge_343,5,1,1,1,
+blind_challenge_343,6,1,1,1,
+blind_challenge_343,7,1,1,1,
+blind_challenge_343,8,1,1,1,
+blind_challenge_343,9,1,1,1,
+blind_challenge_344,0,1,1,1,
+blind_challenge_344,1,1,1,1,
+blind_challenge_344,2,1,1,1,
+blind_challenge_344,3,1,1,1,
+blind_challenge_344,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_344,5,1,1,1,
+blind_challenge_344,6,1,1,1,
+blind_challenge_344,7,1,1,1,
+blind_challenge_344,8,1,1,1,
+blind_challenge_344,9,1,1,1,
+blind_challenge_345,0,1,1,1,
+blind_challenge_345,1,1,1,1,
+blind_challenge_345,2,1,1,1,
+blind_challenge_345,3,1,1,1,
+blind_challenge_345,4,1,1,1,
+blind_challenge_345,5,1,1,1,
+blind_challenge_345,6,1,1,1,
+blind_challenge_345,7,1,1,1,
+blind_challenge_345,8,1,1,1,
+blind_challenge_345,9,1,1,1,
+blind_challenge_346,0,1,1,1,
+blind_challenge_346,1,1,1,1,
+blind_challenge_346,2,1,1,1,
+blind_challenge_346,3,1,1,1,
+blind_challenge_346,4,1,1,1,
+blind_challenge_346,5,1,1,1,
+blind_challenge_346,6,1,1,1,
+blind_challenge_346,7,1,1,1,
+blind_challenge_346,8,1,1,1,
+blind_challenge_346,9,1,1,1,
+blind_challenge_347,0,1,1,1,
+blind_challenge_347,1,1,1,1,
+blind_challenge_347,2,1,1,1,
+blind_challenge_347,3,1,1,1,
+blind_challenge_347,4,1,1,1,
+blind_challenge_347,5,1,1,1,
+blind_challenge_347,6,1,1,1,
+blind_challenge_347,7,1,1,1,
+blind_challenge_347,8,1,1,1,
+blind_challenge_347,9,1,1,1,
+blind_challenge_348,0,1,1,1,
+blind_challenge_348,1,1,1,1,
+blind_challenge_348,2,1,1,1,
+blind_challenge_348,3,1,1,1,
+blind_challenge_348,4,1,1,1,
+blind_challenge_348,5,1,1,1,
+blind_challenge_348,6,1,1,1,
+blind_challenge_348,7,1,1,1,
+blind_challenge_348,8,1,1,1,
+blind_challenge_348,9,1,1,1,
+blind_challenge_349,0,1,1,1,
+blind_challenge_349,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_349,2,1,1,1,
+blind_challenge_349,3,1,1,1,
+blind_challenge_349,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_349,5,1,1,1,
+blind_challenge_349,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_349,7,1,1,1,
+blind_challenge_349,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_349,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_350,0,1,1,1,
+blind_challenge_350,1,1,1,1,
+blind_challenge_350,2,1,1,1,
+blind_challenge_350,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_350,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_350,5,1,1,1,
+blind_challenge_350,6,1,1,1,
+blind_challenge_350,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_350,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_350,9,1,1,1,
+blind_challenge_351,0,1,1,1,
+blind_challenge_351,1,1,1,1,
+blind_challenge_351,2,1,1,1,
+blind_challenge_351,3,1,1,1,
+blind_challenge_351,4,1,1,1,
+blind_challenge_351,5,1,1,1,
+blind_challenge_351,6,1,1,1,
+blind_challenge_351,7,1,1,1,
+blind_challenge_351,8,1,1,1,
+blind_challenge_351,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_352,0,1,1,1,
+blind_challenge_352,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_352,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_352,3,1,1,1,
+blind_challenge_352,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_352,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_352,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_352,7,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_352,8,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_352,9,1,1,1,
+blind_challenge_353,0,1,1,1,
+blind_challenge_353,1,1,1,1,
+blind_challenge_353,2,1,1,1,
+blind_challenge_353,3,1,1,1,
+blind_challenge_353,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_353,5,1,1,1,
+blind_challenge_353,6,1,1,1,
+blind_challenge_353,7,1,1,1,
+blind_challenge_353,8,1,1,1,
+blind_challenge_353,9,1,1,1,
+blind_challenge_354,0,1,1,1,
+blind_challenge_354,1,1,1,1,
+blind_challenge_354,2,1,1,1,
+blind_challenge_354,3,1,1,1,
+blind_challenge_354,4,1,1,1,
+blind_challenge_354,5,1,1,1,
+blind_challenge_354,6,1,1,1,
+blind_challenge_354,7,1,1,1,
+blind_challenge_354,8,1,1,1,
+blind_challenge_354,9,1,1,1,
+blind_challenge_355,0,1,1,1,
+blind_challenge_355,1,1,1,1,
+blind_challenge_355,2,1,1,1,
+blind_challenge_355,3,1,1,1,
+blind_challenge_355,4,1,1,1,
+blind_challenge_355,5,1,1,1,
+blind_challenge_355,6,1,1,1,
+blind_challenge_355,7,1,1,1,
+blind_challenge_355,8,1,1,1,
+blind_challenge_355,9,1,1,1,
+blind_challenge_356,0,1,1,1,
+blind_challenge_356,1,1,1,1,
+blind_challenge_356,2,1,1,1,
+blind_challenge_356,3,1,1,1,
+blind_challenge_356,4,1,1,1,
+blind_challenge_356,5,1,1,1,
+blind_challenge_356,6,1,1,1,
+blind_challenge_356,7,1,1,1,
+blind_challenge_356,8,1,1,1,
+blind_challenge_356,9,1,1,1,
+blind_challenge_357,0,1,1,1,
+blind_challenge_357,1,1,1,1,
+blind_challenge_357,2,1,1,1,
+blind_challenge_357,3,1,1,1,
+blind_challenge_357,4,1,1,1,
+blind_challenge_357,5,1,1,1,
+blind_challenge_357,6,1,1,1,
+blind_challenge_357,7,1,1,1,
+blind_challenge_357,8,1,1,1,
+blind_challenge_357,9,1,1,1,
+blind_challenge_358,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_358,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_358,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_358,3,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_358,4,1,1,1,
+blind_challenge_358,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_358,6,1,1,1,
+blind_challenge_358,7,1,1,1,
+blind_challenge_358,8,1,1,1,
+blind_challenge_358,9,1,1,1,
+blind_challenge_359,0,1,1,1,
+blind_challenge_359,1,1,1,1,
+blind_challenge_359,2,1,1,1,
+blind_challenge_359,3,1,1,1,
+blind_challenge_359,4,1,1,1,
+blind_challenge_359,5,1,1,1,
+blind_challenge_359,6,1,1,1,
+blind_challenge_359,7,1,1,1,
+blind_challenge_359,8,1,1,1,
+blind_challenge_359,9,1,1,1,
+blind_challenge_360,0,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_360,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_360,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_360,3,1,1,1,
+blind_challenge_360,4,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_360,5,1,1,1,
+blind_challenge_360,6,1,1,1,
+blind_challenge_360,7,1,1,1,
+blind_challenge_360,8,1,1,1,
+blind_challenge_360,9,1,1,1,
+blind_challenge_361,0,1,1,1,
+blind_challenge_361,1,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_361,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_361,3,1,1,1,
+blind_challenge_361,4,1,1,1,
+blind_challenge_361,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_361,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_361,7,1,1,1,
+blind_challenge_361,8,1,1,1,
+blind_challenge_361,9,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_362,0,1,1,1,
+blind_challenge_362,1,1,1,1,
+blind_challenge_362,2,1,1,1,
+blind_challenge_362,3,1,1,1,
+blind_challenge_362,4,1,1,1,
+blind_challenge_362,5,1,1,1,
+blind_challenge_362,6,1,1,1,
+blind_challenge_362,7,1,1,1,
+blind_challenge_362,8,1,1,1,
+blind_challenge_362,9,1,1,1,
+blind_challenge_363,0,1,1,1,
+blind_challenge_363,1,1,1,1,
+blind_challenge_363,2,1,1,1,
+blind_challenge_363,3,1,1,1,
+blind_challenge_363,4,1,1,1,
+blind_challenge_363,5,1,1,1,
+blind_challenge_363,6,1,1,1,
+blind_challenge_363,7,1,1,1,
+blind_challenge_363,8,1,1,1,
+blind_challenge_363,9,1,1,1,
+blind_challenge_364,0,1,1,1,
+blind_challenge_364,1,0,0,1,PB18: double_bond_flatness
+blind_challenge_364,2,0,0,1,PB18: double_bond_flatness
+blind_challenge_364,3,0,0,1,PB18: double_bond_flatness
+blind_challenge_364,4,0,0,1,PB18: double_bond_flatness
+blind_challenge_364,5,0,0,1,PB18: double_bond_flatness
+blind_challenge_364,6,0,0,1,PB18: double_bond_flatness
+blind_challenge_364,7,0,0,1,PB18: double_bond_flatness
+blind_challenge_364,8,0,0,1,PB18: double_bond_flatness
+blind_challenge_364,9,0,0,1,PB18: double_bond_flatness
+blind_challenge_365,0,1,1,1,
+blind_challenge_365,1,1,1,1,
+blind_challenge_365,2,1,1,1,
+blind_challenge_365,3,1,1,1,
+blind_challenge_365,4,1,1,1,
+blind_challenge_365,5,1,1,1,
+blind_challenge_365,6,1,1,1,
+blind_challenge_365,7,1,1,1,
+blind_challenge_365,8,1,1,1,
+blind_challenge_365,9,1,1,1,
+blind_challenge_366,0,1,1,1,
+blind_challenge_366,1,1,1,1,
+blind_challenge_366,2,1,1,1,
+blind_challenge_366,3,1,1,1,
+blind_challenge_366,4,1,1,1,
+blind_challenge_366,5,1,1,1,
+blind_challenge_366,6,1,1,1,
+blind_challenge_366,7,1,1,1,
+blind_challenge_366,8,1,1,1,
+blind_challenge_366,9,1,1,1,
+blind_challenge_367,0,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_367,1,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_367,2,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_367,3,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_367,4,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_367,5,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_367,6,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_367,7,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_367,8,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_367,9,0,0,1,"PB18: bond_lengths,minimum_distance_to_protein; ID: tetrahedral_chirality"
+blind_challenge_368,0,0,0,1,"PB18: minimum_distance_to_protein; ID: molecular_formula,molecular_bonds,tetrahedral_chirality"
+blind_challenge_368,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_368,2,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_368,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_368,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_368,5,0,0,1,"PB18: minimum_distance_to_protein; ID: molecular_formula,molecular_bonds,tetrahedral_chirality"
+blind_challenge_368,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_368,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_368,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_368,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_369,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_369,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_369,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_369,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_369,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_369,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_369,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_369,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_369,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_369,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_370,0,1,1,1,
+blind_challenge_370,1,1,1,1,
+blind_challenge_370,2,1,1,1,
+blind_challenge_370,3,1,1,1,
+blind_challenge_370,4,1,1,1,
+blind_challenge_370,5,1,1,1,
+blind_challenge_370,6,1,1,1,
+blind_challenge_370,7,1,1,1,
+blind_challenge_370,8,1,1,1,
+blind_challenge_370,9,1,1,1,
+blind_challenge_371,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_371,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_371,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_371,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_371,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_371,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_371,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_371,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_371,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_371,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_372,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_372,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_372,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_372,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_372,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_372,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_372,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_372,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_372,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_372,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_373,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_373,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_373,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_373,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_373,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_373,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_373,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_373,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_373,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_373,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_374,0,1,1,1,
+blind_challenge_374,1,1,1,1,
+blind_challenge_374,2,1,1,1,
+blind_challenge_374,3,1,1,1,
+blind_challenge_374,4,1,1,1,
+blind_challenge_374,5,0,0,0,LIG connectivity does not match SMILES
+blind_challenge_374,6,1,1,1,
+blind_challenge_374,7,1,1,1,
+blind_challenge_374,8,1,1,1,
+blind_challenge_374,9,1,1,1,
+blind_challenge_375,0,1,1,1,
+blind_challenge_375,1,1,1,1,
+blind_challenge_375,2,1,1,1,
+blind_challenge_375,3,1,1,1,
+blind_challenge_375,4,1,1,1,
+blind_challenge_375,5,1,1,1,
+blind_challenge_375,6,1,1,1,
+blind_challenge_375,7,1,1,1,
+blind_challenge_375,8,1,1,1,
+blind_challenge_375,9,1,1,1,
+blind_challenge_376,0,1,1,1,
+blind_challenge_376,1,1,1,1,
+blind_challenge_376,2,1,1,1,
+blind_challenge_376,3,1,1,1,
+blind_challenge_376,4,1,1,1,
+blind_challenge_376,5,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_376,6,1,1,1,
+blind_challenge_376,7,1,1,1,
+blind_challenge_376,8,1,1,1,
+blind_challenge_376,9,1,1,1,
+blind_challenge_377,0,1,1,1,
+blind_challenge_377,1,1,1,1,
+blind_challenge_377,2,1,1,1,
+blind_challenge_377,3,1,1,1,
+blind_challenge_377,4,1,1,1,
+blind_challenge_377,5,1,1,1,
+blind_challenge_377,6,1,1,1,
+blind_challenge_377,7,1,1,1,
+blind_challenge_377,8,1,1,1,
+blind_challenge_377,9,1,1,1,
+blind_challenge_378,0,1,1,1,
+blind_challenge_378,1,1,1,1,
+blind_challenge_378,2,1,1,1,
+blind_challenge_378,3,1,1,1,
+blind_challenge_378,4,1,1,1,
+blind_challenge_378,5,1,1,1,
+blind_challenge_378,6,1,1,1,
+blind_challenge_378,7,1,1,1,
+blind_challenge_378,8,1,1,1,
+blind_challenge_378,9,1,1,1,
+blind_challenge_379,0,1,1,1,
+blind_challenge_379,1,1,1,1,
+blind_challenge_379,2,1,1,1,
+blind_challenge_379,3,1,1,1,
+blind_challenge_379,4,1,1,1,
+blind_challenge_379,5,1,1,1,
+blind_challenge_379,6,1,1,1,
+blind_challenge_379,7,1,1,1,
+blind_challenge_379,8,1,1,1,
+blind_challenge_379,9,1,1,1,
+blind_challenge_380,0,1,1,1,
+blind_challenge_380,1,1,1,1,
+blind_challenge_380,2,1,1,1,
+blind_challenge_380,3,1,1,1,
+blind_challenge_380,4,1,1,1,
+blind_challenge_380,5,1,1,1,
+blind_challenge_380,6,1,1,1,
+blind_challenge_380,7,1,1,1,
+blind_challenge_380,8,1,1,1,
+blind_challenge_380,9,1,1,1,
+blind_challenge_381,0,1,0,1,; ID: double_bond_stereochemistry
+blind_challenge_381,1,1,0,1,; ID: double_bond_stereochemistry
+blind_challenge_381,2,1,0,1,; ID: double_bond_stereochemistry
+blind_challenge_381,3,1,0,1,; ID: double_bond_stereochemistry
+blind_challenge_381,4,1,0,1,; ID: double_bond_stereochemistry
+blind_challenge_381,5,1,0,1,; ID: double_bond_stereochemistry
+blind_challenge_381,6,1,0,1,; ID: double_bond_stereochemistry
+blind_challenge_381,7,0,0,1,PB18: minimum_distance_to_protein; ID: double_bond_stereochemistry
+blind_challenge_381,8,1,0,1,; ID: double_bond_stereochemistry
+blind_challenge_381,9,1,0,1,; ID: double_bond_stereochemistry
+blind_challenge_382,0,1,1,1,
+blind_challenge_382,1,1,1,1,
+blind_challenge_382,2,1,1,1,
+blind_challenge_382,3,1,1,1,
+blind_challenge_382,4,1,1,1,
+blind_challenge_382,5,1,1,1,
+blind_challenge_382,6,1,1,1,
+blind_challenge_382,7,1,1,1,
+blind_challenge_382,8,1,1,1,
+blind_challenge_382,9,1,1,1,
+blind_challenge_383,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_383,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_383,2,1,1,1,
+blind_challenge_383,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_383,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_383,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_383,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_383,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_383,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_383,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_384,0,1,1,1,
+blind_challenge_384,1,1,1,1,
+blind_challenge_384,2,1,1,1,
+blind_challenge_384,3,1,1,1,
+blind_challenge_384,4,1,1,1,
+blind_challenge_384,5,1,1,1,
+blind_challenge_384,6,1,1,1,
+blind_challenge_384,7,1,1,1,
+blind_challenge_384,8,1,1,1,
+blind_challenge_384,9,1,1,1,
+blind_challenge_385,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_385,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_385,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_385,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_385,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_385,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_385,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_385,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_385,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_385,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_386,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_386,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_386,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_386,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_386,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_386,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_386,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_386,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_386,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_386,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_387,0,1,1,1,
+blind_challenge_387,1,1,1,1,
+blind_challenge_387,2,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_387,3,1,1,1,
+blind_challenge_387,4,1,1,1,
+blind_challenge_387,5,1,1,1,
+blind_challenge_387,6,0,0,1,PB18: minimum_distance_to_protein
+blind_challenge_387,7,1,1,1,
+blind_challenge_387,8,1,1,1,
+blind_challenge_387,9,1,1,1,
+blind_challenge_388,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_388,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_388,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_388,3,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_388,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_388,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_388,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_388,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_388,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_388,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_389,0,1,1,1,
+blind_challenge_389,1,1,1,1,
+blind_challenge_389,2,1,1,1,
+blind_challenge_389,3,1,1,1,
+blind_challenge_389,4,1,1,1,
+blind_challenge_389,5,1,1,1,
+blind_challenge_389,6,1,1,1,
+blind_challenge_389,7,1,1,1,
+blind_challenge_389,8,1,1,1,
+blind_challenge_389,9,1,1,1,
+blind_challenge_390,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_390,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_390,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_390,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_390,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_390,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_390,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_390,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_390,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_390,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_391,0,1,1,1,
+blind_challenge_391,1,1,1,1,
+blind_challenge_391,2,0,0,1,PB18: aromatic_ring_flatness
+blind_challenge_391,3,0,0,1,PB18: aromatic_ring_flatness
+blind_challenge_391,4,1,1,1,
+blind_challenge_391,5,1,1,1,
+blind_challenge_391,6,1,1,1,
+blind_challenge_391,7,1,1,1,
+blind_challenge_391,8,1,1,1,
+blind_challenge_391,9,1,1,1,
+blind_challenge_392,0,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_392,1,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_392,2,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_392,3,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_392,4,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_392,5,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_392,6,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_392,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_392,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_392,9,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_393,0,1,1,1,
+blind_challenge_393,1,1,1,1,
+blind_challenge_393,2,1,1,1,
+blind_challenge_393,3,1,1,1,
+blind_challenge_393,4,1,1,1,
+blind_challenge_393,5,1,1,1,
+blind_challenge_393,6,1,1,1,
+blind_challenge_393,7,1,1,1,
+blind_challenge_393,8,1,1,1,
+blind_challenge_393,9,1,1,1,
+blind_challenge_394,0,1,1,1,
+blind_challenge_394,1,0,0,1,PB18: bond_lengths; ID: tetrahedral_chirality
+blind_challenge_394,2,1,1,1,
+blind_challenge_394,3,1,1,1,
+blind_challenge_394,4,1,1,1,
+blind_challenge_394,5,0,0,1,PB18: bond_lengths; ID: tetrahedral_chirality
+blind_challenge_394,6,0,0,1,PB18: bond_lengths; ID: tetrahedral_chirality
+blind_challenge_394,7,1,1,1,
+blind_challenge_394,8,1,1,1,
+blind_challenge_394,9,0,0,1,PB18: bond_lengths; ID: tetrahedral_chirality
+blind_challenge_395,0,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_395,1,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_395,2,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_395,3,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_395,4,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_395,5,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_395,6,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_395,7,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_395,8,1,0,1,; ID: tetrahedral_chirality
+blind_challenge_395,9,0,0,1,PB18: minimum_distance_to_protein; ID: tetrahedral_chirality
+blind_challenge_396,0,1,1,1,
+blind_challenge_396,1,1,1,1,
+blind_challenge_396,2,1,1,1,
+blind_challenge_396,3,1,1,1,
+blind_challenge_396,4,1,1,1,
+blind_challenge_396,5,1,1,1,
+blind_challenge_396,6,1,1,1,
+blind_challenge_396,7,1,1,1,
+blind_challenge_396,8,1,1,1,
+blind_challenge_396,9,1,1,1,
+blind_challenge_397,0,1,1,1,
+blind_challenge_397,1,1,1,1,
+blind_challenge_397,2,1,1,1,
+blind_challenge_397,3,1,1,1,
+blind_challenge_397,4,1,1,1,
+blind_challenge_397,5,1,1,1,
+blind_challenge_397,6,1,1,1,
+blind_challenge_397,7,1,1,1,
+blind_challenge_397,8,1,1,1,
+blind_challenge_397,9,1,1,1,
+blind_challenge_398,0,1,1,1,
+blind_challenge_398,1,1,1,1,
+blind_challenge_398,2,1,1,1,
+blind_challenge_398,3,1,1,1,
+blind_challenge_398,4,1,1,1,
+blind_challenge_398,5,1,1,1,
+blind_challenge_398,6,1,1,1,
+blind_challenge_398,7,1,1,1,
+blind_challenge_398,8,1,1,1,
+blind_challenge_398,9,1,1,1,
+blind_challenge_399,0,1,1,1,
+blind_challenge_399,1,1,1,1,
+blind_challenge_399,2,1,1,1,
+blind_challenge_399,3,1,1,1,
+blind_challenge_399,4,1,1,1,
+blind_challenge_399,5,1,1,1,
+blind_challenge_399,6,1,1,1,
+blind_challenge_399,7,1,1,1,
+blind_challenge_399,8,1,1,1,
+blind_challenge_399,9,1,1,1,
+blind_challenge_400,0,1,1,1,
+blind_challenge_400,1,1,1,1,
+blind_challenge_400,2,1,1,1,
+blind_challenge_400,3,1,1,1,
+blind_challenge_400,4,1,1,1,
+blind_challenge_400,5,1,1,1,
+blind_challenge_400,6,1,1,1,
+blind_challenge_400,7,1,1,1,
+blind_challenge_400,8,1,1,1,
+blind_challenge_400,9,1,1,1,

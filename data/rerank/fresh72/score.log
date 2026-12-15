@@ -1,0 +1,28 @@
+313 predictions, 313 with a reference
+running OpenStructure on 313 complexes ...
+running PoseBusters on 313 complexes ...
+PoseBusters `redock` returned 28 columns; 23 form the 18-check set, +4 identity = 22-check set
+   mol_pred_loaded, mol_true_loaded, mol_cond_loaded, sanitization, inchi_convertible, all_atoms_connected, no_radicals, molecular_formula, molecular_bonds, double_bond_stereochemistry, tetrahedral_chirality, bond_lengths, bond_angles, internal_steric_clash, aromatic_ring_flatness, non-aromatic_ring_non-flatness, double_bond_flatness, internal_energy, protein-ligand_maximum_distance, minimum_distance_to_protein, minimum_distance_to_organic_cofactors, minimum_distance_to_inorganic_cofactors, minimum_distance_to_waters, volume_overlap_with_protein, volume_overlap_with_organic_cofactors, volume_overlap_with_inorganic_cofactors, volume_overlap_with_waters, rmsd_?_2?
+
+scored 313 compounds
+----------------------------------------------------
+  BiSyRMSD < 1.5 passes :   49.8 %  (156/313)
+  LDDT-PLI  > 0.8 passes :   60.1 %  (188/313)
+  PoseBusters 18-check    :   60.7 %  (190/313)
+  PoseBusters 22-check    :   60.4 %  (189/313)
+  evaluable (not NaN)     :   96.8 %  (303/313)
+----------------------------------------------------
+  SUCCESS RATE (pb18)     :   40.6 %
+  SUCCESS RATE (pb22)     :   40.6 %
+  mean LDDT-PLI           :  0.738   (tiebreak)
+  mean BiSyRMSD           :  2.918
+  mean LDDT-LP            :  0.949
+
+  124 ligand/PoseBusters errors, e.g.:
+    5H6V__7HPA: PB18 failed: minimum_distance_to_protein
+    5H6V__7IAG: PB18 failed: minimum_distance_to_protein
+    5H6V__7ZLC: PB18 failed: minimum_distance_to_protein
+    5H6V__7ZLD: PB18 failed: minimum_distance_to_protein
+    5H6V__7ZMI: PB18 failed: minimum_distance_to_protein
+
+wrote data/rerank/fresh72/scored/per_compound.csv and summary.json

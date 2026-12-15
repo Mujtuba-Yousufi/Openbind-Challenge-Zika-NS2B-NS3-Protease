@@ -1,0 +1,162 @@
+[
+  {
+    "id": "5YOF",
+    "model": "data/transplant/preds/5YOF.pdb",
+    "ref": "data/transplant/refs/5YOF.pdb"
+  },
+  {
+    "id": "6KK4",
+    "model": "data/transplant/preds/6KK4.pdb",
+    "ref": "data/transplant/refs/6KK4.pdb"
+  },
+  {
+    "id": "7H1H",
+    "model": "data/transplant/preds/7H1H.pdb",
+    "ref": "data/transplant/refs/7H1H.pdb"
+  },
+  {
+    "id": "7H1Q",
+    "model": "data/transplant/preds/7H1Q.pdb",
+    "ref": "data/transplant/refs/7H1Q.pdb"
+  },
+  {
+    "id": "7H2F",
+    "model": "data/transplant/preds/7H2F.pdb",
+    "ref": "data/transplant/refs/7H2F.pdb"
+  },
+  {
+    "id": "7H2P",
+    "model": "data/transplant/preds/7H2P.pdb",
+    "ref": "data/transplant/refs/7H2P.pdb"
+  },
+  {
+    "id": "7H2S",
+    "model": "data/transplant/preds/7H2S.pdb",
+    "ref": "data/transplant/refs/7H2S.pdb"
+  },
+  {
+    "id": "7HOP",
+    "model": "data/transplant/preds/7HOP.pdb",
+    "ref": "data/transplant/refs/7HOP.pdb"
+  },
+  {
+    "id": "7HOQ",
+    "model": "data/transplant/preds/7HOQ.pdb",
+    "ref": "data/transplant/refs/7HOQ.pdb"
+  },
+  {
+    "id": "7HOS",
+    "model": "data/transplant/preds/7HOS.pdb",
+    "ref": "data/transplant/refs/7HOS.pdb"
+  },
+  {
+    "id": "7HOT",
+    "model": "data/transplant/preds/7HOT.pdb",
+    "ref": "data/transplant/refs/7HOT.pdb"
+  },
+  {
+    "id": "7HOZ",
+    "model": "data/transplant/preds/7HOZ.pdb",
+    "ref": "data/transplant/refs/7HOZ.pdb"
+  },
+  {
+    "id": "7HP5",
+    "model": "data/transplant/preds/7HP5.pdb",
+    "ref": "data/transplant/refs/7HP5.pdb"
+  },
+  {
+    "id": "7HP6",
+    "model": "data/transplant/preds/7HP6.pdb",
+    "ref": "data/transplant/refs/7HP6.pdb"
+  },
+  {
+    "id": "7HP9",
+    "model": "data/transplant/preds/7HP9.pdb",
+    "ref": "data/transplant/refs/7HP9.pdb"
+  },
+  {
+    "id": "7HPA",
+    "model": "data/transplant/preds/7HPA.pdb",
+    "ref": "data/transplant/refs/7HPA.pdb"
+  },
+  {
+    "id": "7HPC",
+    "model": "data/transplant/preds/7HPC.pdb",
+    "ref": "data/transplant/refs/7HPC.pdb"
+  },
+  {
+    "id": "7HPD",
+    "model": "data/transplant/preds/7HPD.pdb",
+    "ref": "data/transplant/refs/7HPD.pdb"
+  },
+  {
+    "id": "7HPF",
+    "model": "data/transplant/preds/7HPF.pdb",
+    "ref": "data/transplant/refs/7HPF.pdb"
+  },
+  {
+    "id": "7HPH",
+    "model": "data/transplant/preds/7HPH.pdb",
+    "ref": "data/transplant/refs/7HPH.pdb"
+  },
+  {
+    "id": "7I1L",
+    "model": "data/transplant/preds/7I1L.pdb",
+    "ref": "data/transplant/refs/7I1L.pdb"
+  },
+  {
+    "id": "7I1Y",
+    "model": "data/transplant/preds/7I1Y.pdb",
+    "ref": "data/transplant/refs/7I1Y.pdb"
+  },
+  {
+    "id": "7I1Z",
+    "model": "data/transplant/preds/7I1Z.pdb",
+    "ref": "data/transplant/refs/7I1Z.pdb"
+  },
+  {
+    "id": "7I21",
+    "model": "data/transplant/preds/7I21.pdb",
+    "ref": "data/transplant/refs/7I21.pdb"
+  },
+  {
+    "id": "7I9N",
+    "model": "data/transplant/preds/7I9N.pdb",
+    "ref": "data/transplant/refs/7I9N.pdb"
+  },
+  {
+    "id": "7I9O",
+    "model": "data/transplant/preds/7I9O.pdb",
+    "ref": "data/transplant/refs/7I9O.pdb"
+  },
+  {
+    "id": "7I9Q",
+    "model": "data/transplant/preds/7I9Q.pdb",
+    "ref": "data/transplant/refs/7I9Q.pdb"
+  },
+  {
+    "id": "7IA4",
+    "model": "data/transplant/preds/7IA4.pdb",
+    "ref": "data/transplant/refs/7IA4.pdb"
+  },
+  {
+    "id": "7IA6",
+    "model": "data/transplant/preds/7IA6.pdb",
+    "ref": "data/transplant/refs/7IA6.pdb"
+  },
+  {
+    "id": "7IAC",
+    "model": "data/transplant/preds/7IAC.pdb",
+    "ref": "data/transplant/refs/7IAC.pdb"
+  },
+  {
+    "id": "7IAI",
+    "model": "data/transplant/preds/7IAI.pdb",
+    "ref": "data/transplant/refs/7IAI.pdb"
+  },
+  {
+    "id": "7IAJ",
+    "model": "data/transplant/preds/7IAJ.pdb",
+    "ref": "data/transplant/refs/7IAJ.pdb"
+  }
+]

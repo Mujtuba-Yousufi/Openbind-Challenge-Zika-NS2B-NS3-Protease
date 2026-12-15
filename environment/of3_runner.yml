@@ -1,0 +1,6 @@
+model_update:
+  presets:
+  - predict
+  - low_mem
+output_writer_settings:
+  structure_format: pdb

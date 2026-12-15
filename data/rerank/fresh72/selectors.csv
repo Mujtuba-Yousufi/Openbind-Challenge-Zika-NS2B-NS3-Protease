@@ -1,0 +1,17 @@
+selector,cleared,n,med_rmsd,mean_rmsd,med_pli
+incumbent,39,69,1.068,1.771,0.906
+occ,41,69,1.031,1.569,0.915
+con,44,69,1.002,1.623,0.916
+cfp,41,69,1.072,1.581,0.906
+cfd,41,69,1.139,1.592,0.905
+cfs,41,69,1.101,1.585,0.903
+cen,36,69,1.223,1.871,0.895
+oracle,46,69,0.859,1.282,0.935
+oracle_gate,47,69,0.859,1.282,0.935
+random_expectation,31.55,69,,2.303,
+H6_occ,41,69,,,b=4 c=2 mcnemar=0.3438 wins=26 loss=16 tie=27 sign=0.0821
+H6_con,44,69,,,b=5 c=0 mcnemar=0.0312 wins=19 loss=13 tie=37 sign=0.1885
+H6_cfp,41,69,,,b=5 c=3 mcnemar=0.3633 wins=22 loss=21 tie=26 sign=0.5000
+H6_cfd,41,69,,,b=6 c=4 mcnemar=0.3770 wins=22 loss=22 tie=25 sign=0.5598
+H6_cfs,41,69,,,b=6 c=4 mcnemar=0.3770 wins=25 loss=23 tie=21 sign=0.4427
+H6_cen,36,69,,,b=5 c=8 mcnemar=0.8666 wins=22 loss=28 tie=19 sign=0.8389

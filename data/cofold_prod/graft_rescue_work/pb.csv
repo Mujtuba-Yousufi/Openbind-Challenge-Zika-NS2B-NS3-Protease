@@ -1,0 +1,6 @@
+name,pb18,pb22,note
+blind_challenge_020,1,1,
+blind_challenge_330,1,1,
+blind_challenge_359,0,0,PB18: minimum_distance_to_protein
+blind_challenge_369,0,0,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_373,0,0,PB18: minimum_distance_to_protein

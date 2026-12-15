@@ -1,0 +1,2024 @@
+{
+ "band_qualified": [
+  {
+   "entry": "5H4I",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "7H1X",
+     "n_mcs": 10,
+     "tanimoto": 0.655
+    },
+    {
+     "template": "7H1I",
+     "n_mcs": 9,
+     "tanimoto": 0.186
+    },
+    {
+     "template": "7I1V",
+     "n_mcs": 6,
+     "tanimoto": 0.154
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 6,
+     "tanimoto": 0.256
+    },
+    {
+     "template": "7H28",
+     "n_mcs": 6,
+     "tanimoto": 0.171
+    }
+   ]
+  },
+  {
+   "entry": "6L50",
+   "n_heavy": 7,
+   "picks": []
+  },
+  {
+   "entry": "7H1I",
+   "n_heavy": 13,
+   "picks": [
+    {
+     "template": "7HPE",
+     "n_mcs": 13,
+     "tanimoto": 0.415
+    },
+    {
+     "template": "7HPD",
+     "n_mcs": 13,
+     "tanimoto": 0.407
+    },
+    {
+     "template": "7H1X",
+     "n_mcs": 9,
+     "tanimoto": 0.214
+    },
+    {
+     "template": "5H4I",
+     "n_mcs": 9,
+     "tanimoto": 0.186
+    },
+    {
+     "template": "7I9O",
+     "n_mcs": 9,
+     "tanimoto": 0.233
+    }
+   ]
+  },
+  {
+   "entry": "7H1J",
+   "n_heavy": 15,
+   "picks": [
+    {
+     "template": "7HPB",
+     "n_mcs": 15,
+     "tanimoto": 0.463
+    },
+    {
+     "template": "7HOV",
+     "n_mcs": 15,
+     "tanimoto": 0.417
+    },
+    {
+     "template": "7HP2",
+     "n_mcs": 15,
+     "tanimoto": 0.456
+    },
+    {
+     "template": "7HOY",
+     "n_mcs": 15,
+     "tanimoto": 0.441
+    },
+    {
+     "template": "7HPA",
+     "n_mcs": 12,
+     "tanimoto": 0.22
+    }
+   ]
+  },
+  {
+   "entry": "7H1L",
+   "n_heavy": 16,
+   "picks": [
+    {
+     "template": "7H2G",
+     "n_mcs": 12,
+     "tanimoto": 0.179
+    },
+    {
+     "template": "7HOM",
+     "n_mcs": 7,
+     "tanimoto": 0.15
+    },
+    {
+     "template": "7H2L",
+     "n_mcs": 7,
+     "tanimoto": 0.164
+    },
+    {
+     "template": "7HPF",
+     "n_mcs": 7,
+     "tanimoto": 0.174
+    },
+    {
+     "template": "7I9W",
+     "n_mcs": 7,
+     "tanimoto": 0.182
+    }
+   ]
+  },
+  {
+   "entry": "7H1M",
+   "n_heavy": 13,
+   "picks": [
+    {
+     "template": "7H1V",
+     "n_mcs": 6,
+     "tanimoto": 0.262
+    },
+    {
+     "template": "9QSP",
+     "n_mcs": 6,
+     "tanimoto": 0.3
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 6,
+     "tanimoto": 0.238
+    },
+    {
+     "template": "7H28",
+     "n_mcs": 6,
+     "tanimoto": 0.186
+    },
+    {
+     "template": "7I1O",
+     "n_mcs": 6,
+     "tanimoto": 0.182
+    }
+   ]
+  },
+  {
+   "entry": "7H1R",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "7H28",
+     "n_mcs": 8,
+     "tanimoto": 0.195
+    },
+    {
+     "template": "9QSP",
+     "n_mcs": 8,
+     "tanimoto": 0.19
+    },
+    {
+     "template": "7H1Y",
+     "n_mcs": 8,
+     "tanimoto": 0.303
+    },
+    {
+     "template": "7HPH",
+     "n_mcs": 7,
+     "tanimoto": 0.207
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 6,
+     "tanimoto": 0.316
+    }
+   ]
+  },
+  {
+   "entry": "7H1S",
+   "n_heavy": 16,
+   "picks": [
+    {
+     "template": "7I1N",
+     "n_mcs": 10,
+     "tanimoto": 0.208
+    },
+    {
+     "template": "7HOZ",
+     "n_mcs": 10,
+     "tanimoto": 0.268
+    },
+    {
+     "template": "7I1S",
+     "n_mcs": 10,
+     "tanimoto": 0.214
+    },
+    {
+     "template": "7H28",
+     "n_mcs": 10,
+     "tanimoto": 0.256
+    },
+    {
+     "template": "7I1O",
+     "n_mcs": 10,
+     "tanimoto": 0.222
+    }
+   ]
+  },
+  {
+   "entry": "7H1T",
+   "n_heavy": 10,
+   "picks": [
+    {
+     "template": "7H2O",
+     "n_mcs": 9,
+     "tanimoto": 0.471
+    },
+    {
+     "template": "7H1U",
+     "n_mcs": 6,
+     "tanimoto": 0.122
+    },
+    {
+     "template": "7I1V",
+     "n_mcs": 6,
+     "tanimoto": 0.229
+    },
+    {
+     "template": "7H1Q",
+     "n_mcs": 6,
+     "tanimoto": 0.2
+    },
+    {
+     "template": "7H1R",
+     "n_mcs": 6,
+     "tanimoto": 0.146
+    }
+   ]
+  },
+  {
+   "entry": "7H1U",
+   "n_heavy": 10,
+   "picks": [
+    {
+     "template": "9QSP",
+     "n_mcs": 6,
+     "tanimoto": 0.195
+    },
+    {
+     "template": "7H28",
+     "n_mcs": 6,
+     "tanimoto": 0.171
+    },
+    {
+     "template": "7I1O",
+     "n_mcs": 6,
+     "tanimoto": 0.167
+    },
+    {
+     "template": "7H1V",
+     "n_mcs": 6,
+     "tanimoto": 0.25
+    },
+    {
+     "template": "7H1M",
+     "n_mcs": 6,
+     "tanimoto": 0.244
+    }
+   ]
+  },
+  {
+   "entry": "7H1V",
+   "n_heavy": 13,
+   "picks": [
+    {
+     "template": "7HOK",
+     "n_mcs": 7,
+     "tanimoto": 0.391
+    },
+    {
+     "template": "7HPH",
+     "n_mcs": 7,
+     "tanimoto": 0.224
+    },
+    {
+     "template": "7H1M",
+     "n_mcs": 6,
+     "tanimoto": 0.262
+    },
+    {
+     "template": "9QSP",
+     "n_mcs": 6,
+     "tanimoto": 0.244
+    },
+    {
+     "template": "7H2A",
+     "n_mcs": 6,
+     "tanimoto": 0.209
+    }
+   ]
+  },
+  {
+   "entry": "7H1W",
+   "n_heavy": 13,
+   "picks": [
+    {
+     "template": "9RGF",
+     "n_mcs": 13,
+     "tanimoto": 0.509
+    },
+    {
+     "template": "7IB1",
+     "n_mcs": 5,
+     "tanimoto": 0.176
+    },
+    {
+     "template": "7H1Q",
+     "n_mcs": 5,
+     "tanimoto": 0.16
+    },
+    {
+     "template": "7IAR",
+     "n_mcs": 5,
+     "tanimoto": 0.178
+    },
+    {
+     "template": "7H2K",
+     "n_mcs": 4,
+     "tanimoto": 0.125
+    }
+   ]
+  },
+  {
+   "entry": "7H1X",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "5H4I",
+     "n_mcs": 10,
+     "tanimoto": 0.655
+    },
+    {
+     "template": "7H1I",
+     "n_mcs": 9,
+     "tanimoto": 0.214
+    },
+    {
+     "template": "7I1V",
+     "n_mcs": 6,
+     "tanimoto": 0.154
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 6,
+     "tanimoto": 0.256
+    },
+    {
+     "template": "7H28",
+     "n_mcs": 6,
+     "tanimoto": 0.2
+    }
+   ]
+  },
+  {
+   "entry": "7H1Y",
+   "n_heavy": 9,
+   "picks": [
+    {
+     "template": "7H1R",
+     "n_mcs": 8,
+     "tanimoto": 0.303
+    },
+    {
+     "template": "7H21",
+     "n_mcs": 7,
+     "tanimoto": 0.25
+    },
+    {
+     "template": "7HOJ",
+     "n_mcs": 7,
+     "tanimoto": 0.276
+    },
+    {
+     "template": "7I21",
+     "n_mcs": 7,
+     "tanimoto": 0.133
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 6,
+     "tanimoto": 0.265
+    }
+   ]
+  },
+  {
+   "entry": "7H20",
+   "n_heavy": 9,
+   "picks": [
+    {
+     "template": "9QS2",
+     "n_mcs": 6,
+     "tanimoto": 0.111
+    },
+    {
+     "template": "7H2S",
+     "n_mcs": 6,
+     "tanimoto": 0.111
+    },
+    {
+     "template": "7HOZ",
+     "n_mcs": 6,
+     "tanimoto": 0.105
+    },
+    {
+     "template": "7HP1",
+     "n_mcs": 6,
+     "tanimoto": 0.105
+    },
+    {
+     "template": "7IA8",
+     "n_mcs": 6,
+     "tanimoto": 0.097
+    }
+   ]
+  },
+  {
+   "entry": "7H21",
+   "n_heavy": 9,
+   "picks": [
+    {
+     "template": "7H1Y",
+     "n_mcs": 7,
+     "tanimoto": 0.25
+    },
+    {
+     "template": "7HOJ",
+     "n_mcs": 7,
+     "tanimoto": 0.464
+    },
+    {
+     "template": "7HOT",
+     "n_mcs": 7,
+     "tanimoto": 0.098
+    },
+    {
+     "template": "9RGG",
+     "n_mcs": 7,
+     "tanimoto": 0.1
+    },
+    {
+     "template": "7H1T",
+     "n_mcs": 6,
+     "tanimoto": 0.1
+    }
+   ]
+  },
+  {
+   "entry": "7H22",
+   "n_heavy": 15,
+   "picks": [
+    {
+     "template": "7HP9",
+     "n_mcs": 7,
+     "tanimoto": 0.195
+    },
+    {
+     "template": "7H2C",
+     "n_mcs": 6,
+     "tanimoto": 0.22
+    },
+    {
+     "template": "7H1V",
+     "n_mcs": 6,
+     "tanimoto": 0.164
+    },
+    {
+     "template": "7I1S",
+     "n_mcs": 6,
+     "tanimoto": 0.206
+    },
+    {
+     "template": "7H2F",
+     "n_mcs": 6,
+     "tanimoto": 0.157
+    }
+   ]
+  },
+  {
+   "entry": "7H23",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "7HOP",
+     "n_mcs": 10,
+     "tanimoto": 0.478
+    },
+    {
+     "template": "7HP6",
+     "n_mcs": 10,
+     "tanimoto": 0.468
+    },
+    {
+     "template": "7HP8",
+     "n_mcs": 10,
+     "tanimoto": 0.489
+    },
+    {
+     "template": "7HOT",
+     "n_mcs": 10,
+     "tanimoto": 0.449
+    },
+    {
+     "template": "7HPG",
+     "n_mcs": 10,
+     "tanimoto": 0.379
+    }
+   ]
+  },
+  {
+   "entry": "7H25",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "7I9Q",
+     "n_mcs": 9,
+     "tanimoto": 0.183
+    },
+    {
+     "template": "7I9Z",
+     "n_mcs": 9,
+     "tanimoto": 0.145
+    },
+    {
+     "template": "7I9R",
+     "n_mcs": 9,
+     "tanimoto": 0.147
+    },
+    {
+     "template": "7I1V",
+     "n_mcs": 6,
+     "tanimoto": 0.216
+    },
+    {
+     "template": "7IAT",
+     "n_mcs": 6,
+     "tanimoto": 0.15
+    }
+   ]
+  },
+  {
+   "entry": "7H26",
+   "n_heavy": 14,
+   "picks": [
+    {
+     "template": "7IAP",
+     "n_mcs": 10,
+     "tanimoto": 0.183
+    },
+    {
+     "template": "7IAZ",
+     "n_mcs": 7,
+     "tanimoto": 0.188
+    },
+    {
+     "template": "7H23",
+     "n_mcs": 7,
+     "tanimoto": 0.184
+    },
+    {
+     "template": "7I1Q",
+     "n_mcs": 7,
+     "tanimoto": 0.175
+    },
+    {
+     "template": "7HP6",
+     "n_mcs": 7,
+     "tanimoto": 0.19
+    }
+   ]
+  },
+  {
+   "entry": "7H27",
+   "n_heavy": 10,
+   "picks": [
+    {
+     "template": "7HPC",
+     "n_mcs": 6,
+     "tanimoto": 0.203
+    },
+    {
+     "template": "7H2D",
+     "n_mcs": 5,
+     "tanimoto": 0.178
+    },
+    {
+     "template": "7IB1",
+     "n_mcs": 5,
+     "tanimoto": 0.17
+    },
+    {
+     "template": "7H2L",
+     "n_mcs": 5,
+     "tanimoto": 0.16
+    },
+    {
+     "template": "7H1J",
+     "n_mcs": 5,
+     "tanimoto": 0.157
+    }
+   ]
+  },
+  {
+   "entry": "7H28",
+   "n_heavy": 12,
+   "picks": [
+    {
+     "template": "7I1K",
+     "n_mcs": 11,
+     "tanimoto": 0.171
+    },
+    {
+     "template": "7I1O",
+     "n_mcs": 10,
+     "tanimoto": 0.289
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 10,
+     "tanimoto": 0.225
+    },
+    {
+     "template": "7I1V",
+     "n_mcs": 10,
+     "tanimoto": 0.286
+    },
+    {
+     "template": "7H2A",
+     "n_mcs": 10,
+     "tanimoto": 0.25
+    }
+   ]
+  },
+  {
+   "entry": "7H29",
+   "n_heavy": 13,
+   "picks": [
+    {
+     "template": "7H1H",
+     "n_mcs": 9,
+     "tanimoto": 0.191
+    },
+    {
+     "template": "7H2A",
+     "n_mcs": 9,
+     "tanimoto": 0.174
+    },
+    {
+     "template": "7H1P",
+     "n_mcs": 9,
+     "tanimoto": 0.17
+    },
+    {
+     "template": "7IA0",
+     "n_mcs": 9,
+     "tanimoto": 0.34
+    },
+    {
+     "template": "7HOW",
+     "n_mcs": 9,
+     "tanimoto": 0.137
+    }
+   ]
+  },
+  {
+   "entry": "7H2A",
+   "n_heavy": 14,
+   "picks": [
+    {
+     "template": "7H28",
+     "n_mcs": 10,
+     "tanimoto": 0.25
+    },
+    {
+     "template": "7I1O",
+     "n_mcs": 10,
+     "tanimoto": 0.244
+    },
+    {
+     "template": "7H1P",
+     "n_mcs": 10,
+     "tanimoto": 0.205
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 10,
+     "tanimoto": 0.186
+    },
+    {
+     "template": "7I1N",
+     "n_mcs": 10,
+     "tanimoto": 0.277
+    }
+   ]
+  },
+  {
+   "entry": "7H2C",
+   "n_heavy": 15,
+   "picks": [
+    {
+     "template": "7H22",
+     "n_mcs": 6,
+     "tanimoto": 0.22
+    },
+    {
+     "template": "7H1X",
+     "n_mcs": 6,
+     "tanimoto": 0.16
+    },
+    {
+     "template": "5H4I",
+     "n_mcs": 6,
+     "tanimoto": 0.137
+    },
+    {
+     "template": "7HOV",
+     "n_mcs": 6,
+     "tanimoto": 0.115
+    },
+    {
+     "template": "7H2A",
+     "n_mcs": 5,
+     "tanimoto": 0.224
+    }
+   ]
+  },
+  {
+   "entry": "7H2D",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "7HPF",
+     "n_mcs": 9,
+     "tanimoto": 0.213
+    },
+    {
+     "template": "7HPC",
+     "n_mcs": 9,
+     "tanimoto": 0.246
+    },
+    {
+     "template": "7HOM",
+     "n_mcs": 7,
+     "tanimoto": 0.17
+    },
+    {
+     "template": "7H27",
+     "n_mcs": 5,
+     "tanimoto": 0.178
+    },
+    {
+     "template": "7IA4",
+     "n_mcs": 5,
+     "tanimoto": 0.15
+    }
+   ]
+  },
+  {
+   "entry": "7H2G",
+   "n_heavy": 15,
+   "picks": [
+    {
+     "template": "7H1L",
+     "n_mcs": 12,
+     "tanimoto": 0.179
+    },
+    {
+     "template": "7I9S",
+     "n_mcs": 9,
+     "tanimoto": 0.206
+    },
+    {
+     "template": "7ZQ1",
+     "n_mcs": 9,
+     "tanimoto": 0.177
+    },
+    {
+     "template": "7ZUM",
+     "n_mcs": 9,
+     "tanimoto": 0.17
+    },
+    {
+     "template": "7HOM",
+     "n_mcs": 7,
+     "tanimoto": 0.302
+    }
+   ]
+  },
+  {
+   "entry": "7H2H",
+   "n_heavy": 12,
+   "picks": [
+    {
+     "template": "7IAH",
+     "n_mcs": 4,
+     "tanimoto": 0.106
+    },
+    {
+     "template": "7I9Q",
+     "n_mcs": 4,
+     "tanimoto": 0.103
+    },
+    {
+     "template": "7IAU",
+     "n_mcs": 3,
+     "tanimoto": 0.106
+    },
+    {
+     "template": "7IAX",
+     "n_mcs": 3,
+     "tanimoto": 0.111
+    },
+    {
+     "template": "7VLH",
+     "n_mcs": 3,
+     "tanimoto": 0.127
+    }
+   ]
+  },
+  {
+   "entry": "7H2J",
+   "n_heavy": 15,
+   "picks": [
+    {
+     "template": "7H2N",
+     "n_mcs": 6,
+     "tanimoto": 0.113
+    },
+    {
+     "template": "7HP5",
+     "n_mcs": 6,
+     "tanimoto": 0.174
+    },
+    {
+     "template": "7HP7",
+     "n_mcs": 6,
+     "tanimoto": 0.127
+    },
+    {
+     "template": "7HPH",
+     "n_mcs": 6,
+     "tanimoto": 0.122
+    },
+    {
+     "template": "9QS2",
+     "n_mcs": 4,
+     "tanimoto": 0.118
+    }
+   ]
+  },
+  {
+   "entry": "7H2K",
+   "n_heavy": 14,
+   "picks": [
+    {
+     "template": "7H2L",
+     "n_mcs": 11,
+     "tanimoto": 0.17
+    },
+    {
+     "template": "7IAU",
+     "n_mcs": 8,
+     "tanimoto": 0.17
+    },
+    {
+     "template": "7IB7",
+     "n_mcs": 8,
+     "tanimoto": 0.191
+    },
+    {
+     "template": "7I1Q",
+     "n_mcs": 8,
+     "tanimoto": 0.304
+    },
+    {
+     "template": "7IA3",
+     "n_mcs": 8,
+     "tanimoto": 0.197
+    }
+   ]
+  },
+  {
+   "entry": "7H2L",
+   "n_heavy": 14,
+   "picks": [
+    {
+     "template": "7H2K",
+     "n_mcs": 11,
+     "tanimoto": 0.17
+    },
+    {
+     "template": "7IB7",
+     "n_mcs": 8,
+     "tanimoto": 0.167
+    },
+    {
+     "template": "7H1L",
+     "n_mcs": 7,
+     "tanimoto": 0.164
+    },
+    {
+     "template": "7HOL",
+     "n_mcs": 7,
+     "tanimoto": 0.19
+    },
+    {
+     "template": "9RGG",
+     "n_mcs": 7,
+     "tanimoto": 0.172
+    }
+   ]
+  },
+  {
+   "entry": "7H2N",
+   "n_heavy": 14,
+   "picks": [
+    {
+     "template": "7HP5",
+     "n_mcs": 14,
+     "tanimoto": 0.48
+    },
+    {
+     "template": "7HP7",
+     "n_mcs": 14,
+     "tanimoto": 0.414
+    },
+    {
+     "template": "7HPH",
+     "n_mcs": 14,
+     "tanimoto": 0.551
+    },
+    {
+     "template": "7H1S",
+     "n_mcs": 7,
+     "tanimoto": 0.386
+    },
+    {
+     "template": "7H1P",
+     "n_mcs": 7,
+     "tanimoto": 0.318
+    }
+   ]
+  },
+  {
+   "entry": "7H2O",
+   "n_heavy": 12,
+   "picks": [
+    {
+     "template": "7H1T",
+     "n_mcs": 9,
+     "tanimoto": 0.471
+    },
+    {
+     "template": "7H28",
+     "n_mcs": 6,
+     "tanimoto": 0.209
+    },
+    {
+     "template": "9QSP",
+     "n_mcs": 6,
+     "tanimoto": 0.205
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 6,
+     "tanimoto": 0.152
+    },
+    {
+     "template": "7H1R",
+     "n_mcs": 6,
+     "tanimoto": 0.152
+    }
+   ]
+  },
+  {
+   "entry": "7H2Q",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "7H2N",
+     "n_mcs": 6,
+     "tanimoto": 0.209
+    },
+    {
+     "template": "7H1P",
+     "n_mcs": 6,
+     "tanimoto": 0.263
+    },
+    {
+     "template": "7H1S",
+     "n_mcs": 6,
+     "tanimoto": 0.186
+    },
+    {
+     "template": "7HP5",
+     "n_mcs": 6,
+     "tanimoto": 0.164
+    },
+    {
+     "template": "7HP7",
+     "n_mcs": 6,
+     "tanimoto": 0.143
+    }
+   ]
+  },
+  {
+   "entry": "7H2R",
+   "n_heavy": 16,
+   "picks": [
+    {
+     "template": "7I1L",
+     "n_mcs": 10,
+     "tanimoto": 0.231
+    },
+    {
+     "template": "7I22",
+     "n_mcs": 10,
+     "tanimoto": 0.212
+    },
+    {
+     "template": "7IA4",
+     "n_mcs": 9,
+     "tanimoto": 0.217
+    },
+    {
+     "template": "7I1Y",
+     "n_mcs": 9,
+     "tanimoto": 0.21
+    },
+    {
+     "template": "7IA6",
+     "n_mcs": 9,
+     "tanimoto": 0.309
+    }
+   ]
+  },
+  {
+   "entry": "7HOJ",
+   "n_heavy": 8,
+   "picks": [
+    {
+     "template": "7H21",
+     "n_mcs": 7,
+     "tanimoto": 0.464
+    },
+    {
+     "template": "7H1Y",
+     "n_mcs": 7,
+     "tanimoto": 0.276
+    },
+    {
+     "template": "7IAZ",
+     "n_mcs": 7,
+     "tanimoto": 0.128
+    },
+    {
+     "template": "7H1T",
+     "n_mcs": 6,
+     "tanimoto": 0.108
+    },
+    {
+     "template": "7I1V",
+     "n_mcs": 6,
+     "tanimoto": 0.111
+    }
+   ]
+  },
+  {
+   "entry": "7HOK",
+   "n_heavy": 15,
+   "picks": [
+    {
+     "template": "7H1V",
+     "n_mcs": 7,
+     "tanimoto": 0.391
+    },
+    {
+     "template": "7HPH",
+     "n_mcs": 7,
+     "tanimoto": 0.239
+    },
+    {
+     "template": "9QS2",
+     "n_mcs": 6,
+     "tanimoto": 0.226
+    },
+    {
+     "template": "7H1S",
+     "n_mcs": 6,
+     "tanimoto": 0.214
+    },
+    {
+     "template": "7H2A",
+     "n_mcs": 6,
+     "tanimoto": 0.164
+    }
+   ]
+  },
+  {
+   "entry": "7HOL",
+   "n_heavy": 18,
+   "picks": [
+    {
+     "template": "7I1L",
+     "n_mcs": 11,
+     "tanimoto": 0.241
+    },
+    {
+     "template": "7HP6",
+     "n_mcs": 10,
+     "tanimoto": 0.286
+    },
+    {
+     "template": "7IA1",
+     "n_mcs": 10,
+     "tanimoto": 0.209
+    },
+    {
+     "template": "7IA4",
+     "n_mcs": 10,
+     "tanimoto": 0.209
+    },
+    {
+     "template": "7IA8",
+     "n_mcs": 10,
+     "tanimoto": 0.235
+    }
+   ]
+  },
+  {
+   "entry": "7HOM",
+   "n_heavy": 16,
+   "picks": [
+    {
+     "template": "7HPF",
+     "n_mcs": 12,
+     "tanimoto": 0.292
+    },
+    {
+     "template": "7HPC",
+     "n_mcs": 12,
+     "tanimoto": 0.284
+    },
+    {
+     "template": "7H1L",
+     "n_mcs": 7,
+     "tanimoto": 0.15
+    },
+    {
+     "template": "7H2G",
+     "n_mcs": 7,
+     "tanimoto": 0.302
+    },
+    {
+     "template": "7H2D",
+     "n_mcs": 7,
+     "tanimoto": 0.17
+    }
+   ]
+  },
+  {
+   "entry": "7HOO",
+   "n_heavy": 23,
+   "picks": [
+    {
+     "template": "7HOX",
+     "n_mcs": 21,
+     "tanimoto": 0.673
+    },
+    {
+     "template": "7HOU",
+     "n_mcs": 21,
+     "tanimoto": 0.621
+    },
+    {
+     "template": "7HP4",
+     "n_mcs": 21,
+     "tanimoto": 0.596
+    },
+    {
+     "template": "7HOR",
+     "n_mcs": 16,
+     "tanimoto": 0.667
+    },
+    {
+     "template": "7HP1",
+     "n_mcs": 16,
+     "tanimoto": 0.63
+    }
+   ]
+  },
+  {
+   "entry": "7HOR",
+   "n_heavy": 23,
+   "picks": [
+    {
+     "template": "7HOQ",
+     "n_mcs": 21,
+     "tanimoto": 0.737
+    },
+    {
+     "template": "7HOX",
+     "n_mcs": 16,
+     "tanimoto": 0.755
+    },
+    {
+     "template": "7HOO",
+     "n_mcs": 16,
+     "tanimoto": 0.667
+    },
+    {
+     "template": "7HP4",
+     "n_mcs": 16,
+     "tanimoto": 0.614
+    },
+    {
+     "template": "7HOU",
+     "n_mcs": 16,
+     "tanimoto": 0.61
+    }
+   ]
+  },
+  {
+   "entry": "7HOU",
+   "n_heavy": 23,
+   "picks": [
+    {
+     "template": "7HP4",
+     "n_mcs": 21,
+     "tanimoto": 0.655
+    },
+    {
+     "template": "7HOX",
+     "n_mcs": 21,
+     "tanimoto": 0.643
+    },
+    {
+     "template": "7HOO",
+     "n_mcs": 21,
+     "tanimoto": 0.621
+    },
+    {
+     "template": "7HOR",
+     "n_mcs": 16,
+     "tanimoto": 0.61
+    },
+    {
+     "template": "7HP1",
+     "n_mcs": 16,
+     "tanimoto": 0.725
+    }
+   ]
+  },
+  {
+   "entry": "7HOX",
+   "n_heavy": 23,
+   "picks": [
+    {
+     "template": "7HP4",
+     "n_mcs": 21,
+     "tanimoto": 0.712
+    },
+    {
+     "template": "7HOO",
+     "n_mcs": 21,
+     "tanimoto": 0.673
+    },
+    {
+     "template": "7HOU",
+     "n_mcs": 21,
+     "tanimoto": 0.643
+    },
+    {
+     "template": "7HOR",
+     "n_mcs": 16,
+     "tanimoto": 0.755
+    },
+    {
+     "template": "7HP1",
+     "n_mcs": 16,
+     "tanimoto": 0.72
+    }
+   ]
+  },
+  {
+   "entry": "7HP1",
+   "n_heavy": 22,
+   "picks": [
+    {
+     "template": "7HP4",
+     "n_mcs": 16,
+     "tanimoto": 0.735
+    },
+    {
+     "template": "7HOU",
+     "n_mcs": 16,
+     "tanimoto": 0.725
+    },
+    {
+     "template": "7HOX",
+     "n_mcs": 16,
+     "tanimoto": 0.72
+    },
+    {
+     "template": "7HOR",
+     "n_mcs": 16,
+     "tanimoto": 0.648
+    },
+    {
+     "template": "7HOO",
+     "n_mcs": 16,
+     "tanimoto": 0.63
+    }
+   ]
+  },
+  {
+   "entry": "7HP4",
+   "n_heavy": 23,
+   "picks": [
+    {
+     "template": "7HOX",
+     "n_mcs": 21,
+     "tanimoto": 0.712
+    },
+    {
+     "template": "7HOU",
+     "n_mcs": 21,
+     "tanimoto": 0.655
+    },
+    {
+     "template": "7HOO",
+     "n_mcs": 21,
+     "tanimoto": 0.596
+    },
+    {
+     "template": "7HOR",
+     "n_mcs": 16,
+     "tanimoto": 0.614
+    },
+    {
+     "template": "7HP1",
+     "n_mcs": 16,
+     "tanimoto": 0.735
+    }
+   ]
+  },
+  {
+   "entry": "7HP7",
+   "n_heavy": 26,
+   "picks": [
+    {
+     "template": "7HP5",
+     "n_mcs": 17,
+     "tanimoto": 0.593
+    },
+    {
+     "template": "7HPH",
+     "n_mcs": 15,
+     "tanimoto": 0.477
+    },
+    {
+     "template": "7H2N",
+     "n_mcs": 14,
+     "tanimoto": 0.414
+    },
+    {
+     "template": "7HOW",
+     "n_mcs": 7,
+     "tanimoto": 0.191
+    },
+    {
+     "template": "7H1S",
+     "n_mcs": 7,
+     "tanimoto": 0.209
+    }
+   ]
+  },
+  {
+   "entry": "7I1K",
+   "n_heavy": 12,
+   "picks": [
+    {
+     "template": "7H28",
+     "n_mcs": 11,
+     "tanimoto": 0.171
+    },
+    {
+     "template": "7I1O",
+     "n_mcs": 10,
+     "tanimoto": 0.361
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 10,
+     "tanimoto": 0.225
+    },
+    {
+     "template": "7I1V",
+     "n_mcs": 10,
+     "tanimoto": 0.25
+    },
+    {
+     "template": "7I1M",
+     "n_mcs": 10,
+     "tanimoto": 0.3
+    }
+   ]
+  },
+  {
+   "entry": "7I1N",
+   "n_heavy": 17,
+   "picks": [
+    {
+     "template": "7I1P",
+     "n_mcs": 11,
+     "tanimoto": 0.246
+    },
+    {
+     "template": "7I1Q",
+     "n_mcs": 11,
+     "tanimoto": 0.169
+    },
+    {
+     "template": "7I20",
+     "n_mcs": 11,
+     "tanimoto": 0.155
+    },
+    {
+     "template": "7H1S",
+     "n_mcs": 10,
+     "tanimoto": 0.208
+    },
+    {
+     "template": "7I1S",
+     "n_mcs": 10,
+     "tanimoto": 0.22
+    }
+   ]
+  },
+  {
+   "entry": "7I1O",
+   "n_heavy": 12,
+   "picks": [
+    {
+     "template": "7I1M",
+     "n_mcs": 12,
+     "tanimoto": 0.325
+    },
+    {
+     "template": "7I1Q",
+     "n_mcs": 11,
+     "tanimoto": 0.218
+    },
+    {
+     "template": "7I1K",
+     "n_mcs": 10,
+     "tanimoto": 0.361
+    },
+    {
+     "template": "7H28",
+     "n_mcs": 10,
+     "tanimoto": 0.289
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 10,
+     "tanimoto": 0.163
+    }
+   ]
+  },
+  {
+   "entry": "7I1P",
+   "n_heavy": 17,
+   "picks": [
+    {
+     "template": "7I20",
+     "n_mcs": 12,
+     "tanimoto": 0.328
+    },
+    {
+     "template": "7I21",
+     "n_mcs": 12,
+     "tanimoto": 0.318
+    },
+    {
+     "template": "7I1Z",
+     "n_mcs": 12,
+     "tanimoto": 0.304
+    },
+    {
+     "template": "7I1N",
+     "n_mcs": 11,
+     "tanimoto": 0.246
+    },
+    {
+     "template": "7I1Q",
+     "n_mcs": 11,
+     "tanimoto": 0.295
+    }
+   ]
+  },
+  {
+   "entry": "7I1Q",
+   "n_heavy": 18,
+   "picks": [
+    {
+     "template": "7I1P",
+     "n_mcs": 11,
+     "tanimoto": 0.295
+    },
+    {
+     "template": "7I20",
+     "n_mcs": 11,
+     "tanimoto": 0.233
+    },
+    {
+     "template": "7I21",
+     "n_mcs": 11,
+     "tanimoto": 0.211
+    },
+    {
+     "template": "7I1O",
+     "n_mcs": 11,
+     "tanimoto": 0.218
+    },
+    {
+     "template": "7I1Z",
+     "n_mcs": 11,
+     "tanimoto": 0.234
+    }
+   ]
+  },
+  {
+   "entry": "7I1V",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "7I1Y",
+     "n_mcs": 11,
+     "tanimoto": 0.158
+    },
+    {
+     "template": "7I1W",
+     "n_mcs": 11,
+     "tanimoto": 0.155
+    },
+    {
+     "template": "7H28",
+     "n_mcs": 10,
+     "tanimoto": 0.286
+    },
+    {
+     "template": "7I1O",
+     "n_mcs": 10,
+     "tanimoto": 0.278
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 10,
+     "tanimoto": 0.278
+    }
+   ]
+  },
+  {
+   "entry": "7I9P",
+   "n_heavy": 23,
+   "picks": [
+    {
+     "template": "7IAD",
+     "n_mcs": 16,
+     "tanimoto": 0.25
+    },
+    {
+     "template": "7I9V",
+     "n_mcs": 16,
+     "tanimoto": 0.232
+    },
+    {
+     "template": "7IAM",
+     "n_mcs": 16,
+     "tanimoto": 0.231
+    },
+    {
+     "template": "7IAB",
+     "n_mcs": 16,
+     "tanimoto": 0.228
+    },
+    {
+     "template": "7IA3",
+     "n_mcs": 16,
+     "tanimoto": 0.25
+    }
+   ]
+  },
+  {
+   "entry": "7IAQ",
+   "n_heavy": 13,
+   "picks": [
+    {
+     "template": "7H2F",
+     "n_mcs": 6,
+     "tanimoto": 0.167
+    },
+    {
+     "template": "7H1L",
+     "n_mcs": 6,
+     "tanimoto": 0.13
+    },
+    {
+     "template": "7HOM",
+     "n_mcs": 6,
+     "tanimoto": 0.103
+    },
+    {
+     "template": "7I1S",
+     "n_mcs": 6,
+     "tanimoto": 0.119
+    },
+    {
+     "template": "7HPF",
+     "n_mcs": 6,
+     "tanimoto": 0.101
+    }
+   ]
+  },
+  {
+   "entry": "7IAR",
+   "n_heavy": 9,
+   "picks": [
+    {
+     "template": "7IB1",
+     "n_mcs": 6,
+     "tanimoto": 0.195
+    },
+    {
+     "template": "7H1Q",
+     "n_mcs": 5,
+     "tanimoto": 0.146
+    },
+    {
+     "template": "7H1W",
+     "n_mcs": 5,
+     "tanimoto": 0.178
+    },
+    {
+     "template": "9RGF",
+     "n_mcs": 5,
+     "tanimoto": 0.131
+    },
+    {
+     "template": "7IAU",
+     "n_mcs": 4,
+     "tanimoto": 0.154
+    }
+   ]
+  },
+  {
+   "entry": "7IAS",
+   "n_heavy": 9,
+   "picks": [
+    {
+     "template": "9RGF",
+     "n_mcs": 9,
+     "tanimoto": 0.302
+    },
+    {
+     "template": "7IAZ",
+     "n_mcs": 4,
+     "tanimoto": 0.211
+    },
+    {
+     "template": "7H2D",
+     "n_mcs": 4,
+     "tanimoto": 0.205
+    },
+    {
+     "template": "7IB1",
+     "n_mcs": 4,
+     "tanimoto": 0.167
+    },
+    {
+     "template": "7H1J",
+     "n_mcs": 4,
+     "tanimoto": 0.152
+    }
+   ]
+  },
+  {
+   "entry": "7IAT",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "7IB7",
+     "n_mcs": 6,
+     "tanimoto": 0.27
+    },
+    {
+     "template": "7H25",
+     "n_mcs": 6,
+     "tanimoto": 0.15
+    },
+    {
+     "template": "7H1I",
+     "n_mcs": 6,
+     "tanimoto": 0.14
+    },
+    {
+     "template": "7H2A",
+     "n_mcs": 6,
+     "tanimoto": 0.143
+    },
+    {
+     "template": "7H1N",
+     "n_mcs": 6,
+     "tanimoto": 0.233
+    }
+   ]
+  },
+  {
+   "entry": "7IAU",
+   "n_heavy": 12,
+   "picks": [
+    {
+     "template": "7HPA",
+     "n_mcs": 11,
+     "tanimoto": 0.123
+    },
+    {
+     "template": "7IAG",
+     "n_mcs": 10,
+     "tanimoto": 0.11
+    },
+    {
+     "template": "7IA3",
+     "n_mcs": 9,
+     "tanimoto": 0.138
+    },
+    {
+     "template": "7I9L",
+     "n_mcs": 9,
+     "tanimoto": 0.143
+    },
+    {
+     "template": "7H2K",
+     "n_mcs": 8,
+     "tanimoto": 0.17
+    }
+   ]
+  },
+  {
+   "entry": "7IAV",
+   "n_heavy": 8,
+   "picks": [
+    {
+     "template": "7H23",
+     "n_mcs": 3,
+     "tanimoto": 0.128
+    },
+    {
+     "template": "7H28",
+     "n_mcs": 3,
+     "tanimoto": 0.167
+    },
+    {
+     "template": "9QSP",
+     "n_mcs": 3,
+     "tanimoto": 0.103
+    },
+    {
+     "template": "7H1I",
+     "n_mcs": 3,
+     "tanimoto": 0.098
+    },
+    {
+     "template": "7HOL",
+     "n_mcs": 3,
+     "tanimoto": 0.098
+    }
+   ]
+  },
+  {
+   "entry": "7IAW",
+   "n_heavy": 12,
+   "picks": [
+    {
+     "template": "9RGG",
+     "n_mcs": 12,
+     "tanimoto": 0.232
+    },
+    {
+     "template": "7I1P",
+     "n_mcs": 11,
+     "tanimoto": 0.192
+    },
+    {
+     "template": "7H28",
+     "n_mcs": 10,
+     "tanimoto": 0.225
+    },
+    {
+     "template": "7I1K",
+     "n_mcs": 10,
+     "tanimoto": 0.225
+    },
+    {
+     "template": "7I1V",
+     "n_mcs": 10,
+     "tanimoto": 0.278
+    }
+   ]
+  },
+  {
+   "entry": "7IAX",
+   "n_heavy": 10,
+   "picks": [
+    {
+     "template": "7H1M",
+     "n_mcs": 6,
+     "tanimoto": 0.167
+    },
+    {
+     "template": "7IAR",
+     "n_mcs": 4,
+     "tanimoto": 0.103
+    },
+    {
+     "template": "7HPA",
+     "n_mcs": 4,
+     "tanimoto": 0.107
+    },
+    {
+     "template": "7I9U",
+     "n_mcs": 4,
+     "tanimoto": 0.101
+    },
+    {
+     "template": "7ZW5",
+     "n_mcs": 4,
+     "tanimoto": 0.107
+    }
+   ]
+  },
+  {
+   "entry": "7IAZ",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "7IA1",
+     "n_mcs": 9,
+     "tanimoto": 0.153
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 8,
+     "tanimoto": 0.163
+    },
+    {
+     "template": "7I1Q",
+     "n_mcs": 8,
+     "tanimoto": 0.196
+    },
+    {
+     "template": "7H23",
+     "n_mcs": 7,
+     "tanimoto": 0.159
+    },
+    {
+     "template": "7H26",
+     "n_mcs": 7,
+     "tanimoto": 0.188
+    }
+   ]
+  },
+  {
+   "entry": "7IB1",
+   "n_heavy": 11,
+   "picks": [
+    {
+     "template": "7IAI",
+     "n_mcs": 8,
+     "tanimoto": 0.18
+    },
+    {
+     "template": "7IAR",
+     "n_mcs": 6,
+     "tanimoto": 0.195
+    },
+    {
+     "template": "7H1J",
+     "n_mcs": 6,
+     "tanimoto": 0.2
+    },
+    {
+     "template": "9RGF",
+     "n_mcs": 6,
+     "tanimoto": 0.206
+    },
+    {
+     "template": "5H6V",
+     "n_mcs": 6,
+     "tanimoto": 0.164
+    }
+   ]
+  },
+  {
+   "entry": "7VXX",
+   "n_heavy": 10,
+   "picks": [
+    {
+     "template": "7H1J",
+     "n_mcs": 8,
+     "tanimoto": 0.114
+    },
+    {
+     "template": "7I1L",
+     "n_mcs": 8,
+     "tanimoto": 0.214
+    },
+    {
+     "template": "7IA3",
+     "n_mcs": 8,
+     "tanimoto": 0.113
+    },
+    {
+     "template": "7IA0",
+     "n_mcs": 8,
+     "tanimoto": 0.111
+    },
+    {
+     "template": "7IAK",
+     "n_mcs": 8,
+     "tanimoto": 0.111
+    }
+   ]
+  },
+  {
+   "entry": "9RGF",
+   "n_heavy": 21,
+   "picks": [
+    {
+     "template": "7H1W",
+     "n_mcs": 13,
+     "tanimoto": 0.509
+    },
+    {
+     "template": "7IAS",
+     "n_mcs": 9,
+     "tanimoto": 0.302
+    },
+    {
+     "template": "7HPA",
+     "n_mcs": 7,
+     "tanimoto": 0.222
+    },
+    {
+     "template": "7IAG",
+     "n_mcs": 6,
+     "tanimoto": 0.167
+    },
+    {
+     "template": "7IAF",
+     "n_mcs": 6,
+     "tanimoto": 0.193
+    }
+   ]
+  },
+  {
+   "entry": "9RGG",
+   "n_heavy": 24,
+   "picks": [
+    {
+     "template": "7IAH",
+     "n_mcs": 12,
+     "tanimoto": 0.156
+    },
+    {
+     "template": "7IAW",
+     "n_mcs": 12,
+     "tanimoto": 0.232
+    },
+    {
+     "template": "7I22",
+     "n_mcs": 10,
+     "tanimoto": 0.133
+    },
+    {
+     "template": "7I1W",
+     "n_mcs": 10,
+     "tanimoto": 0.139
+    },
+    {
+     "template": "7I1T",
+     "n_mcs": 10,
+     "tanimoto": 0.141
+    }
+   ]
+  }
+ ]
+}

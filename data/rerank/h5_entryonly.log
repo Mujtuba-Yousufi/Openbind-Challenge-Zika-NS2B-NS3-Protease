@@ -1,0 +1,27 @@
+H1/H2 holdout: entry only;  decoys: translate 2.0 A, rotate 90 and 180 deg about the centroid
+field: 177 ligands; profiles: (177, 8)
+  40/177
+  80/177
+  120/177
+  160/177
+
+field entries excluded per query: median 1 of 177 (max 1)
+
+     score  true median  vs translate   vs rot90  vs rot180  H1
+       cov        1.000         76.8%      97.2%      89.8%  FAIL  (n=177)
+       occ        3.629        100.0%     100.0%     100.0%  PASS  (n=177)
+       con        0.900        100.0%     100.0%      99.4%  PASS  (n=177)
+ cov_typed        1.000         89.3%      98.3%      93.2%  FAIL  (n=177)
+       cfp       -0.448         99.4%      98.9%      98.3%  PASS  (n=177)
+       cfd       -0.288        100.0%     100.0%      97.7%  PASS  (n=177)
+       cfs       -0.233        100.0%     100.0%      97.2%  PASS  (n=177)
+
+         cov true - translated: median +0.111, 10th +0.000
+         occ true - translated: median +1.497, 10th +0.778
+         con true - translated: median +1.413, 10th +0.696
+   cov_typed true - translated: median +0.182, 10th +0.000
+         cfp true - translated: median +1.276, 10th +0.831
+         cfd true - translated: median +2.612, 10th +1.516
+         cfs true - translated: median +2.897, 10th +1.758
+
+H1 survivors (entry only): ['occ', 'con', 'cfp', 'cfd', 'cfs']

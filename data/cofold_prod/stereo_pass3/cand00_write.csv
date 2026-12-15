@@ -1,0 +1,2 @@
+name,rmsd,method,source,pdb
+blind_challenge_186,3.516,pass3_anchor_arm_k1.0,data/cofold_prod/submission_stereo/blind_challenge_186.pdb,data\cofold_prod\stereo_pass3\cand00\blind_challenge_186.pdb

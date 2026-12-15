@@ -1,0 +1,53 @@
+name,ha,group,shipped_d_core,shipped_frac,template,analogues,n_extra,extra,eligible,tier,why
+blind_challenge_015,12,2025-02-26,8.814,0.583,7HP9_A1BGP,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_025,15,2025-02-26,2.096,0.733,7HOM_A1BGH,7HOM;7HPF;7HPC,7,2:143;1:40;1:39;2:42;2:66;2:142;1:38,1,T2,ok
+blind_challenge_026,9,2025-02-26,4.853,0.778,7HP1_A1BG8,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_027,12,2025-04-23,2.606,0.833,7IA5_A1B8M,7IA5,5,2:121;2:142;2:141;2:152;2:120,1,T2,ok
+blind_challenge_028,11,2024-05-08,3.717,0.909,7H1H_NZ1,7H1H;7H29,5,2:121;2:141;2:152;2:123;2:122,1,T1,ok
+blind_challenge_029,10,2024-05-08,3.761,1.0,7H1H_NZ1,7H1H;7H29,5,2:121;2:141;2:152;2:123;2:122,1,T1,ok
+blind_challenge_030,11,2025-04-23,2.525,1.0,7IAM_A1B8Z,7IAM,4,2:142;2:152;2:121;2:123,1,T2,ok
+blind_challenge_034,11,2025-03-05,2.129,0.818,7I20_A1BXR,7HPA;7I20;7I21,6,2:152;2:142;2:121;2:144;2:143;2:141,1,T2,ok
+blind_challenge_040,12,2025-04-23,3.331,0.917,7IAM_A1B8Z,7IAM,4,2:142;2:152;2:121;2:123,1,T1,ok
+blind_challenge_043,11,2024-05-08,3.827,0.909,7H1H_NZ1,7H1H;7H29;7IA0,6,2:121;2:142;2:141;2:152;2:122;2:123,1,T1,ok
+blind_challenge_044,11,2024-05-08,4.445,0.545,7H1U_A1AJR,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_045,11,2025-03-05,2.398,1.0,7I1V_A1BXN,7IAW;7I1V;7I1K,6,2:121;2:142;2:152;2:120;2:123;2:141,1,T2,ok
+blind_challenge_047,11,2024-05-08,4.133,0.909,7H29_Z2F,7H29;7H1P;7H2A,4,2:42;2:142;2:123;2:152,1,T1,ok
+blind_challenge_048,10,2025-03-05,3.243,0.6,7I1N_A1BXG,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_049,12,2025-02-26,4.472,0.5,7HOU_A1BG3,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_086,26,2025-02-26,6.679,0.577,7HP5_A1BHA,7HP5;7HPH;7HP7,6,2:120;2:121;2:152;2:142;2:42;2:123,0,,shipped frac_measured 0.577 < 0.6
+blind_challenge_087,22,2025-02-26,2.159,0.682,7HP5_A1BHA,7HP5;7HPH;7HP7,6,2:120;2:121;2:42;2:142;2:152;2:123,1,T2,ok
+blind_challenge_089,24,2025-02-26,4.285,0.708,7HP5_A1BHA,7HP5;7HPH;7HP7,6,2:120;2:121;2:152;2:142;2:42;2:123,1,T1,ok
+blind_challenge_090,25,2025-02-26,4.279,0.68,7HP5_A1BHA,7HP5;7HPH;7HP7,6,2:120;2:121;2:152;2:142;2:42;2:123,1,T1,ok
+blind_challenge_091,23,2025-02-26,6.898,0.652,7HP5_A1BHA,7HP5;7HPH;7HP7,6,2:120;2:121;2:42;2:142;2:152;2:123,1,T1,ok
+blind_challenge_092,24,2025-02-26,6.405,0.375,7HPG_A1BGT,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_093,22,2025-02-26,5.669,0.318,7HPG_A1BGT,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_094,25,2025-03-05,5.082,0.32,7I1Z_A1BXQ,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_100,25,2025-02-26,4.212,0.68,7HP5_A1BHA,7HP5;7HPH;7HP7,6,2:120;2:121;2:152;2:142;2:42;2:123,1,T1,ok
+blind_challenge_101,27,2025-03-05,4.52,0.296,7I1Z_A1BXQ,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_102,25,2025-03-05,4.829,0.32,7I1Z_A1BXQ,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_111,23,2025-03-05,5.063,0.391,7I1Z_A1BXQ,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_112,21,2025-03-05,3.855,0.619,7I1Z_A1BXQ,7I1Z,4,1:40;2:143;2:123;2:42,1,T1,ok
+blind_challenge_140,25,2025-03-05,2.231,0.4,7I1T_A1BXM,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_239,21,2025-02-26,8.308,0.905,7HP2_A1BHC,7I9J;7I9P;7I9K,7,2:142;2:121;2:141;2:143;2:42;2:152;2:66,1,T1,ok
+blind_challenge_247,22,2025-02-26,8.385,0.909,7HP2_A1BHC,7I9J;7I9P;7I9K,7,2:142;2:121;2:141;2:143;2:42;2:152;2:66,1,T1,ok
+blind_challenge_319,10,2024-05-08,3.489,0.6,7H1X_T6R,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_320,16,2025-03-05,2.677,0.438,7I1L_A1BXE,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_321,11,2025-02-26,8.021,0.909,7HP6_A1BG5,7HP6,5,2:143;2:142;2:42;2:66;1:40,1,T1,ok
+blind_challenge_322,14,2025-02-26,5.203,0.857,7HPA_A1BGQ,7I1L;7HPD;7HPE,5,2:142;2:121;2:152;2:42;2:123,1,T1,ok
+blind_challenge_327,12,2025-03-05,3.73,0.583,7I1V_A1BXN,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_328,11,2024-05-08,3.76,0.909,7H1H_NZ1,7H1H;7H29,5,2:121;2:141;2:152;2:123;2:122,1,T1,ok
+blind_challenge_331,15,2024-05-08,2.493,0.733,7H1X_T6R,5H4I;7H1X;7H1I,7,2:121;2:120;2:152;2:142;2:141;2:122;2:123,1,T2,ok
+blind_challenge_333,15,2024-05-08,4.957,0.667,7H2R_GWA,7H2R;7I1L;7I9J,4,2:142;2:143;2:42;2:152,1,T1,ok
+blind_challenge_334,12,2024-05-08,4.034,0.833,7H29_Z2F,7H29;7H1P;7H2A,4,2:42;2:142;2:123;2:152,1,T1,ok
+blind_challenge_335,13,2024-05-08,2.41,0.846,7H1X_T6R,5H4I;7H1X;7H1I,7,2:121;2:120;2:152;2:142;2:141;2:122;2:123,1,T2,ok
+blind_challenge_337,14,2025-04-23,3.314,0.571,7IA5_A1B8M,7IA5;7I1L;7HOY,4,2:142;2:121;2:152;2:123,0,,shipped frac_measured 0.571 < 0.6
+blind_challenge_346,10,2025-02-26,8.682,0.6,7HP6_A1BG5,,0,,0,,no analogue residue beyond the Ser (B2 == B1)
+blind_challenge_347,11,2025-02-26,7.16,0.909,7HP6_A1BG5,7HP6,5,2:143;2:142;2:42;2:66;1:40,1,T1,ok
+blind_challenge_352,13,2025-04-23,7.523,0.846,7I9O_A1B9O,7I9O;7I9J;7I9N,7,1:40;1:39;2:142;2:143;2:42;2:152;2:66,1,T1,ok
+blind_challenge_354,12,2024-05-08,2.996,0.833,7H2O_UWD,7H2O;7H1T,3,2:121;2:142;2:152,1,T2,ok
+blind_challenge_355,17,2025-03-05,4.118,0.529,7I1Z_A1BXQ,7I1Z;7I1L,1,2:123,0,,shipped frac_measured 0.529 < 0.6
+blind_challenge_357,11,2025-02-26,2.525,0.727,7HOJ_A1BG6,7HOJ,5,2:141;2:121;2:152;2:142;2:122,1,T2,ok
+blind_challenge_358,11,2024-05-08,3.736,0.909,7H1H_NZ1,7H1H;7H29;7IA0,6,2:121;2:142;2:141;2:152;2:122;2:123,1,T1,ok
+blind_challenge_359,13,2024-05-08,4.531,0.923,7H1V_A1AJS,7H1V,7,2:120;2:121;2:152;2:122;2:146;2:123;2:141,1,T1,ok
+blind_challenge_361,13,2025-02-26,2.567,0.615,7HPA_A1BGQ,7HPA;7I9J,1,2:42,1,T2,ok
+blind_challenge_362,11,2024-05-08,2.727,0.909,7H23_WKY,7H23;7HP8;7HOP,5,2:142;2:42;2:143;2:152;1:40,1,T2,ok

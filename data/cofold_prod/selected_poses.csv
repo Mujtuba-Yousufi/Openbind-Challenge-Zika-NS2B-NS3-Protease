@@ -1,0 +1,401 @@
+name,sample,confidence,pb18,pb22,source,why
+blind_challenge_001,0,0.9337,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_002,0,0.9222,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_003,2,0.9031,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_004,0,0.9345,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_005,0,0.9318,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_006,0,0.9051,1,1,potentials,rescued from potentials sample 0 (site 1.8 A)
+blind_challenge_007,2,0.9115,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_008,0,0.9337,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_009,0,0.924,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_010,1,0.9124,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_011,0,0.9176,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_012,3,0.9096,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_013,0,0.9273,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_014,0,0.9329,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_015,4,0.9191,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 7.3->6.3 A, template-free sample 4"
+blind_challenge_016,0,0.9304,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_017,2,0.928,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 7.1->7.4 A, template-free sample 2"
+blind_challenge_018,0,0.9333,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_019,0,0.9289,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_020,0,0.9265,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_021,0,0.9317,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_022,0,0.9252,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_023,0,0.9288,1,1,potentials,rescued from potentials sample 0 (site 4.5 A)
+blind_challenge_024,1,0.916,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_025,0,0.9169,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_026,0,0.9298,1,1,potentials,rescued from potentials sample 0 (site 2.0 A)
+blind_challenge_027,0,0.9301,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_028,3,0.9067,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_029,0,0.9225,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_030,0,0.9391,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_031,0,0.9174,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_032,0,0.9327,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_033,3,0.917,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_034,2,0.9034,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_035,0,0.9172,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_036,0,0.9267,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_037,1,0.9058,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_038,1,0.927,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_039,0,0.9224,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_040,0,0.9365,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_041,0,0.9299,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_042,0,0.9257,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_043,0,0.9288,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_044,0,0.9353,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_045,1,0.9166,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_046,0,0.9244,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_047,2,0.9002,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_048,0,0.9236,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_049,3,0.916,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_050,3,0.9108,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_051,0,0.9224,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_052,1,0.9049,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_053,0,0.9278,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_054,0,0.9237,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_055,0,0.9311,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_056,2,0.8986,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_057,1,0.9204,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_058,0,0.9271,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_059,0,0.9292,1,1,potentials,rescued from potentials sample 0 (site 3.6 A)
+blind_challenge_060,0,0.9318,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_061,0,0.9333,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_062,2,0.9113,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_063,0,0.9233,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_064,0,0.9313,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_065,0,0.9377,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_066,0,0.9303,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_067,0,0.9154,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_068,3,0.8956,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_069,0,0.9355,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_070,0,0.9268,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_071,2,0.9325,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_072,1,0.9324,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_073,1,0.9275,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_074,0,0.9256,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_075,0,0.917,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_076,1,0.9287,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_077,0,0.9373,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_078,0,0.9324,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_079,0,0.9154,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_080,0,0.9254,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_081,0,0.9321,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_082,0,0.9165,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_083,1,0.9079,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_084,0,0.9122,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_085,0,0.9241,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_086,2,0.9181,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_087,1,0.9148,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_088,1,0.9242,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_089,0,0.9382,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_090,3,0.9187,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_091,0,0.9374,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_092,0,0.9252,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_093,0,0.9141,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_094,1,0.895,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_095,2,0.9052,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_096,0,0.9291,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_097,1,0.9194,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_098,1,0.9089,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 6.4->6.5 A, template-free sample 1"
+blind_challenge_099,0,0.9061,1,1,potentials,rescued from potentials sample 0 (site 1.8 A)
+blind_challenge_100,3,0.9204,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_101,0,0.9261,1,1,potentials,rescued from potentials sample 0 (site 3.6 A)
+blind_challenge_102,0,0.9114,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_103,1,0.9026,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_104,0,0.9166,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_105,3,0.9022,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 8.1->9.5 A, template-free sample 3"
+blind_challenge_106,2,0.9128,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 5.5->5.2 A, template-free sample 2"
+blind_challenge_107,2,0.9138,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_108,0,0.9363,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_109,0,0.9204,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_110,0,0.9083,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_111,1,0.9131,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_112,0,0.9291,1,1,potentials,rescued from potentials sample 0 (site 3.5 A)
+blind_challenge_113,0,0.9334,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_114,0,0.9289,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_115,1,0.9149,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_116,3,0.9009,1,1,template-free,"off-site swap: 20.6 A -> 6.5 A from catalytic Ser, template-free sample 3"
+blind_challenge_117,0,0.9191,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_118,2,0.9291,1,1,pocket,"off-site repair: 20.1 A (w=0, proven dead) -> 5.9 A (w=0.913), pocket sample 2"
+blind_challenge_119,0,0.9318,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_120,0,0.9109,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_121,0,0.9312,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_122,2,0.9259,1,1,pocket,"off-site repair: 22.0 A (w=0, proven dead) -> 5.8 A (w=0.933), pocket sample 2"
+blind_challenge_123,0,0.9276,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_124,1,0.9317,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_125,2,0.896,1,1,template-free,"off-site swap: 19.2 A -> 6.1 A from catalytic Ser, template-free sample 2"
+blind_challenge_126,2,0.9071,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_127,0,0.9327,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_128,0,0.9176,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_129,2,0.9124,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_130,0,0.9323,1,1,potentials,rescued from potentials sample 0 (site 2.3 A)
+blind_challenge_131,0,0.9132,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_132,0,0.9267,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_133,0,0.9257,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_134,0,0.9348,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_135,0,0.9255,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_136,1,0.9193,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_137,0,0.8989,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_138,0,0.9284,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_139,0,0.9174,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_140,0,0.9099,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_141,1,0.9277,1,1,potentials,rescued from potentials sample 1 (site 3.9 A)
+blind_challenge_142,0,0.9242,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_143,0,0.9156,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_144,0,0.929,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_145,0,0.9413,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_146,0,0.9394,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_147,2,0.9091,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_148,1,0.9036,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_149,0,0.9259,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_150,0,0.9257,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_151,0,0.9393,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_152,0,0.9174,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_153,0,0.9354,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_154,0,0.9267,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_155,4,0.8698,1,1,template-free,swapped (pb22-preferring) to sample 4
+blind_challenge_156,2,0.918,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_157,0,0.9326,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_158,2,0.9252,1,0,template-free,swapped (pb18 only) to sample 2
+blind_challenge_159,0,0.9357,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_160,0,0.9331,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_161,1,0.93,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_162,0,0.9366,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_163,1,0.9319,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_164,0,0.9069,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_165,0,0.9323,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_166,0,0.9369,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_167,0,0.9365,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_168,0,0.9112,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_169,0,0.931,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_170,0,0.9386,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_171,0,0.9362,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_172,0,0.9006,1,1,potentials,rescued from potentials sample 0 (site 1.7 A)
+blind_challenge_173,0,0.9272,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_174,0,0.9292,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_175,0,0.9384,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_176,0,0.9357,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_177,0,0.9265,1,1,potentials,rescued from potentials sample 0 (site 1.4 A)
+blind_challenge_178,0,0.9335,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_179,0,0.9281,1,1,potentials,rescued from potentials sample 0 (site 1.8 A)
+blind_challenge_180,0,0.9303,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_181,0,0.9344,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_182,0,0.9359,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_183,4,0.9183,1,1,pocket,"off-site repair: 23.0 A (w=0, proven dead) -> 5.1 A (w=0.907), pocket sample 4"
+blind_challenge_184,1,0.8994,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_185,0,0.9277,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_186,0,0.9295,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_187,1,0.9162,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_188,0,0.9162,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_189,2,0.9347,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 4.8->4.9 A, template-free sample 2"
+blind_challenge_190,0,0.9405,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_191,0,0.9019,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_192,0,0.9326,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_193,0,0.8973,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_194,0,0.935,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_195,4,0.9038,1,1,template-free,swapped (pb22-preferring) to sample 4
+blind_challenge_196,0,0.9407,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_197,0,0.9253,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_198,1,0.9261,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_199,0,0.9216,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_200,2,0.9075,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_201,0,0.9411,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_202,0,0.9364,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_203,0,0.9379,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_204,0,0.9412,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_205,0,0.9298,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_206,0,0.9299,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_207,3,0.9179,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_208,1,0.9042,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_209,0,0.9354,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_210,4,0.9023,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 8.3->5.6 A, template-free sample 4"
+blind_challenge_211,2,0.9087,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 5.5->6.1 A, template-free sample 2"
+blind_challenge_212,0,0.9118,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_213,0,0.9397,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_214,0,0.9334,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_215,0,0.9339,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_216,0,0.9033,0,0,template-free,"no pb18 passer, kept rank 0"
+blind_challenge_217,0,0.9345,1,1,pocket,"off-site repair: 22.1 A (w=0, proven dead) -> 4.8 A (w=0.860), pocket sample 0"
+blind_challenge_218,0,0.9246,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_219,0,0.935,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_220,4,0.8751,1,1,template-free,"off-site swap: 22.8 A -> 5.7 A from catalytic Ser, template-free sample 4"
+blind_challenge_221,0,0.9184,1,1,potentials,rescued from potentials sample 0 (site 2.2 A)
+blind_challenge_222,0,0.9034,1,1,potentials,rescued from potentials sample 0 (site 2.5 A)
+blind_challenge_223,0,0.9275,1,1,pocket,"off-site repair: 22.3 A (w=0, proven dead) -> 6.2 A (w=0.807), pocket sample 0"
+blind_challenge_224,0,0.9334,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_225,1,0.9143,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 8.7->7.3 A, template-free sample 1"
+blind_challenge_226,0,0.9333,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_227,0,0.9303,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_228,0,0.9439,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_229,1,0.9024,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_230,3,0.9148,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_231,0,0.9333,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_232,0,0.9339,1,1,potentials,rescued from potentials sample 0 (site 2.3 A)
+blind_challenge_233,0,0.9361,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_234,0,0.9295,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_235,0,0.9345,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_236,4,0.9099,1,1,template-free,swapped (pb22-preferring) to sample 4
+blind_challenge_237,0,0.9317,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_238,0,0.9345,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_239,3,0.919,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_240,0,0.9399,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_241,1,0.9231,1,0,template-free,swapped (pb18 only) to sample 1
+blind_challenge_242,0,0.9393,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_243,0,0.9294,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_244,0,0.9261,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_245,0,0.9215,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_246,0,0.9263,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_247,0,0.9314,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_248,0,0.9382,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_249,1,0.9215,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_250,1,0.9308,0,0,pocket,"off-site repair: 21.7 A (w=0, proven dead) -> 5.3 A (w=0.933), pocket sample 1"
+blind_challenge_251,0,0.9297,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_252,0,0.9341,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_253,0,0.9251,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_254,0,0.9284,1,1,potentials,rescued from potentials sample 0 (site 2.5 A)
+blind_challenge_255,0,0.9261,1,1,potentials,rescued from potentials sample 0 (site 1.7 A)
+blind_challenge_256,2,0.911,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_257,1,0.8885,1,1,template-free,"off-site swap: 22.2 A -> 8.3 A from catalytic Ser, template-free sample 1"
+blind_challenge_258,0,0.9135,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_259,0,0.9255,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_260,2,0.8877,1,1,template-free,"off-site swap: 21.8 A -> 8.2 A from catalytic Ser, template-free sample 2"
+blind_challenge_261,3,0.8934,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_262,0,0.9268,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_263,0,0.9304,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_264,0,0.9323,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_265,0,0.917,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_266,1,0.9258,1,1,pocket,"off-site repair: 22.1 A (w=0, proven dead) -> 5.5 A (w=0.927), pocket sample 1"
+blind_challenge_267,0,0.9269,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_268,4,0.917,1,1,template-free,swapped (pb22-preferring) to sample 4
+blind_challenge_269,3,0.9138,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_270,1,0.9179,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_271,1,0.937,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_272,2,0.9155,1,0,template-free,swapped (pb18 only) to sample 2
+blind_challenge_273,0,0.9327,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_274,0,0.935,1,1,potentials,rescued from potentials sample 0 (site 3.4 A)
+blind_challenge_275,0,0.9366,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_276,0,0.9382,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_277,0,0.9341,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_278,0,0.9161,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_279,2,0.8983,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_280,0,0.9208,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_281,3,0.9229,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_282,0,0.9271,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_283,0,0.9317,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_284,3,0.913,1,1,template-free,swapped (pb22-preferring) to sample 3
+blind_challenge_285,0,0.934,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_286,0,0.889,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_287,2,0.9173,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 5.9->5.7 A, template-free sample 2"
+blind_challenge_288,0,0.9338,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_289,0,0.935,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_290,0,0.9319,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_291,2,0.9106,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_292,2,0.9029,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_293,2,0.9118,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_294,0,0.9346,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_295,0,0.9352,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_296,2,0.9192,1,1,pocket,"off-site repair: 21.9 A (w=0, proven dead) -> 5.3 A (w=0.933), pocket sample 2"
+blind_challenge_297,0,0.9406,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_298,0,0.931,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_299,1,0.9,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_300,0,0.9337,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_301,0,0.9392,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_302,1,0.9317,1,1,template-free,"chirality swap (strict): pb22 0->1, d_cat 5.6->5.6 A, template-free sample 1"
+blind_challenge_303,0,0.9293,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_304,0,0.9267,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_305,0,0.9368,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_306,0,0.9374,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_307,0,0.9359,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_308,4,0.863,1,1,template-free,swapped (pb22-preferring) to sample 4
+blind_challenge_309,0,0.9127,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_310,0,0.9418,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_311,0,0.9258,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_312,0,0.9256,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_313,0,0.9403,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_314,0,0.9355,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_315,0,0.9196,1,1,potentials,rescued from potentials sample 0 (site 1.5 A)
+blind_challenge_316,0,0.9406,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_317,2,0.9099,1,1,potentials,rescued from potentials sample 2 (site 2.5 A)
+blind_challenge_318,0,0.9203,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_319,0,0.9274,1,1,potentials,rescued from potentials sample 0 (site 2.4 A)
+blind_challenge_320,0,0.9283,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_321,0,0.9228,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_322,0,0.9282,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_323,0,0.9116,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_324,2,0.9115,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_325,2,0.9281,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_326,0,0.9216,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_327,2,0.9268,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_328,1,0.9003,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_329,0,0.9324,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_330,0,0.9233,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_331,0,0.9248,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_332,0,0.9123,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_333,0,0.9237,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_334,1,0.9228,1,1,template-free,"off-site swap: 19.9 A -> 6.2 A from catalytic Ser, template-free sample 1"
+blind_challenge_335,0,0.9371,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_336,0,0.931,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_337,0,0.9079,1,1,potentials,rescued from potentials sample 0 (site 2.1 A)
+blind_challenge_338,1,0.9051,1,0,template-free,swapped (pb18 only) to sample 1
+blind_challenge_339,0,0.9299,1,1,potentials,rescued from potentials sample 0 (site 2.1 A)
+blind_challenge_340,0,0.9131,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_341,0,0.939,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_342,0,0.9344,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_343,0,0.9344,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_344,0,0.9313,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_345,0,0.9299,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_346,0,0.9209,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_347,0,0.9189,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_348,0,0.9336,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_349,0,0.938,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_350,0,0.926,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_351,0,0.9343,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_352,1,0.9259,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_353,0,0.9366,1,1,potentials,rescued from potentials sample 0 (site 1.8 A)
+blind_challenge_354,0,0.9267,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_355,0,0.9364,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_356,0,0.9378,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_357,4,0.9318,1,1,template-free,swapped (pb22-preferring) to sample 4
+blind_challenge_358,0,0.9123,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_359,0,0.9323,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_360,4,0.9116,1,1,template-free,swapped (pb22-preferring) to sample 4
+blind_challenge_361,1,0.9336,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_362,0,0.9356,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_363,0,0.935,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_364,0,0.9348,1,1,potentials,rescued from potentials sample 0 (site 2.5 A)
+blind_challenge_365,1,0.9288,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_366,0,0.9269,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_367,2,0.9228,1,1,template-free,swapped (pb22-preferring) to sample 2
+blind_challenge_368,1,0.9288,1,1,template-free,swapped (pb22-preferring) to sample 1
+blind_challenge_369,1,0.9308,1,0,template-free,swapped (pb18 only) to sample 1
+blind_challenge_370,4,0.9088,1,1,template-free,swapped (pb22-preferring) to sample 4
+blind_challenge_371,0,0.9391,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_372,1,0.9289,1,0,template-free,swapped (pb18 only) to sample 1
+blind_challenge_373,0,0.938,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_374,0,0.9371,1,1,potentials,rescued from potentials sample 0 (site 3.2 A)
+blind_challenge_375,0,0.9374,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_376,0,0.9216,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_377,0,0.9233,0,0,template-free,"no pb18 passer, kept rank 0"
+blind_challenge_378,0,0.9109,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_379,1,0.9008,1,1,potentials,rescued from potentials sample 1 (site 1.5 A)
+blind_challenge_380,1,0.9071,1,1,template-free,"off-site swap: 22.1 A -> 5.5 A from catalytic Ser, template-free sample 1"
+blind_challenge_381,0,0.9209,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_382,0,0.9257,1,1,potentials,rescued from potentials sample 0 (site 3.0 A)
+blind_challenge_383,0,0.9358,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_384,0,0.9097,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_385,3,0.8779,1,0,template-free,swapped (pb18 only) to sample 3
+blind_challenge_386,0,0.9384,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_387,0,0.9288,1,1,potentials,rescued from potentials sample 0 (site 1.6 A)
+blind_challenge_388,4,0.8692,1,0,template-free,swapped (pb18 only) to sample 4
+blind_challenge_389,0,0.9349,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_390,0,0.9345,1,0,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_391,0,0.9306,1,1,pocket,"off-site repair: 18.8 A (w=0, proven dead) -> 5.1 A (w=0.907), pocket sample 0"
+blind_challenge_392,0,0.9315,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_393,0,0.9232,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_394,0,0.9455,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_395,0,0.9394,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_396,0,0.9233,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_397,0,0.9425,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_398,0,0.8972,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_399,0,0.9261,1,1,template-free,"rank 0 passes pb18, untouched"
+blind_challenge_400,0,0.9397,1,1,pocket,"off-site repair: 22.1 A (w=0, proven dead) -> 5.4 A (w=0.933), pocket sample 0"

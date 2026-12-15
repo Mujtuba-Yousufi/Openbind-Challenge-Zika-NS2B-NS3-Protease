@@ -1,0 +1,29 @@
+field: 177 site-0 ligands, 3997 heavy atoms
+reference frame: 6KK4 (2 CAs)
+ensemble contact profiles: 177 x 8 residues
+  canonical pocket median min-distance (A):
+       B51: median  3.58  IQR 1.33  n=177
+      B130: median  3.16  IQR 0.40  n=177
+      B131: median  3.96  IQR 0.37  n=177
+      B132: median  3.75  IQR 0.31  n=177
+      B135: median  3.23  IQR 0.31  n=177
+      B150: median  3.77  IQR 0.60  n=177
+      B151: median  3.15  IQR 0.49  n=177
+      B161: median  3.40  IQR 0.56  n=177
+
+candidates to score: 313
+  scored 25/313
+  scored 50/313
+  scored 75/313
+  scored 100/313
+  scored 125/313
+  scored 150/313
+  scored 175/313
+  scored 200/313
+  scored 225/313
+  scored 250/313
+  scored 275/313
+  scored 300/313
+
+frame fit to 6KK4: median 0.423 A, max 0.498 A over 313 scored poses
+wrote data/rerank/fresh72/consistency_t04.csv (313 rows)

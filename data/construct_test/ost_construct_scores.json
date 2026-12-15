@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ctrl_full_vs_full",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 5.980733135402261e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "ctrl_trim_vs_trim",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 5.980733135402261e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "TEST_full_vs_trim",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 5.980733135402261e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "TEST_trim_vs_full",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 5.980733135402261e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "XREF_full_vs_official",
+    "LDDT-PLI": 0.9995009899139404,
+    "BiSyRMSD": 0.3365059494972229,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "XREF_trim_vs_official",
+    "LDDT-PLI": 0.9995009899139404,
+    "BiSyRMSD": 0.3365059494972229,
+    "LDDT-LP": 1.0
+  }
+]

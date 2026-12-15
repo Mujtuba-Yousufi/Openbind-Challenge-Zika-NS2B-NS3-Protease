@@ -1,0 +1,20 @@
+entry,zip,sent_utc,scored_utc,successes_of_200,posebusters_of_200,lddt_pli_successes,bisyrmsd_mean,rank_when_read,md5_sent
+boltz2,openbind_bc1_submission.zip,2026-11-30,2026-12-01,45,,,,67/72,
+of3-ob,openbind_bc1_of3.zip,2026-12-01 00:43,2026-12-02 13:17,120,189,,,38/76,
+protenix,openbind_bc1_px.zip,2026-12-02,2026-12-02,120,169,,,38,
+hybrid,openbind_bc1_hybrid.zip,2026-12-03 00:51:15,2026-12-03 01:30,134,189,,,26,
+stereo,openbind_bc1_stereo.zip,2026-12-03 13:00:10,2026-12-03,143,199,,,13,
+"stereo (re-sent, + report link)",openbind_bc1_stereo.zip,2026-12-04,2026-12-04,143,199,,,13,
+186 rebuild,openbind_bc1_186.zip,2026-12-05 01:21,2026-12-05,143,200,153,1.6511,17,21776a4b87dcfc38925b7137b1579d6d
+series-consensus 39,openbind_bc1_series.zip,2026-12-05 20:57,2026-12-05,143,200,154,1.6188,18,bd463caf473af1fe753e2fb3c99cd986
+crystal-corroborated 9,openbind_bc1_corr9.zip,2026-12-06 09:00:05,2026-12-06,144,200,154,1.6332,16,5db1b70b1cbb8f7f2c2462247993a472
+graft-embed rescue +1,openbind_bc1_rescue.zip,2026-12-06 21:03:05,2026-12-06,143,200,153,1.6639,18,036e519fd9a1ef8eec0e5f9bc648a61d
+PURE REVERT (re-send of corr9),openbind_bc1_corr9.zip,2026-12-07 09:06:04,2026-12-07,144,200,154,1.6332,18,5db1b70b1cbb8f7f2c2462247993a472
+donor-independence probe +2,openbind_bc1_c9relief.zip,2026-12-08 00:43:42,2026-12-08,144,200,154,1.6452,17,17579eb79bc73fea71c2dcaa4606e285
+PURE REVERT #2 (re-send of corr9),openbind_bc1_corr9.zip,2026-12-09 04:46:13,2026-12-09 04:56:38,144,200,154,1.6332,17,5db1b70b1cbb8f7f2c2462247993a472
+2-engine arbitration +3 (rebuilt 373),openbind_bc1_arb3.zip,2026-12-10 00:10:17,2026-12-10 00:25:30,144,200,153,1.641,14,e354e7a6b3305170a42b65a9f52ca918
+PROBE K1 knockout of 85 (probe_u85),openbind_bc1_probe_u85.zip,2026-12-11 04:07:43,2026-12-11 04:28,131,161,140,4.8194,38,0634b3a8b721cc9e9ed67f875d170d73
+RESTORE of arb3 after probe K1 (re-send),openbind_bc1_arb3.zip,2026-12-11 16:15:00,2026-12-11 16:20,144,200,153,1.641,18,e354e7a6b3305170a42b65a9f52ca918
+"GROUP A arb4: T2-band arbitration +5 (KEPT, BEST)",openbind_bc1_arb4.zip,2026-12-12 04:22:00,2026-12-12 04:39,146,200,155,1.6215,15,448440b070115f4c917e6b5b9e129895
+"GROUP D poolD on arb4 (ROW READ: -2, REVERT)",openbind_bc1_arb4_poolD.zip,2026-12-14 07:58:58,2026-12-14 08:05,144,200,153,1.6227,19,a71f504f1f1e34cc58754b0b60e4f8bd
+"RESTORE of arb4 after Group D (ROW READ: reproduced, LIVE)",openbind_bc1_arb4.zip,2026-12-14 20:06:00,2026-12-14 20:20,146,200,155,1.6215,16,448440b070115f4c917e6b5b9e129895

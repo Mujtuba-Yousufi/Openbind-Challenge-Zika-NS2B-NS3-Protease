@@ -1,0 +1,5 @@
+# Keep every byte exactly as published, on every platform: no end-of-line conversion on commit or checkout.
+# The md5 sums in inputs/ and predictions/ and the content digest of the archive are over exact bytes, and a Windows
+# checkout with core.autocrlf=true would otherwise rewrite the line endings of the .a3m and .csv files.
+* -text
+*.zip binary

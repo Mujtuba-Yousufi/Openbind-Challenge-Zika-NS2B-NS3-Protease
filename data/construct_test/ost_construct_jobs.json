@@ -1,0 +1,8 @@
+[
+ {"id":"ctrl_full_vs_full",     "model":"<WINHOME>/AppData/Local/Temp/claude/11406e89d1c0affa/467bdacb-097a-43e7-a6c9-3ae1fe26bd3f/scratchpad/construct/full_001.pdb",    "ref":"<WINHOME>/AppData/Local/Temp/claude/11406e89d1c0affa/467bdacb-097a-43e7-a6c9-3ae1fe26bd3f/scratchpad/construct/full_001.pdb"},
+ {"id":"ctrl_trim_vs_trim",     "model":"<WINHOME>/AppData/Local/Temp/claude/11406e89d1c0affa/467bdacb-097a-43e7-a6c9-3ae1fe26bd3f/scratchpad/construct/trimmed_001.pdb", "ref":"<WINHOME>/AppData/Local/Temp/claude/11406e89d1c0affa/467bdacb-097a-43e7-a6c9-3ae1fe26bd3f/scratchpad/construct/trimmed_001.pdb"},
+ {"id":"TEST_full_vs_trim",     "model":"<WINHOME>/AppData/Local/Temp/claude/11406e89d1c0affa/467bdacb-097a-43e7-a6c9-3ae1fe26bd3f/scratchpad/construct/full_001.pdb",    "ref":"<WINHOME>/AppData/Local/Temp/claude/11406e89d1c0affa/467bdacb-097a-43e7-a6c9-3ae1fe26bd3f/scratchpad/construct/trimmed_001.pdb"},
+ {"id":"TEST_trim_vs_full",     "model":"<WINHOME>/AppData/Local/Temp/claude/11406e89d1c0affa/467bdacb-097a-43e7-a6c9-3ae1fe26bd3f/scratchpad/construct/trimmed_001.pdb", "ref":"<WINHOME>/AppData/Local/Temp/claude/11406e89d1c0affa/467bdacb-097a-43e7-a6c9-3ae1fe26bd3f/scratchpad/construct/full_001.pdb"},
+ {"id":"XREF_full_vs_official", "model":"<WINHOME>/AppData/Local/Temp/claude/11406e89d1c0affa/467bdacb-097a-43e7-a6c9-3ae1fe26bd3f/scratchpad/construct/full_001.pdb",    "ref":"data/example_sub/blind_challenge_001.pdb"},
+ {"id":"XREF_trim_vs_official", "model":"<WINHOME>/AppData/Local/Temp/claude/11406e89d1c0affa/467bdacb-097a-43e7-a6c9-3ae1fe26bd3f/scratchpad/construct/trimmed_001.pdb", "ref":"data/example_sub/blind_challenge_001.pdb"}
+]

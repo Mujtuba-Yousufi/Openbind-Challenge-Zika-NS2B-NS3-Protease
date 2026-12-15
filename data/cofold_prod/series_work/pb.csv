@@ -1,0 +1,57 @@
+name,pb18,pb22,note
+blind_challenge_011,1,1,
+blind_challenge_028,0,0,PB18: minimum_distance_to_protein
+blind_challenge_029,1,1,
+blind_challenge_043,1,1,
+blind_challenge_046,1,1,
+blind_challenge_051,1,1,
+blind_challenge_055,1,1,
+blind_challenge_057,1,1,
+blind_challenge_064,0,0,PB18: minimum_distance_to_protein
+blind_challenge_075,1,1,
+blind_challenge_081,0,0,PB18: minimum_distance_to_protein
+blind_challenge_082,1,1,
+blind_challenge_092,0,0,PB18: minimum_distance_to_protein
+blind_challenge_093,1,1,
+blind_challenge_101,1,1,
+blind_challenge_115,0,0,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_117,0,0,PB18: minimum_distance_to_protein
+blind_challenge_123,1,1,
+blind_challenge_126,0,0,PB18: minimum_distance_to_protein
+blind_challenge_127,0,0,PB18: minimum_distance_to_protein
+blind_challenge_137,1,1,
+blind_challenge_139,1,1,
+blind_challenge_142,1,1,
+blind_challenge_146,1,1,
+blind_challenge_152,0,0,PB18: minimum_distance_to_protein
+blind_challenge_154,1,1,
+blind_challenge_177,0,0,PB18: minimum_distance_to_protein
+blind_challenge_179,0,0,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_182,1,1,
+blind_challenge_183,1,1,
+blind_challenge_187,0,0,PB18: minimum_distance_to_protein
+blind_challenge_189,1,1,
+blind_challenge_212,1,1,
+blind_challenge_221,1,1,
+blind_challenge_223,1,1,
+blind_challenge_224,1,1,
+blind_challenge_226,1,1,
+blind_challenge_236,1,1,
+blind_challenge_238,1,1,
+blind_challenge_247,1,1,
+blind_challenge_248,1,1,
+blind_challenge_269,1,1,
+blind_challenge_272,0,0,PB18: minimum_distance_to_protein
+blind_challenge_277,0,0,PB18: minimum_distance_to_protein
+blind_challenge_292,1,1,
+blind_challenge_297,1,1,
+blind_challenge_342,1,1,
+blind_challenge_343,0,0,"PB18: minimum_distance_to_protein,volume_overlap_with_protein"
+blind_challenge_367,1,1,
+blind_challenge_369,0,0,PB18: minimum_distance_to_protein
+blind_challenge_376,1,1,
+blind_challenge_381,1,1,
+blind_challenge_385,1,1,
+blind_challenge_388,1,1,
+blind_challenge_393,0,0,PB18: minimum_distance_to_protein
+blind_challenge_395,1,1,

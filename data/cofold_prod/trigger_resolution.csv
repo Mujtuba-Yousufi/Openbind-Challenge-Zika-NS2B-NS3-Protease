@@ -1,0 +1,14 @@
+name,donor,d_core,frac,n_ok,n_core,n_periph,s_periph,s_core,margin,admit,note
+blind_challenge_354,7H2O_UWD,2.996,0.833,8,10,2,2.95,0.003,0.046,0,
+blind_challenge_362,7H23_WKY,2.727,0.909,8,10,1,0.0,0.0,2.727,1,
+blind_challenge_027,7IA5_A1B8M,2.606,0.833,8,10,2,0.0,0.0,2.606,1,
+blind_challenge_030,7IAM_A1B8Z,2.525,1.0,8,11,0,,,,0,no peripheral heavy atoms (frac 1.0)
+blind_challenge_357,7HOJ_A1BG6,2.525,0.727,8,8,3,0.0,0.0,2.525,1,
+blind_challenge_331,7H1X_T6R,2.493,0.733,8,11,4,0.0,0.0,2.493,1,
+blind_challenge_335,7H1X_T6R,2.41,0.846,8,11,2,0.0,0.0,2.41,1,
+blind_challenge_045,7I1V_A1BXN,2.398,1.0,0,,,,,,0,fewer than 2 builds
+blind_challenge_244,7I9J_A1B89,2.244,0.844,8,27,5,1.042,0.003,1.202,1,
+blind_challenge_087,7HP5_A1BHA,2.159,0.682,8,15,7,0.0,0.0,2.159,1,
+blind_challenge_025,7HOM_A1BGH,2.096,0.733,0,,,,,,0,fewer than 2 builds
+blind_challenge_137,7I9J_A1B89,2.062,0.733,8,22,8,0.732,0.0,1.33,1,
+blind_challenge_147,7I9J_A1B89,2.052,0.6,8,18,12,0.247,0.003,1.805,1,

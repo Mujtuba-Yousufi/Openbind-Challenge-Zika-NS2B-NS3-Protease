@@ -1,0 +1,9 @@
+name,rmsd,method,source,pdb
+blind_challenge_321,7.718,crystal_transplant_7HP6_A1BG5,data/cofold_prod/submission_186/blind_challenge_321.pdb,data/cofold_prod/stratum_c_work/pdb/blind_challenge_321.pdb
+blind_challenge_347,7.108,crystal_transplant_7HP6_A1BG5,data/cofold_prod/submission_186/blind_challenge_347.pdb,data/cofold_prod/stratum_c_work/pdb/blind_challenge_347.pdb
+blind_challenge_043,4.194,crystal_transplant_7H1H_NZ1,data/cofold_prod/submission_186/blind_challenge_043.pdb,data/cofold_prod/stratum_c_work/pdb/blind_challenge_043.pdb
+blind_challenge_029,3.761,crystal_transplant_7H1H_NZ1,data/cofold_prod/submission_186/blind_challenge_029.pdb,data/cofold_prod/stratum_c_work/pdb/blind_challenge_029.pdb
+blind_challenge_328,3.647,crystal_transplant_7H1H_NZ1,data/cofold_prod/submission_186/blind_challenge_328.pdb,data/cofold_prod/stratum_c_work/pdb/blind_challenge_328.pdb
+blind_challenge_358,4.074,crystal_transplant_7H1H_NZ1,data/cofold_prod/submission_186/blind_challenge_358.pdb,data/cofold_prod/stratum_c_work/pdb/blind_challenge_358.pdb
+blind_challenge_028,4.088,crystal_transplant_7H1H_NZ1,data/cofold_prod/submission_186/blind_challenge_028.pdb,data/cofold_prod/stratum_c_work/pdb/blind_challenge_028.pdb
+blind_challenge_040,3.315,crystal_transplant_7IAM_A1B8Z,data/cofold_prod/submission_186/blind_challenge_040.pdb,data/cofold_prod/stratum_c_work/pdb/blind_challenge_040.pdb

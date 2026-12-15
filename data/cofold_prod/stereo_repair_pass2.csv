@@ -1,0 +1,3 @@
+name,rmsd,method,source,pdb
+blind_challenge_263,0.297,pass2_k3,<WINHOME>/boltz_bench/of3_prod/blind_challenge_263/seed_42/blind_challenge_263_seed_42_sample_4_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_263.pdb
+blind_challenge_337,0.436,pass2_k3,<WINHOME>/px_prod/pdb400/blind_challenge_337/blind_challenge_337_sample_1_model.pdb,data\cofold_prod\stereo_repair\blind_challenge_337.pdb

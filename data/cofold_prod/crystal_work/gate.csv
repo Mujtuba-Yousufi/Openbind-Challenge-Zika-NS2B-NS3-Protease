@@ -1,0 +1,15 @@
+name,template,stratum,d_core_before,frac,cons_before,cons_after,cons_delta,n_eval,evaluators_triggered,moved,d_cat,pb18,pb22,accepted
+blind_challenge_039,7IAB_A1B8S,B,4.049,0.909,,,,0,0,3.873,4.351,1,1,1
+blind_challenge_091,7HP5_A1BHA,A,6.898,0.652,8.165,3.399,-4.766,4,3,7.346,4.833,0,0,0
+blind_challenge_095,7IA2_A1B8J,A,7.193,0.857,6.997,1.71,-5.287,1,0,8.108,4.734,0,0,0
+blind_challenge_096,7IAI_A1B83,B,7.877,0.824,,,,0,0,9.379,5.517,0,0,0
+blind_challenge_146,7I9J_A1B89,A,6.926,0.81,6.998,0.692,-6.306,20,4,8.148,4.604,0,0,0
+blind_challenge_248,7I9J_A1B89,A,6.974,0.895,7.078,0.762,-6.316,36,4,7.583,4.572,1,1,1
+blind_challenge_322,7HPA_A1BGQ,B,5.203,0.857,,,,0,0,5.441,3.726,0,0,0
+blind_challenge_336,7H1X_T6R,B,3.721,0.846,,,,0,0,3.518,6.125,1,1,1
+blind_challenge_345,7H1X_T6R,A,3.988,0.917,4.316,2.313,-2.003,1,0,4.539,5.842,1,1,1
+blind_challenge_349,7H1X_T6R,A,3.911,0.769,5.242,1.26,-3.982,1,0,5.174,6.253,1,1,1
+blind_challenge_350,7H1J_JOV,A,6.02,0.867,7.081,7.097,0.016,2,2,6.106,6.187,0,0,0
+blind_challenge_352,7I9O_A1B9O,B,7.523,0.846,,,,0,0,7.007,5.378,0,0,0
+blind_challenge_353,7HP6_A1BG5,B,6.933,0.909,,,,0,0,6.971,5.444,1,1,1
+blind_challenge_360,7H2S_A1AKC,B,3.985,0.846,,,,0,0,4.617,6.382,1,1,1

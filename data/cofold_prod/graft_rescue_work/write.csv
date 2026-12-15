@@ -1,0 +1,6 @@
+name,rmsd,method,source,pdb
+blind_challenge_020,25.723,graft_embed_rescue_9RGA_A1JFZ,data/cofold_prod/submission_186/blind_challenge_020.pdb,data/cofold_prod/graft_rescue_work/pdb/blind_challenge_020.pdb
+blind_challenge_330,9.71,graft_embed_rescue_7H1P_US7,data/cofold_prod/submission_186/blind_challenge_330.pdb,data/cofold_prod/graft_rescue_work/pdb/blind_challenge_330.pdb
+blind_challenge_359,4.907,graft_embed_rescue_7H1V_A1AJS,data/cofold_prod/submission_186/blind_challenge_359.pdb,data/cofold_prod/graft_rescue_work/pdb/blind_challenge_359.pdb
+blind_challenge_369,6.804,graft_embed_rescue_7I9R_A1B9M,data/cofold_prod/submission_186/blind_challenge_369.pdb,data/cofold_prod/graft_rescue_work/pdb/blind_challenge_369.pdb
+blind_challenge_373,5.633,graft_embed_rescue_7I9U_A1B9E,data/cofold_prod/submission_186/blind_challenge_373.pdb,data/cofold_prod/graft_rescue_work/pdb/blind_challenge_373.pdb

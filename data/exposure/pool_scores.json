@@ -1,0 +1,1160 @@
+[
+  {
+    "id": "5H4I",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "5H6V",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.50264429521485e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "5YOD",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "5YOF",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.3902106275054393e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "6KK2",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 4.926631049784191e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "6KK3",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.4180515083571663e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "6KK4",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.8642423330893507e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "6KK5",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.165968453482492e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "6KK6",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.2179540337674553e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "6KPQ",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 3.1279705581255257e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "6L50",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "6Y3B",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.124020400311565e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H1H",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.8607717013073852e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H1I",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1J",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1K",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.7917035393111291e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H1L",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1M",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1N",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1P",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.2251281304997974e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H1Q",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 6.556608695973409e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H1R",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1S",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1T",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1U",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1V",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1W",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1X",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H1Y",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H20",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H21",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H22",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H23",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H24",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H25",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H26",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H27",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H28",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H29",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2A",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2B",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.3162208460926195e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H2C",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2D",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2E",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.529567938036053e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H2F",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.824741159201949e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H2G",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2H",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2I",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 8.732890819374006e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H2J",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2K",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2L",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2M",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.0095606032555224e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H2N",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2O",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2P",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.2228147170390002e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7H2Q",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2R",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7H2S",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.978001121955458e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HOJ",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HOK",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HOL",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HOM",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HOO",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HOP",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.498072704947845e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HOQ",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.3964715890324442e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HOR",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HOS",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 6.199713311616506e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HOT",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.0848716556211002e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HOU",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HOV",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 8.968857514446427e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HOW",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.5642084463252104e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HOX",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HOY",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 3.115214212812134e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HOZ",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 9.818465969146928e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HP0",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.921266842458863e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HP1",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HP2",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.502519353380194e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HP3",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.3276211348056677e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HP4",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HP5",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.1002711062246817e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HP6",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.1833272967342054e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HP7",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7HP8",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.263279727936606e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HP9",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 5.485130714077968e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HPA",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.4818024283158593e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HPB",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 9.679155255071237e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HPC",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.0592120815999806e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HPD",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.0827683354364126e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HPE",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.534894181531854e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HPF",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.290367092427914e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HPG",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.182088666013442e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7HPH",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.0405708508187672e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I1K",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7I1L",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.6765409327490488e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I1M",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7I1N",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7I1O",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7I1P",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7I1Q",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7I1S",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.193676196948218e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I1T",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 6.616787118218781e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I1V",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7I1W",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 3.104555048594193e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I1Y",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 9.662089723860845e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I1Z",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.74107377310429e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I20",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 5.397922109295905e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I21",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 5.980265882499225e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I22",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.03418426533608e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9J",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.6869886369240703e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9K",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.3475893183567678e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9L",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.6614728792774258e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9M",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.587619863130385e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9N",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.710744413685461e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9O",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.1229786878175219e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9P",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7I9Q",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 9.178472737403354e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9R",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.2251708767507807e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9S",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.806760891071463e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9T",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.713801437603252e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9U",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.2321603435339057e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9V",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.9209455786040053e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9W",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.5035852811706718e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9X",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.4252136679715477e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9Y",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 3.5861799574377073e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7I9Z",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.6111438299049041e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IA0",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.11658448279195e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IA1",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.4845592204437708e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IA2",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.430477479720139e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IA3",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.521049111692264e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IA4",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.313141736631223e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IA5",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.201777306254371e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IA6",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.0514339692235808e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IA7",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 9.67418827713118e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IA8",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.215907445839548e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IA9",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.212458300869912e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAA",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.058550295369059e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAB",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.9854007859976264e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAC",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 9.70843871073157e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAD",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.3776752894045785e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAE",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.380985395371681e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAF",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.171211351902457e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAG",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.533852810098324e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAH",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.1060677707064315e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAI",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 3.490413860163244e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAJ",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 6.684625759589835e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAK",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.0879433577647433e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAL",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.3606857010017848e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAM",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 9.341356417280622e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAN",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.0500696134840837e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAO",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.3388805655267788e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAP",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.7040171087501221e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAQ",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAR",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAS",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAT",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAU",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAV",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAW",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAX",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IAY",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.6452410111232894e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IAZ",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB0",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB1",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB2",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.194954959122697e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IB3",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB4",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB5",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.8943982215423603e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7IB6",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7IB7",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 5.747151021751051e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7O2M",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.779553369691712e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7VLG",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.816209305616212e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7VLH",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.2465225154301152e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7VLI",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 7.900814580352744e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7VXX",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7ZLC",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.1279648788331542e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZLD",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.2255255796844722e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZMI",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 5.868997732250136e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZNO",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.5042911627460853e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZPD",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.1439865374995861e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZQ1",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.7975532955460949e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZQF",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 6.883352625663974e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZTM",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 9.011108659251477e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZUM",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.0372232281952165e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZV4",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.5172382745731738e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZVV",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "7ZW5",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 8.921641097003885e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "7ZYS",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.4512310144709772e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "8A15",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.4300493350892793e-07,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9QS2",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 2.1867667783226352e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9QSP",
+    "LDDT-PLI": 1.0,
+    "BiSyRMSD": 1.2198937611174188e-06,
+    "LDDT-LP": 1.0
+  },
+  {
+    "id": "9RGA",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "9RGF",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  },
+  {
+    "id": "9RGG",
+    "LDDT-PLI": NaN,
+    "BiSyRMSD": NaN,
+    "LDDT-LP": NaN
+  }
+]

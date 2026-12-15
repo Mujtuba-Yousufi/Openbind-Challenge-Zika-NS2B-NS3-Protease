@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "local-cofold: open pose prediction for OpenBind Blind Challenge 1 (ZIKV NS2B-NS3 protease)"
+type: software
+authors:
+  - name: "Muj-Yousufi"
+abstract: >-
+  Two open co-folding engines (Protenix and OpenFold3 with the OpenBind-0 weights) run on one 8 GB laptop GPU,
+  merged per compound by a pre-registered, reference-free gate, with stereochemistry rebuilds and crystal-guided
+  corrections; the submitted archive, per-pose provenance, code, selection tables and pre-registered decision
+  documents for the OpenBind Blind Challenge 1, Structure Track.
+license: MIT
+keywords:
+  - protein-ligand structure prediction
+  - co-folding
+  - OpenBind
+  - Zika virus
+  - NS2B-NS3 protease

@@ -1,0 +1,8 @@
+# analysis side (Python 3.11): pip install -r requirements.txt
+gemmi==0.7.5
+numpy==2.4.6
+pandas==3.1.1
+posebusters==0.6.5
+rdkit==2026.9.2
+gradio_client==2.7.2
+PyYAML==6.0.4

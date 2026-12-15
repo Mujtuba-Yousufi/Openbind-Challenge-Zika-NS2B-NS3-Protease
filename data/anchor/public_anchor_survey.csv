@@ -1,0 +1,251 @@
+entry,lig,n_heavy,has_basic,n_idx,kind,d_N_carboxylate,entry_residue,site_label,label_d
+5H4I,7HQ,11,0,,,,,,
+5H6V,7HS,23,1,13,amidine/cationic,4.98,B129/ASP,unmatched,20.44
+5H6V,7HS,23,1,15,amidine/cationic,3.99,B129/ASP,unmatched,20.44
+5H6V,7HS,23,1,22,aliphatic amine,2.57,A83/ASP,unmatched,15.52
+5YOF,7HS,23,1,13,amidine/cationic,4.78,B129/ASP,unmatched,20.22
+5YOF,7HS,23,1,15,amidine/cationic,2.53,B129/ASP,unmatched,20.22
+5YOF,7HS,23,1,22,aliphatic amine,3.02,A83/ASP,unmatched,15.36
+6KK2,D9U,47,1,34,amidine/cationic,4.18,B129/ASP,unmatched,20.41
+6KK2,D9U,47,1,36,amidine/cationic,2.96,B129/ASP,unmatched,20.41
+6KK2,D9U,47,1,38,aliphatic amine,2.35,A83/ASP,unmatched,15.43
+6KK2,D9U,47,1,40,aliphatic amine,6.16,A83/ASP,unmatched,15.43
+6KK3,DUU,47,1,34,aliphatic amine,3.05,A83/ASP,unmatched,15.27
+6KK3,DUU,47,1,35,amidine/cationic,2.93,B129/ASP,unmatched,20.28
+6KK3,DUU,47,1,37,amidine/cationic,2.87,B129/ASP,unmatched,20.28
+6KK3,DUU,47,1,41,aliphatic amine,5.25,A83/ASP,unmatched,15.27
+6KK4,DE0,46,1,34,aliphatic amine,3.9,B75/ASP,unmatched,17.55
+6KK4,DE0,46,1,36,aliphatic amine,2.68,A83/ASP,unmatched,12.87
+6KK4,DE0,46,1,38,amidine/cationic,2.79,B129/ASP,unmatched,20.27
+6KK4,DE0,46,1,40,amidine/cationic,2.79,B129/ASP,unmatched,20.27
+6KK5,DE6,46,1,33,amidine/cationic,2.79,B129/ASP,unmatched,20.21
+6KK5,DE6,46,1,35,amidine/cationic,2.8,B129/ASP,unmatched,20.21
+6KK5,DE6,46,1,37,aliphatic amine,2.63,A83/ASP,unmatched,15.23
+6KK5,DE6,46,1,39,aliphatic amine,5.38,A83/ASP,unmatched,15.23
+6KK6,DV0,46,1,33,amidine/cationic,2.82,B129/ASP,unmatched,20.12
+6KK6,DV0,46,1,35,amidine/cationic,2.87,B129/ASP,unmatched,20.12
+6KK6,DV0,46,1,37,aliphatic amine,2.92,A83/ASP,unmatched,15.4
+6KK6,DV0,46,1,39,aliphatic amine,6.01,A83/ASP,unmatched,15.4
+6KPQ,DT0,47,1,1,amidine/cationic,2.65,B129/ASP,unmatched,20.52
+6KPQ,DT0,47,1,36,amidine/cationic,2.81,B129/ASP,unmatched,20.52
+6KPQ,DT0,47,1,38,aliphatic amine,2.71,A83/ASP,unmatched,15.53
+6KPQ,DT0,47,1,40,aliphatic amine,4.4,A83/ASP,unmatched,15.53
+6L50,E60,7,0,,,,,,
+6Y3B,O7N,45,1,8,amidine/cationic,2.79,B129/ASP,unmatched,20.2
+6Y3B,O7N,45,1,17,aliphatic amine,3.05,A83/ASP,unmatched,15.21
+6Y3B,O7N,45,1,18,amidine/cationic,4.97,B129/ASP,unmatched,20.2
+6Y3B,O7N,45,1,39,aliphatic amine,5.21,A83/ASP,unmatched,15.21
+7H1H,NZ1,12,0,,,,,,
+7H1I,VWJ,13,0,,,,,,
+7H1J,JOV,15,0,,,,,,
+7H1L,A1AJM,16,1,0,aliphatic amine,5.2,B129/ASP,unmatched,20.33
+7H1M,A1AJN,13,1,7,aliphatic amine,2.37,B129/ASP,unmatched,20.55
+7H1N,U4C,15,1,0,aliphatic amine,2.76,B129/ASP,unmatched,20.3
+7H1P,US7,16,1,0,aliphatic amine,2.83,A83/ASP,unmatched,15.37
+7H1Q,A1AJO,11,0,,,,,,
+7H1R,A1AJP,11,1,0,aliphatic amine,6.43,B129/ASP,unmatched,20.55
+7H1S,A1AJQ,16,1,0,aliphatic amine,8.21,A83/ASP,unmatched,15.22
+7H1T,W3S,10,0,,,,,,
+7H1U,A1AJR,10,0,,,,,,
+7H1V,A1AJS,13,0,,,,,,
+7H1W,A1AJT,13,1,0,aliphatic amine,5.33,B129/ASP,unmatched,20.48
+7H1W,A1AJT,13,1,6,aliphatic amine,7.46,B129/ASP,unmatched,20.48
+7H1X,T6R,11,0,,,,,,
+7H1Y,NNK,9,1,0,aliphatic amine,7.26,B129/ASP,unmatched,20.48
+7H20,A1AJV,9,0,,,,,,
+7H21,A1AJY,9,0,,,,,,
+7H22,YX6,15,0,,,,,,
+7H23,WKY,11,0,,,,,,
+7H24,A1AJZ,10,0,,,,,,
+7H25,K4R,11,0,,,,,,
+7H26,A1AJ0,14,0,,,,,,
+7H27,A1AJ1,10,0,,,,,,
+7H28,A1AJ2,12,0,,,,,,
+7H29,Z2F,13,0,,,,,,
+7H2A,Z2Z,14,0,,,,,,
+7H2C,J4Q,15,0,,,,,,
+7H2D,GWP,11,0,,,,,,
+7H2F,A1AJ6,11,1,0,aliphatic amine,3.28,B129/ASP,unmatched,20.49
+7H2G,ZA9,15,1,6,aliphatic amine,7.4,A83/ASP,unmatched,15.23
+7H2H,A1AJ4,12,1,0,amidine/cationic,5.43,B129/ASP,unmatched,20.38
+7H2J,K07,15,0,,,,,,
+7H2K,A1AJ7,14,0,,,,,,
+7H2L,TT3,14,0,,,,,,
+7H2N,A1AJ9,14,1,1,aliphatic amine,4.82,B129/ASP,unmatched,20.25
+7H2O,UWD,12,1,6,aliphatic amine,7.14,B75/ASP,unmatched,17.48
+7H2P,A1AKA,10,1,8,aliphatic amine,2.75,A83/ASP,unmatched,15.44
+7H2Q,A1AKB,11,1,9,aliphatic amine,2.99,B129/ASP,unmatched,20.9
+7H2R,GWA,16,0,,,,,,
+7H2S,A1AKC,19,0,,,,,,
+7HOJ,A1BG6,8,0,,,,,,
+7HOK,O2J,15,0,,,,,,
+7HOL,ZUC,18,0,,,,,,
+7HOM,A1BGH,16,1,15,aliphatic amine,3.24,B129/ASP,unmatched,20.46
+7HOO,A1BGX,23,0,,,,,,
+7HOP,A1BGY,20,0,,,,,,
+7HOQ,A1BGZ,24,0,,,,,,
+7HOR,A1BG0,23,0,,,,,,
+7HOS,A1BGY,20,0,,,,,,
+7HOT,A1BG2,21,0,,,,,,
+7HOU,A1BG3,23,0,,,,,,
+7HOV,A1BGM,26,1,0,aliphatic amine,4.09,A83/ASP,unmatched,15.21
+7HOW,A1BGL,29,1,19,aliphatic amine,3.52,A83/ASP,unmatched,15.38
+7HOX,A1BGK,23,0,,,,,,
+7HOY,A1BGJ,28,1,0,aliphatic amine,2.7,A83/ASP,unmatched,15.28
+7HOZ,A1BGI,19,0,,,,,,
+7HP0,A1BGL,29,1,19,aliphatic amine,3.15,A83/ASP,unmatched,15.46
+7HP1,A1BG8,22,0,,,,,,
+7HP2,A1BHC,28,1,0,aliphatic amine,2.79,A83/ASP,unmatched,15.45
+7HP3,A1BHB,22,1,15,aliphatic amine,2.94,A83/ASP,unmatched,15.57
+7HP4,A1BG4,23,0,,,,,,
+7HP5,A1BHA,22,1,19,aliphatic amine,3.88,A83/ASP,unmatched,15.77
+7HP6,A1BG5,20,0,,,,,,
+7HP7,A1BGN,26,1,23,aliphatic amine,3.98,B129/ASP,unmatched,20.83
+7HP8,A1BGO,21,0,,,,,,
+7HP9,A1BGP,24,1,0,aliphatic amine,2.93,B129/ASP,unmatched,20.2
+7HPA,A1BGQ,27,1,0,aliphatic amine,2.99,A83/ASP,unmatched,15.27
+7HPB,A1BGR,25,0,,,,,,
+7HPC,A1BGW,22,1,17,aliphatic amine,3.59,A83/ASP,unmatched,15.24
+7HPD,A1BGV,24,0,,,,,,
+7HPE,A1BGU,22,0,,,,,,
+7HPF,A1BG9,21,1,13,aliphatic amine,2.93,A83/ASP,unmatched,15.23
+7HPG,A1BGT,23,1,20,aliphatic amine,3.7,B75/ASP,unmatched,17.56
+7HPH,A1BGS,27,1,1,aliphatic amine,2.61,A83/ASP,unmatched,15.56
+7HPH,A1BGS,27,1,23,aliphatic amine,2.34,B129/ASP,unmatched,19.84
+7I1K,A1BXC,12,0,,,,,,
+7I1L,A1BXE,18,0,,,,,,
+7I1M,A1BXF,14,0,,,,,,
+7I1N,A1BXG,17,0,,,,,,
+7I1O,A1BXH,12,0,,,,,,
+7I1P,A1BXI,17,0,,,,,,
+7I1Q,A1BXJ,18,0,,,,,,
+7I1S,A1BXL,19,1,1,aliphatic amine,3.34,A83/ASP,unmatched,15.51
+7I1T,A1BXM,22,1,1,aliphatic amine,2.95,A83/ASP,unmatched,15.36
+7I1V,A1BXN,11,0,,,,,,
+7I1W,A1BXO,23,1,1,aliphatic amine,3.36,A83/ASP,unmatched,15.03
+7I1Y,A1BXP,21,1,1,aliphatic amine,3.61,A83/ASP,unmatched,15.4
+7I1Z,A1BXQ,28,1,26,aliphatic amine,3.38,A83/ASP,unmatched,15.37
+7I20,A1BXR,22,1,20,aliphatic amine,2.74,A83/ASP,unmatched,15.42
+7I21,A1BXS,23,1,21,aliphatic amine,2.88,B75/ASP,unmatched,17.59
+7I22,A1BXV,24,1,21,aliphatic amine,3.52,A83/ASP,unmatched,15.58
+7I9J,A1B89,29,1,28,aliphatic amine,2.97,A83/ASP,unmatched,15.36
+7I9K,A1B88,30,1,29,aliphatic amine,2.58,A83/ASP,unmatched,15.15
+7I9L,A1B87,30,1,29,aliphatic amine,2.95,A83/ASP,unmatched,15.36
+7I9M,A1B86,30,1,28,aliphatic amine,3.62,A83/ASP,unmatched,15.39
+7I9N,A1B85,26,1,1,aliphatic amine,5.74,B129/ASP,unmatched,20.32
+7I9N,A1B85,26,1,17,aliphatic amine,2.68,A83/ASP,unmatched,15.47
+7I9O,A1B9O,23,1,14,aliphatic amine,2.61,A83/ASP,unmatched,15.57
+7I9P,A1B9N,23,1,16,aliphatic amine,3.08,B129/ASP,unmatched,20.46
+7I9Q,A1B9L,23,1,1,aliphatic amine,2.69,A83/ASP,unmatched,15.64
+7I9R,A1B9M,27,1,1,aliphatic amine,2.95,A83/ASP,unmatched,15.57
+7I9S,A1B9C,22,1,15,aliphatic amine,2.65,A83/ASP,unmatched,15.42
+7I9T,A1B9D,23,1,14,aliphatic amine,2.6,A83/ASP,unmatched,15.57
+7I9U,A1B9E,28,1,1,aliphatic amine,2.73,A83/ASP,unmatched,15.67
+7I9V,A1B9G,24,1,15,aliphatic amine,3.87,A83/ASP,unmatched,15.24
+7I9W,A1B9F,22,1,14,aliphatic amine,2.64,A83/ASP,unmatched,15.44
+7I9X,A1B8Q,22,1,14,aliphatic amine,2.69,A83/ASP,unmatched,15.47
+7I9Y,A1B8P,35,1,29,aliphatic amine,2.68,A83/ASP,unmatched,15.64
+7I9Z,A1B8O,26,0,,,,,,
+7IA0,A1B8N,21,1,14,aliphatic amine,3.43,A83/ASP,unmatched,15.62
+7IA1,A1B8K,21,1,14,aliphatic amine,2.54,A83/ASP,unmatched,15.5
+7IA2,A1B8J,22,1,15,aliphatic amine,2.56,A83/ASP,unmatched,15.45
+7IA3,A1B8I,21,1,1,aliphatic amine,2.58,A83/ASP,unmatched,15.44
+7IA4,A1B8H,21,1,14,aliphatic amine,2.48,A83/ASP,unmatched,15.47
+7IA5,A1B8M,24,1,1,aliphatic amine,2.58,A83/ASP,unmatched,15.54
+7IA6,A1B8L,22,1,1,aliphatic amine,2.58,A83/ASP,unmatched,15.48
+7IA7,A1B8W,23,1,14,aliphatic amine,2.63,A83/ASP,unmatched,15.56
+7IA8,A1B8V,22,1,1,aliphatic amine,2.61,A83/ASP,unmatched,15.46
+7IA9,A1B8U,22,1,20,aliphatic amine,2.62,A83/ASP,unmatched,15.46
+7IAA,A1B8T,30,1,1,aliphatic amine,2.65,A83/ASP,unmatched,15.53
+7IAB,A1B8S,24,1,15,aliphatic amine,2.53,A83/ASP,unmatched,15.52
+7IAC,A1B8R,25,1,15,aliphatic amine,2.55,A83/ASP,unmatched,15.54
+7IAD,A1B9I,23,1,1,aliphatic amine,2.62,A83/ASP,unmatched,15.61
+7IAE,A1B9J,22,1,14,aliphatic amine,2.67,A83/ASP,unmatched,15.45
+7IAF,A1B9K,28,1,1,aliphatic amine,3.28,A83/ASP,unmatched,15.52
+7IAG,A1B9B,27,1,1,aliphatic amine,2.86,A83/ASP,unmatched,15.65
+7IAH,A1B84,23,1,1,aliphatic amine,2.65,A83/ASP,unmatched,15.65
+7IAI,A1B83,21,1,14,aliphatic amine,2.7,A83/ASP,unmatched,15.41
+7IAJ,A1B82,22,1,14,aliphatic amine,2.48,A83/ASP,unmatched,15.46
+7IAK,A1B81,21,1,14,aliphatic amine,2.62,A83/ASP,unmatched,15.41
+7IAL,A1B80,35,1,1,aliphatic amine,2.52,A83/ASP,unmatched,15.69
+7IAM,A1B8Z,24,1,15,aliphatic amine,2.62,A83/ASP,unmatched,15.46
+7IAN,A1B8Y,23,1,1,aliphatic amine,2.67,A83/ASP,unmatched,15.35
+7IAO,A1B8X,31,1,1,aliphatic amine,2.55,A83/ASP,unmatched,15.58
+7IAP,A1B9A,25,1,19,aliphatic amine,2.73,A83/ASP,unmatched,15.59
+7IAQ,A1CD2,13,1,10,aliphatic amine,6.91,B129/ASP,unmatched,20.76
+7IAR,A1CD1,9,1,7,aliphatic amine,3.05,B129/ASP,unmatched,20.61
+7IAS,A1CD0,9,0,,,,,,
+7IAT,A1CDM,11,0,,,,,,
+7IAU,A1CDZ,12,1,11,aliphatic amine,8.44,A83/ASP,unmatched,15.42
+7IAV,A1CDY,8,0,,,,,,
+7IAW,WQY,12,1,6,aliphatic amine,3.74,B129/ASP,unmatched,20.69
+7IAX,A1CDX,10,1,0,aliphatic amine,3.06,B129/ASP,unmatched,20.61
+7IAZ,A1CDV,11,0,,,,,,
+7IB1,A1CDT,11,1,0,aliphatic amine,4.04,B129/ASP,unmatched,20.73
+7IB7,A1CDN,11,1,9,aliphatic amine,2.94,A83/ASP,unmatched,15.42
+7O2M,UZZ,50,1,3,amidine/cationic,5.07,B129/ASP,unmatched,20.39
+7O2M,UZZ,50,1,16,aliphatic amine,3.06,A83/ASP,unmatched,15.39
+7O2M,UZZ,50,1,17,amidine/cationic,2.84,B129/ASP,unmatched,20.39
+7O2M,UZZ,50,1,45,aliphatic amine,5.16,A83/ASP,unmatched,15.39
+7VLG,7PZ,48,1,35,amidine/cationic,2.68,B129/ASP,unmatched,20.5
+7VLG,7PZ,48,1,37,amidine/cationic,2.84,B129/ASP,unmatched,20.5
+7VLG,7PZ,48,1,41,aliphatic amine,5.65,A83/ASP,unmatched,15.25
+7VLG,7PZ,48,1,42,aliphatic amine,3.03,A83/ASP,unmatched,15.25
+7VLH,7Q3,42,1,29,amidine/cationic,2.88,B129/ASP,unmatched,20.56
+7VLH,7Q3,42,1,31,amidine/cationic,2.61,B129/ASP,unmatched,20.56
+7VLH,7Q3,42,1,33,aliphatic amine,2.55,A83/ASP,unmatched,15.45
+7VLH,7Q3,42,1,35,aliphatic amine,5.6,A83/ASP,unmatched,15.45
+7VLI,7QG,43,1,28,aliphatic amine,5.48,A83/ASP,unmatched,15.28
+7VLI,7QG,43,1,30,aliphatic amine,2.74,A83/ASP,unmatched,15.28
+7VLI,7QG,43,1,32,amidine/cationic,3.05,B129/ASP,unmatched,20.56
+7VLI,7QG,43,1,34,amidine/cationic,5.07,B129/ASP,unmatched,20.56
+7VXX,PBZ,10,1,0,amidine/cationic,2.62,B129/ASP,unmatched,20.61
+7VXX,PBZ,10,1,1,amidine/cationic,4.14,B129/ASP,unmatched,20.61
+7ZLC,IXU,32,1,0,amidine/cationic,2.9,B129/ASP,unmatched,20.45
+7ZLC,IXU,32,1,8,amidine/cationic,5.14,B129/ASP,unmatched,20.45
+7ZLC,IXU,32,1,13,aliphatic amine,3.28,A83/ASP,unmatched,15.24
+7ZLC,IXU,32,1,29,aliphatic amine,5.55,A83/ASP,unmatched,15.24
+7ZLD,IY3,42,1,3,amidine/cationic,2.75,B129/ASP,unmatched,20.55
+7ZLD,IY3,42,1,15,amidine/cationic,4.92,B129/ASP,unmatched,20.55
+7ZLD,IY3,42,1,37,aliphatic amine,2.93,A83/ASP,unmatched,15.27
+7ZLD,IY3,42,1,39,aliphatic amine,5.61,A83/ASP,unmatched,15.27
+7ZLD,IY3,42,1,41,aliphatic amine,8.2,B129/ASP,unmatched,20.55
+7ZMI,IXJ,40,1,0,aliphatic amine,5.48,A83/ASP,unmatched,15.38
+7ZMI,IXJ,40,1,9,aliphatic amine,2.98,A83/ASP,unmatched,15.38
+7ZMI,IXJ,40,1,36,amidine/cationic,2.91,B129/ASP,unmatched,20.46
+7ZMI,IXJ,40,1,38,amidine/cationic,3.04,B129/ASP,unmatched,20.46
+7ZPD,JVC,49,1,3,amidine/cationic,4.88,B129/ASP,unmatched,20.11
+7ZPD,JVC,49,1,15,aliphatic amine,2.9,A83/ASP,unmatched,15.27
+7ZPD,JVC,49,1,16,amidine/cationic,2.76,B129/ASP,unmatched,20.11
+7ZPD,JVC,49,1,44,aliphatic amine,4.17,A83/ASP,unmatched,15.27
+7ZQ1,JVL,50,1,3,amidine/cationic,2.77,B129/ASP,unmatched,20.11
+7ZQ1,JVL,50,1,15,aliphatic amine,2.8,A83/ASP,unmatched,15.1
+7ZQ1,JVL,50,1,16,amidine/cationic,2.81,B129/ASP,unmatched,20.11
+7ZQF,JW6,49,1,3,amidine/cationic,4.97,B129/ASP,unmatched,20.0
+7ZQF,JW6,49,1,16,aliphatic amine,2.91,A83/ASP,unmatched,15.3
+7ZQF,JW6,49,1,17,amidine/cationic,2.82,B129/ASP,unmatched,20.0
+7ZTM,JVU,58,1,3,amidine/cationic,4.83,B129/ASP,unmatched,20.25
+7ZTM,JVU,58,1,15,aliphatic amine,2.89,A83/ASP,unmatched,15.27
+7ZTM,JVU,58,1,16,amidine/cationic,2.7,B129/ASP,unmatched,20.25
+7ZUM,JN9,57,1,3,amidine/cationic,2.86,B129/ASP,unmatched,20.22
+7ZUM,JN9,57,1,15,aliphatic amine,2.77,A83/ASP,unmatched,15.16
+7ZUM,JN9,57,1,16,amidine/cationic,2.69,B129/ASP,unmatched,20.22
+7ZV4,IBW,56,1,3,amidine/cationic,4.85,B129/ASP,unmatched,20.35
+7ZV4,IBW,56,1,15,aliphatic amine,2.74,A83/ASP,unmatched,15.11
+7ZV4,IBW,56,1,16,amidine/cationic,2.72,B129/ASP,unmatched,20.35
+7ZV4,IBW,56,1,51,aliphatic amine,5.34,A83/ASP,unmatched,15.11
+7ZW5,JG0,46,1,3,amidine/cationic,2.81,B129/ASP,unmatched,20.09
+7ZW5,JG0,46,1,15,aliphatic amine,2.96,A83/ASP,unmatched,15.43
+7ZW5,JG0,46,1,16,amidine/cationic,2.79,B129/ASP,unmatched,20.09
+7ZW5,JG0,46,1,41,amidine/cationic,5.59,A83/ASP,unmatched,15.43
+7ZW5,JG0,46,1,43,amidine/cationic,4.47,A83/ASP,unmatched,15.43
+7ZYS,KNR,44,1,3,amidine/cationic,2.8,B129/ASP,unmatched,20.21
+7ZYS,KNR,44,1,16,amidine/cationic,2.79,B129/ASP,unmatched,20.21
+7ZYS,KNR,44,1,39,aliphatic amine,2.73,A83/ASP,unmatched,12.77
+8A15,KPO,51,1,3,amidine/cationic,2.81,B129/ASP,unmatched,19.95
+8A15,KPO,51,1,15,aliphatic amine,2.85,A83/ASP,unmatched,15.21
+8A15,KPO,51,1,16,amidine/cationic,2.83,B129/ASP,unmatched,19.95
+9QS2,A1I9X,16,0,,,,,,
+9QSP,A1JAB,12,0,,,,,,
+9RGF,A1JF3,21,1,4,aliphatic amine,3.5,B129/ASP,unmatched,20.77
+9RGG,A1JF2,24,1,21,aliphatic amine,3.82,B129/ASP,unmatched,20.68

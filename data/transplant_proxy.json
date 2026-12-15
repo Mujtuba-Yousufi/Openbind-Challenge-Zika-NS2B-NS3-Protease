@@ -1,0 +1,158 @@
+{
+ "5YOF": {
+  "n_mcs": 19,
+  "proxy_mcs_rmsd": 5.336
+ },
+ "6KK4": {
+  "n_mcs": 6,
+  "proxy_mcs_rmsd": 0.965
+ },
+ "7H1H": {
+  "n_mcs": 9,
+  "proxy_mcs_rmsd": 2.471
+ },
+ "7H1Q": {
+  "n_mcs": 6,
+  "proxy_mcs_rmsd": 2.831
+ },
+ "7H2F": {
+  "n_mcs": 6,
+  "proxy_mcs_rmsd": 4.033
+ },
+ "7H2P": {
+  "n_mcs": 9,
+  "proxy_mcs_rmsd": 0.674
+ },
+ "7H2S": {
+  "n_mcs": 15,
+  "proxy_mcs_rmsd": 1.214
+ },
+ "7HOP": {
+  "n_mcs": 11,
+  "proxy_mcs_rmsd": 6.343
+ },
+ "7HOQ": {
+  "n_mcs": 21,
+  "proxy_mcs_rmsd": 0.977
+ },
+ "7HOS": {
+  "n_mcs": 11,
+  "proxy_mcs_rmsd": 6.525
+ },
+ "7HOT": {
+  "n_mcs": 11,
+  "proxy_mcs_rmsd": 0.484
+ },
+ "7HOZ": {
+  "n_mcs": 18,
+  "proxy_mcs_rmsd": 2.705
+ },
+ "7HP5": {
+  "n_mcs": 17,
+  "proxy_mcs_rmsd": 6.692
+ },
+ "7HP6": {
+  "n_mcs": 11,
+  "proxy_mcs_rmsd": 6.343
+ },
+ "7HP9": {
+  "n_mcs": 8,
+  "proxy_mcs_rmsd": 3.05
+ },
+ "7HPA": {
+  "n_mcs": 10,
+  "proxy_mcs_rmsd": 8.278
+ },
+ "7HPC": {
+  "n_mcs": 15,
+  "proxy_mcs_rmsd": 0.69
+ },
+ "7HPD": {
+  "n_mcs": 17,
+  "proxy_mcs_rmsd": 0.442
+ },
+ "7HPF": {
+  "n_mcs": 15,
+  "proxy_mcs_rmsd": 0.69
+ },
+ "7HPH": {
+  "n_mcs": 15,
+  "proxy_mcs_rmsd": 3.738
+ },
+ "7I1L": {
+  "n_mcs": 11,
+  "proxy_mcs_rmsd": 6.534
+ },
+ "7I1Y": {
+  "n_mcs": 17,
+  "proxy_mcs_rmsd": 0.357
+ },
+ "7I1Z": {
+  "n_mcs": 14,
+  "proxy_mcs_rmsd": 0.858
+ },
+ "7I21": {
+  "n_mcs": 21,
+  "proxy_mcs_rmsd": 0.31
+ },
+ "7I9N": {
+  "n_mcs": 12,
+  "proxy_mcs_rmsd": 0.366
+ },
+ "7I9O": {
+  "n_mcs": 19,
+  "proxy_mcs_rmsd": 0.825
+ },
+ "7I9Q": {
+  "n_mcs": 22,
+  "proxy_mcs_rmsd": 1.746
+ },
+ "7IA4": {
+  "n_mcs": 21,
+  "proxy_mcs_rmsd": 0.169
+ },
+ "7IA6": {
+  "n_mcs": 13,
+  "proxy_mcs_rmsd": 0.167
+ },
+ "7IAC": {
+  "n_mcs": 22,
+  "proxy_mcs_rmsd": 0.38
+ },
+ "7IAH": {
+  "n_mcs": 17,
+  "proxy_mcs_rmsd": 2.257
+ },
+ "7IAI": {
+  "n_mcs": 13,
+  "proxy_mcs_rmsd": 0.375
+ },
+ "7IAJ": {
+  "n_mcs": 18,
+  "proxy_mcs_rmsd": 0.184
+ },
+ "7VLG": {
+  "n_mcs": 46,
+  "proxy_mcs_rmsd": 1.095
+ },
+ "7VLH": {
+  "n_mcs": 6,
+  "proxy_mcs_rmsd": 0.713
+ },
+ "7ZYS": {
+  "n_mcs": 44,
+  "proxy_mcs_rmsd": 0.752
+ },
+ "8A15": {
+  "n_mcs": 51,
+  "proxy_mcs_rmsd": 0.666
+ },
+ "9QS2": {
+  "n_mcs": 7,
+  "proxy_mcs_rmsd": 6.256
+ },
+ "9QSP": {
+  "n_mcs": 8,
+  "proxy_mcs_rmsd": 3.016
+ }
+}

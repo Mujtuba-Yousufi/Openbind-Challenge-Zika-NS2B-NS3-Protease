@@ -1,0 +1,87 @@
+[
+  {
+    "id": "identity",
+    "model": "data/gate0/ref_9RM6.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_0.25A",
+    "model": "data/gate0/mv_t0.25.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_0.50A",
+    "model": "data/gate0/mv_t0.50.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_0.75A",
+    "model": "data/gate0/mv_t0.75.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_1.00A",
+    "model": "data/gate0/mv_t1.00.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_1.25A",
+    "model": "data/gate0/mv_t1.25.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_1.40A",
+    "model": "data/gate0/mv_t1.40.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_1.50A",
+    "model": "data/gate0/mv_t1.50.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_1.60A",
+    "model": "data/gate0/mv_t1.60.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_2.00A",
+    "model": "data/gate0/mv_t2.00.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_3.00A",
+    "model": "data/gate0/mv_t3.00.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "trans_5.00A",
+    "model": "data/gate0/mv_t5.00.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "rot_10deg",
+    "model": "data/gate0/mv_r10.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "rot_20deg",
+    "model": "data/gate0/mv_r20.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "rot_30deg",
+    "model": "data/gate0/mv_r30.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "rot_45deg",
+    "model": "data/gate0/mv_r45.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  },
+  {
+    "id": "rot_90deg",
+    "model": "data/gate0/mv_r90.pdb",
+    "ref": "data/gate0/ref_9RM6.pdb"
+  }
+]

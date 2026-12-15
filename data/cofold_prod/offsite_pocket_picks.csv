@@ -1,0 +1,11 @@
+name,shipped_d_cat,shipped_w,n_cand,n_live,pick_run,pick_sample,pick_d_cat,pick_w,pick_conf,pick_pb18,pick_pb22
+blind_challenge_118,20.05,0.0,10,5,pocket,2,5.95,0.9133,0.9291,1,1
+blind_challenge_122,22.03,0.0,10,5,pocket,2,5.83,0.9333,0.9259,1,1
+blind_challenge_183,23.04,0.0,10,7,pocket,4,5.13,0.9067,0.9183,1,1
+blind_challenge_217,22.12,0.0,15,5,pocket,0,4.8,0.86,0.9345,1,1
+blind_challenge_223,22.28,0.0,10,7,pocket,0,6.2,0.8067,0.9275,1,1
+blind_challenge_250,21.7,0.0,10,7,pocket,1,5.31,0.9333,0.9308,0,0
+blind_challenge_266,22.06,0.0,10,7,pocket,1,5.49,0.9267,0.9258,1,1
+blind_challenge_296,21.93,0.0,10,9,pocket,2,5.28,0.9333,0.9192,1,1
+blind_challenge_391,18.84,0.0,10,9,pocket,0,5.12,0.9067,0.9306,1,1
+blind_challenge_400,22.06,0.0,10,5,pocket,0,5.38,0.9333,0.9397,1,1

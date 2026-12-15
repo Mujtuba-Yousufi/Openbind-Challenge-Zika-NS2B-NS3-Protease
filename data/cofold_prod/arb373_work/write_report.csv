@@ -1,0 +1,2 @@
+name,rmsd,method,source,pdb
+blind_challenge_373,0.434,confs,data/cofold_prod/submission_px/blind_challenge_373.pdb,data\cofold_prod\arb373_work\pdb\blind_challenge_373.pdb
