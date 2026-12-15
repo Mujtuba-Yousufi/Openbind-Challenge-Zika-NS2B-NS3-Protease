@@ -135,8 +135,8 @@ and the pre-registrations in `data/cofold_prod/PREREG_*.md`.
 
 Submitted under the Hugging Face handle `Muj-Yousufi`. The work was done by the repository owner together with Claude
 (Anthropic's AI assistant, used through Claude Code) for analysis, code and documentation. The owner decided what to
-submit; much of the code and text was written by the assistant, so treat the prose as machine-assisted and the tables as the
-record: the numbers that matter are in `data/` and `predictions/`, and most come with the script that computes them.
+submit; much of the code and text was written by the assistant. The numbers that matter are in `data/` and `predictions/`,
+and most come with the script that computes them.
 
 ## Citing
 
