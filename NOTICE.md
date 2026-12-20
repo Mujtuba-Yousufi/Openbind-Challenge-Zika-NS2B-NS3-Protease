@@ -5,7 +5,7 @@
 | material | licence |
 |---|---|
 | Code: everything under `scripts/` (including `scripts/verify_archive.py`), `environment/of3_runner.yml` | MIT, see [LICENSE](LICENSE) |
-| Documents, tables and the predicted structures: `README.md`, `docs/`, `predictions/`, and the result tables and pre-registrations under `data/` (everything except the challenge inputs named below) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); credit "local-cofold (Muj-Yousufi), OpenBind Blind Challenge 1" and link to this repository |
+| Documents, tables and the predicted structures: `README.md`, `docs/`, `predictions/`, and the result tables and pre-registrations under `data/` (everything except the challenge inputs named below) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [LICENSE-DATA.md](LICENSE-DATA.md); credit "local-cofold (Muj-Yousufi), OpenBind Blind Challenge 1" and link to this repository |
 | `data/test_blinded.csv` | the OpenBind Blind Challenge 1 test set (400 blinded SMILES), published by OpenADMET / OpenBind at `huggingface.co/datasets/openadmet/openbind-blind-challenge-1` under **Apache-2.0** (licence field of the dataset card, read 2026-12-15; the dataset is not gated). Redistributed unchanged, for reproducibility, with attribution |
 | `inputs/msa/*` | multiple sequence alignments for the two challenge protein chains (NS2B, NS3), computed with the ColabFold MMseqs2 server from the protein sequences only. Please cite ColabFold (Mirdita et al., *Nature Methods* 19, 679-682, 2022) |
 

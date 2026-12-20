@@ -5,7 +5,7 @@
 > **Revision note, 2026-12-15.** This is the method report that accompanied the entry on the leaderboard, as revised on
 > 2026-12-04 (the 71.5 % entry), converted from the published HTML page to Markdown with its wording kept. Text added or
 > changed after that date is marked **[2026-12-15]**. The numbers have moved since: the final entry, `arb4`, scores
-> 146 / 200 (73.0 %). For the final state read [README.md](../README.md), [PIPELINE.md](PIPELINE.md) and
+> 146 / 200 (73.0 %) on the live half and 296 / 400 (74.0 %) on the final board ([FINAL_RESULT.md](FINAL_RESULT.md)). For the final state read [README.md](../README.md), [PIPELINE.md](PIPELINE.md) and
 > [LEADERBOARD_HISTORY.md](LEADERBOARD_HISTORY.md). Two statements below were true on 2026-12-04 and are not true of the final
 > entry; both are corrected where they occur: "385 of 400 poses are raw engine output" (for `arb4`: 374 raw, 26 constructed)
 > and "Code is not currently public" (it is: this repository).

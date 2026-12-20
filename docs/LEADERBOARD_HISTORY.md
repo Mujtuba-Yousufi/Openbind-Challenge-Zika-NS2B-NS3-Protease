@@ -24,5 +24,5 @@ All 19 uploads, in order, from the project's ledger. `S` is the success count ou
 | 18 | GROUP D poolD on arb4 (ROW READ: -2, REVERT) | `openbind_bc1_arb4_poolD.zip` | 2026-12-14 07:58:58 | 2026-12-14 08:05 | 144 | 72.0 | 200 | 19 |
 | 19 | RESTORE of arb4 after Group D (ROW READ: reproduced, LIVE) | `openbind_bc1_arb4.zip` | 2026-12-14 20:06:00 | 2026-12-14 20:20 | 146 | 73.0 | 200 | 16 |
 
-**How to read this.** The final entry is the best of 19 uploads and was chosen on the same half of the compounds that scored it, so the live-half figure is optimistic about the final-board figure by an amount that cannot be measured here. The scorer is deterministic: a re-upload of identical bytes reproduced all seven board columns exactly (`arb3` twice, `arb4` twice), so differences between rows are real changes in the archive, not noise.
+**How to read this.** The final entry is the best of 19 uploads and was chosen on the same half of the compounds that scored it. The final board (all 400 compounds) later read 296 / 400 (74.0 %), i.e. 150 / 200 on the other half, so the live-half figure was not optimistic here ([`FINAL_RESULT.md`](FINAL_RESULT.md)). The scorer is deterministic: a re-upload of identical bytes reproduced all seven board columns exactly (`arb3` twice, `arb4` twice), so differences between rows are real changes in the archive, not noise.
 

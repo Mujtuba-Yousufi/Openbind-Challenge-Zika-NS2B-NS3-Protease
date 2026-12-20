@@ -10,8 +10,11 @@ redistributed.
   small number of constructed poses (stereochemistry repair; corrections guided by public ZIKV protease crystal structures).
 * **The final entry (`arb4`).** 146 of the 200 compounds the live leaderboard scores (73.0 %); PoseBusters
   200/200; BiSyRMSD mean 1.6215 Å; rank 16 of 95 when its row was read (2026-12-14 20:20 UTC).
-* **Read that score with its caveats** (spelled out under *Limitations*): the live board scores a fixed half of the 400
-  compounds, the final board scores all 400, and this entry is the best of 19 submissions chosen on that half.
+* **The final leaderboard (all 400 compounds, read 2026-12-20).** 296 of 400 (74.0 %); PoseBusters 400/400; BiSyRMSD mean
+  1.588 Å; rank 13 of 56 rows, and the most successes among the 20 open-code rows (the next has 295). Details in
+  [`docs/FINAL_RESULT.md`](docs/FINAL_RESULT.md).
+* **Read the live-half score with its caveats** (spelled out under *Limitations*): it covers a fixed half of the 400
+  compounds, and this entry is the best of 19 submissions chosen on that half.
 
 ## What is in the repository
 
@@ -19,7 +22,8 @@ redistributed.
 |---|---|
 | [`predictions/openbind_bc1_arb4.zip`](predictions/) | the exact archive that was uploaded (400 PDB complexes; md5 `448440b070115f4c917e6b5b9e129895`) |
 | [`predictions/arb4_provenance.csv`](predictions/arb4_provenance.csv) | for each of the 400 poses: which engine and sample (or which construction), and at which stage it entered |
-| [`docs/METHOD_REPORT.md`](docs/METHOD_REPORT.md) | the method report submitted with the entry (2026-12-04 revision, numbers since superseded) |
+| [`docs/FINAL_RESULT.md`](docs/FINAL_RESULT.md) | the final 400-compound leaderboard row, live half against final board, and context |
+| [`docs/METHOD_REPORT.md`](docs/METHOD_REPORT.md) | the method report submitted with the entry (2026-12-04 revision, numbers since superseded; the readable current account is the page linked from `docs/FINAL_RESULT.md`) |
 | [`docs/PIPELINE.md`](docs/PIPELINE.md) | the pipeline end to end, in running order, including the later arbitration work |
 | [`docs/LEADERBOARD_HISTORY.md`](docs/LEADERBOARD_HISTORY.md) | every submission and its score (19 sends, from 22.5 % to 73.0 %) |
 | [`scripts/`](scripts/README.md) | all code: generation drivers, gates, selection, rebuilds, instruments, closed experiments |
@@ -110,9 +114,10 @@ and the pre-registrations in `data/cofold_prod/PREREG_*.md`.
 
 ## Limitations (please read)
 
-* **The score is a half-board number.** The live leaderboard scores a fixed ~200 of the 400 compounds; the final board scores
-  all 400. Every submission here was judged on that half. The last two increments (+2 compounds, `arb3` to `arb4`) are
-  observations on that half, not estimates of the final score.
+* **The live-half score was a half-board number.** The live leaderboard scored a fixed ~200 of the 400 compounds; the final
+  board scores all 400 (296 of 400, 74.0 %, so 150 of 200 on the other half). Every submission here was judged on the live
+  half. The last two increments (+2 compounds, `arb3` to `arb4`) are observations on that half, not estimates of the final
+  score, and the final board resolves them no better.
 * **This is not a test of generalisation to an unseen target.** Both engines' checkpoints have a structure cut-off of
   2025-06-30; public ZIKV NS2B-NS3 complexes with analogous ligands were released both inside that training window (mostly
   February to April 2025) and after it, and the OpenBind-0 weights were fine-tuned on this target by their authors. Public
@@ -125,8 +130,9 @@ and the pre-registrations in `data/cofold_prod/PREREG_*.md`.
 
 ## Data, models and licences
 
-* Code in this repository: MIT. Documents, tables and the predicted structures: CC BY 4.0. See [`LICENSE`](LICENSE) and
-  [`NOTICE.md`](NOTICE.md); the challenge's own inputs keep their Apache-2.0 licence.
+* Code in this repository: MIT ([`LICENSE`](LICENSE)). Documents, tables and the predicted structures: CC BY 4.0
+  ([`LICENSE-DATA.md`](LICENSE-DATA.md)). See [`NOTICE.md`](NOTICE.md) for what each covers; the challenge's own inputs keep
+  their Apache-2.0 licence.
 * **No proprietary data.** The entry was submitted with the proprietary-data flag off.
 * No third-party weights, structures or databases are redistributed. Engines and checkpoints are obtained from their
   publishers under their own terms; public PDB entries are fetched from the wwPDB by the scripts.
